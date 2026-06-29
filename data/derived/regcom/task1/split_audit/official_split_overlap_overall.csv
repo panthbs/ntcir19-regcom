@@ -1,0 +1,6 @@
+granularity,key_fields,train_unique,test_unique,overlap_count,overlap_rate_train,overlap_rate_test,jaccard,full_train_coverage,full_test_coverage
+document_identity_cid,cid,62,62,62,1.0,1.0,1.0,True,True
+document_identity_doc_id,doc_id,62,62,62,1.0,1.0,1.0,True,True
+document_identity_pdf_path,pdf_path,62,62,62,1.0,1.0,1.0,True,True
+query_overlap_language_cid_sid,"language, cid, sid",425,445,348,0.8188235294117647,0.7820224719101123,0.6666666666666666,False,False
+page_overlap_language_cid_sid_page,"language, cid, sid, page",877,907,1,0.0011402508551881414,0.0011025358324145535,0.0005608524957936063,False,False

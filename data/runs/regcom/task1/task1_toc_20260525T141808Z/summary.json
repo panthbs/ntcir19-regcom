@@ -1,0 +1,12 @@
+{
+  "run_id": "task1_toc_20260525T141808Z",
+  "split": "train",
+  "language": "english",
+  "documents": 1,
+  "metrics": 8,
+  "macro": {
+    "precision": 0.05,
+    "recall": 0.03571428571428571,
+    "f1": 0.041666666666666664
+  }
+}

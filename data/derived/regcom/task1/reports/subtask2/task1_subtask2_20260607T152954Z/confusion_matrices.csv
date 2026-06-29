@@ -1,0 +1,19 @@
+scope,language,true_label,predicted_label,count
+overall,all,no,no,57
+overall,all,no,yes but not complete,1
+overall,all,no,yes,2
+overall,all,yes but not complete,no,3
+overall,all,yes but not complete,yes but not complete,21
+overall,all,yes but not complete,yes,14
+overall,all,yes,no,6
+overall,all,yes,yes but not complete,14
+overall,all,yes,yes,31
+language,korean,no,no,57
+language,korean,no,yes but not complete,1
+language,korean,no,yes,2
+language,korean,yes but not complete,no,3
+language,korean,yes but not complete,yes but not complete,21
+language,korean,yes but not complete,yes,14
+language,korean,yes,no,6
+language,korean,yes,yes but not complete,14
+language,korean,yes,yes,31

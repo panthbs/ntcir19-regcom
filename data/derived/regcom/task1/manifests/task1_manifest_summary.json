@@ -1,0 +1,83 @@
+{
+  "schema_version": "regcom.task1.manifests.v1",
+  "raw_release_dir": "data/raw/regcom/ntcir19/task1",
+  "output_dir": "data/derived/regcom/task1/manifests",
+  "splits": {
+    "train": {
+      "english": {
+        "subtask2_records": 193,
+        "subtask1_groups": 60,
+        "documents": 9,
+        "missing_pdf_paths": 0
+      },
+      "chinese": {
+        "subtask2_records": 189,
+        "subtask1_groups": 127,
+        "documents": 15,
+        "missing_pdf_paths": 0
+      },
+      "french": {
+        "subtask2_records": 174,
+        "subtask1_groups": 57,
+        "documents": 9,
+        "missing_pdf_paths": 0
+      },
+      "japanese": {
+        "subtask2_records": 122,
+        "subtask1_groups": 54,
+        "documents": 9,
+        "missing_pdf_paths": 0
+      },
+      "korean": {
+        "subtask2_records": 143,
+        "subtask1_groups": 62,
+        "documents": 9,
+        "missing_pdf_paths": 0
+      },
+      "thai": {
+        "subtask2_records": 121,
+        "subtask1_groups": 65,
+        "documents": 11,
+        "missing_pdf_paths": 0
+      }
+    },
+    "test": {
+      "english": {
+        "subtask2_records": 201,
+        "subtask1_groups": 74,
+        "documents": 9,
+        "missing_pdf_paths": 0
+      },
+      "chinese": {
+        "subtask2_records": 189,
+        "subtask1_groups": 127,
+        "documents": 15,
+        "missing_pdf_paths": 0
+      },
+      "french": {
+        "subtask2_records": 192,
+        "subtask1_groups": 61,
+        "documents": 9,
+        "missing_pdf_paths": 0
+      },
+      "japanese": {
+        "subtask2_records": 130,
+        "subtask1_groups": 57,
+        "documents": 9,
+        "missing_pdf_paths": 0
+      },
+      "korean": {
+        "subtask2_records": 149,
+        "subtask1_groups": 59,
+        "documents": 9,
+        "missing_pdf_paths": 0
+      },
+      "thai": {
+        "subtask2_records": 121,
+        "subtask1_groups": 67,
+        "documents": 11,
+        "missing_pdf_paths": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+scope,language,true_label,predicted_label,count
+overall,all,no,no,10
+overall,all,no,yes but not complete,34
+overall,all,no,yes,17
+overall,all,yes but not complete,no,5
+overall,all,yes but not complete,yes but not complete,20
+overall,all,yes but not complete,yes,7
+overall,all,yes,no,8
+overall,all,yes,yes but not complete,14
+overall,all,yes,yes,15
+language,japanese,no,no,10
+language,japanese,no,yes but not complete,34
+language,japanese,no,yes,17
+language,japanese,yes but not complete,no,5
+language,japanese,yes but not complete,yes but not complete,20
+language,japanese,yes but not complete,yes,7
+language,japanese,yes,no,8
+language,japanese,yes,yes but not complete,14
+language,japanese,yes,yes,15

@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-05-30T10:53:54.164723+00:00",
+  "analysis": "RegCOM Task 1 E0 split audit",
+  "manifest_dir": "data/derived/regcom/task1/manifests",
+  "inputs": {
+    "documents_train": "data/derived/regcom/task1/manifests/documents_train.jsonl",
+    "documents_test": "data/derived/regcom/task1/manifests/documents_test.jsonl",
+    "subtask1_train": "data/derived/regcom/task1/manifests/subtask1_train_all.jsonl",
+    "subtask1_test": "data/derived/regcom/task1/manifests/subtask1_test_all.jsonl",
+    "subtask2_train": "data/derived/regcom/task1/manifests/subtask2_train_all.jsonl",
+    "subtask2_test": "data/derived/regcom/task1/manifests/subtask2_test_all.jsonl",
+    "manifest_summary": "data/derived/regcom/task1/manifests/task1_manifest_summary.json"
+  },
+  "outputs": {
+    "overall_csv": "data/derived/regcom/task1/split_audit/official_split_overlap_overall.csv",
+    "by_language_csv": "data/derived/regcom/task1/split_audit/official_split_overlap_by_language.csv",
+    "examples_csv": "data/derived/regcom/task1/split_audit/official_split_overlap_examples.csv",
+    "interpretation_md": "data/derived/regcom/task1/split_audit/official_split_interpretation.md"
+  },
+  "full_document_overlap": true
+}

@@ -1,0 +1,2 @@
+locator_source,metric_count,metric_rate,candidate_precision_mean,candidate_recall_mean,candidate_f1_mean,final_precision_mean,final_recall_mean,final_f1_mean,candidate_hit_rate,final_hit_rate,exact_final_hit_rate,mean_candidate_pages,mean_predicted_pages
+full_document_fallback,8,1.0,0.07500000000000001,0.06696428571428571,0.06944444444444445,0.07500000000000001,0.06696428571428571,0.06944444444444445,0.375,0.375,0.0,5.0,5.0

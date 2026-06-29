@@ -1,0 +1,34 @@
+# Secrets and credentials — NEVER commit
+.env
+.env.local
+secrets.json
+credentials.json
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+
+# Virtual environments
+.venv/
+.venv-verify/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Large / regenerable artifacts (the released data/ subset below is tracked deliberately)
+data/cache/
+data/raw/regcom/        # official dataset is distributed by the task organizers, not here
+*.pt
+*.pth
+*.safetensors
+*.ckpt

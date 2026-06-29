@@ -1,0 +1,247 @@
+{
+  "config": {
+    "run_id": "task1_subtask2_20260607T145337Z",
+    "created_at": "2026-06-07T14:53:37.346931+00:00",
+    "split": "test",
+    "language": "chinese",
+    "languages": [
+      "chinese"
+    ],
+    "cids": [],
+    "limit_records": 2,
+    "page_text_source": "auto",
+    "max_chars": 12000,
+    "max_completion_tokens": 220,
+    "classifier_method": "openai_text_page_classification",
+    "prompt_version": "v1_three_class_page_verification",
+    "requested_model": "",
+    "model": "gpt-5.4",
+    "classifier_provider": "azure_openai",
+    "classifier_endpoint_alias": "GPT_54_ENDPOINT",
+    "classifier_api_key_alias": "GPT_54_KEY",
+    "classifier_deployment": "gpt-5.4",
+    "vlm_env_propagated": true,
+    "di_ready": true,
+    "di_env_propagated": true
+  },
+  "summary": {
+    "run_id": "task1_subtask2_20260607T145337Z",
+    "split": "test",
+    "language": "chinese",
+    "languages": [
+      "chinese"
+    ],
+    "records": 2,
+    "documents": 1,
+    "macro": {
+      "precision": 0.3333333333333333,
+      "recall": 0.3333333333333333,
+      "f1": 0.3333333333333333
+    },
+    "weighted_f1": 1.0,
+    "accuracy": 1.0,
+    "page_text_sources": {
+      "fitz": 2
+    },
+    "missing_page_text_records": 0,
+    "failed_predictions": 0,
+    "per_language": {
+      "chinese": {
+        "records": 2,
+        "documents": 1,
+        "macro": {
+          "precision": 0.3333333333333333,
+          "recall": 0.3333333333333333,
+          "f1": 0.3333333333333333
+        },
+        "weighted_f1": 1.0,
+        "accuracy": 1.0,
+        "per_label": {
+          "no": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "yes but not complete": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "yes": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 2
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "no",
+            "yes but not complete",
+            "yes"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2
+            ]
+          ]
+        },
+        "label_distribution": {
+          "yes": 2
+        },
+        "prediction_distribution": {
+          "yes": 2
+        },
+        "page_text_sources": {
+          "fitz": 2
+        },
+        "missing_page_text_records": 0,
+        "failed_predictions": 0
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "no",
+        "yes but not complete",
+        "yes"
+      ],
+      "matrix": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  "records": [
+    {
+      "id": "test_chinese_000165",
+      "split": "test",
+      "language": "chinese",
+      "doc_id": "chinese::alchip",
+      "cid": "alchip",
+      "sid": 4,
+      "code": "4",
+      "page": 31,
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/chinese/alchip.pdf",
+      "topic": "製造之能源管理",
+      "metric": "(1) 總能源消耗量",
+      "category": null,
+      "unit": "度",
+      "value": "446,540",
+      "label": "yes",
+      "predicted_label": "yes",
+      "correct": true,
+      "page_text_source": "fitz",
+      "page_text_chars": 1343,
+      "page_text_excerpt": "4.2 能資源管理 由於世芯電子係ASIC ( 特殊應用積體電路) 與電路設計元件資料庫和各 種矽智財(IP) 之領導廠商，主要提供客戶IC 委託設計服務，故公司內部無生 產製程導致之工業污染如廢氣、廢水、廢渣之問題。對能源之需求主要…[truncated]",
+      "classifier_status": "ok",
+      "reasoning": "頁面直接揭露2022年度總用電量／總能源消耗量為446,540度，符合該指標所需的量化單位。",
+      "raw_response": "{\"label\":\"yes\",\"reasoning\":\"頁面直接揭露2022年度總用電量／總能源消耗量為446,540度，符合該指標所需的量化單位。\"}"
+    },
+    {
+      "id": "test_chinese_000166",
+      "split": "test",
+      "language": "chinese",
+      "doc_id": "chinese::alchip",
+      "cid": "alchip",
+      "sid": 5,
+      "code": "5",
+      "page": 31,
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/chinese/alchip.pdf",
+      "topic": "製造之能源管理",
+      "metric": "(2) 所消耗之能源中來自電網電力供應之百分比",
+      "category": null,
+      "unit": "%",
+      "value": "100",
+      "label": "yes",
+      "predicted_label": "yes",
+      "correct": true,
+      "page_text_source": "fitz",
+      "page_text_chars": 1343,
+      "page_text_excerpt": "4.2 能資源管理 由於世芯電子係ASIC ( 特殊應用積體電路) 與電路設計元件資料庫和各 種矽智財(IP) 之領導廠商，主要提供客戶IC 委託設計服務，故公司內部無生 產製程導致之工業污染如廢氣、廢水、廢渣之問題。對能源之需求主要…[truncated]",
+      "classifier_status": "ok",
+      "reasoning": "頁面明確揭露能源類型主要為外購電力且由台灣電力公司提供，並指出其佔總能源消耗比例100%，符合該指標所要求的百分比揭露。",
+      "raw_response": "{\"label\":\"yes\",\"reasoning\":\"頁面明確揭露能源類型主要為外購電力且由台灣電力公司提供，並指出其佔總能源消耗比例100%，符合該指標所要求的百分比揭露。\"}"
+    }
+  ],
+  "records_by_language": {
+    "chinese": [
+      {
+        "id": "test_chinese_000165",
+        "split": "test",
+        "language": "chinese",
+        "doc_id": "chinese::alchip",
+        "cid": "alchip",
+        "sid": 4,
+        "code": "4",
+        "page": 31,
+        "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/chinese/alchip.pdf",
+        "topic": "製造之能源管理",
+        "metric": "(1) 總能源消耗量",
+        "category": null,
+        "unit": "度",
+        "value": "446,540",
+        "label": "yes",
+        "predicted_label": "yes",
+        "correct": true,
+        "page_text_source": "fitz",
+        "page_text_chars": 1343,
+        "page_text_excerpt": "4.2 能資源管理 由於世芯電子係ASIC ( 特殊應用積體電路) 與電路設計元件資料庫和各 種矽智財(IP) 之領導廠商，主要提供客戶IC 委託設計服務，故公司內部無生 產製程導致之工業污染如廢氣、廢水、廢渣之問題。對能源之需求主要…[truncated]",
+        "classifier_status": "ok",
+        "reasoning": "頁面直接揭露2022年度總用電量／總能源消耗量為446,540度，符合該指標所需的量化單位。",
+        "raw_response": "{\"label\":\"yes\",\"reasoning\":\"頁面直接揭露2022年度總用電量／總能源消耗量為446,540度，符合該指標所需的量化單位。\"}"
+      },
+      {
+        "id": "test_chinese_000166",
+        "split": "test",
+        "language": "chinese",
+        "doc_id": "chinese::alchip",
+        "cid": "alchip",
+        "sid": 5,
+        "code": "5",
+        "page": 31,
+        "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/chinese/alchip.pdf",
+        "topic": "製造之能源管理",
+        "metric": "(2) 所消耗之能源中來自電網電力供應之百分比",
+        "category": null,
+        "unit": "%",
+        "value": "100",
+        "label": "yes",
+        "predicted_label": "yes",
+        "correct": true,
+        "page_text_source": "fitz",
+        "page_text_chars": 1343,
+        "page_text_excerpt": "4.2 能資源管理 由於世芯電子係ASIC ( 特殊應用積體電路) 與電路設計元件資料庫和各 種矽智財(IP) 之領導廠商，主要提供客戶IC 委託設計服務，故公司內部無生 產製程導致之工業污染如廢氣、廢水、廢渣之問題。對能源之需求主要…[truncated]",
+        "classifier_status": "ok",
+        "reasoning": "頁面明確揭露能源類型主要為外購電力且由台灣電力公司提供，並指出其佔總能源消耗比例100%，符合該指標所要求的百分比揭露。",
+        "raw_response": "{\"label\":\"yes\",\"reasoning\":\"頁面明確揭露能源類型主要為外購電力且由台灣電力公司提供，並指出其佔總能源消耗比例100%，符合該指標所要求的百分比揭露。\"}"
+      }
+    ]
+  }
+}

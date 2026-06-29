@@ -1,0 +1,248 @@
+{
+  "config": {
+    "run_id": "task1_subtask2_20260607T145323Z",
+    "created_at": "2026-06-07T14:53:23.478448+00:00",
+    "split": "test",
+    "language": "english",
+    "languages": [
+      "english"
+    ],
+    "cids": [],
+    "limit_records": 2,
+    "page_text_source": "auto",
+    "max_chars": 12000,
+    "max_completion_tokens": 220,
+    "classifier_method": "openai_text_page_classification",
+    "prompt_version": "v1_three_class_page_verification",
+    "requested_model": "",
+    "model": "gpt-5.4",
+    "classifier_provider": "azure_openai",
+    "classifier_endpoint_alias": "GPT_54_ENDPOINT",
+    "classifier_api_key_alias": "GPT_54_KEY",
+    "classifier_deployment": "gpt-5.4",
+    "vlm_env_propagated": true,
+    "di_ready": true,
+    "di_env_propagated": true
+  },
+  "summary": {
+    "run_id": "task1_subtask2_20260607T145323Z",
+    "split": "test",
+    "language": "english",
+    "languages": [
+      "english"
+    ],
+    "records": 2,
+    "documents": 1,
+    "macro": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "weighted_f1": 0.0,
+    "accuracy": 0.0,
+    "page_text_sources": {
+      "manifest_excerpt": 2
+    },
+    "missing_page_text_records": 0,
+    "failed_predictions": 0,
+    "per_language": {
+      "english": {
+        "records": 2,
+        "documents": 1,
+        "macro": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "weighted_f1": 0.0,
+        "accuracy": 0.0,
+        "per_label": {
+          "no": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "yes but not complete": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 1
+          },
+          "yes": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 1
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "no",
+            "yes but not complete",
+            "yes"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ]
+        },
+        "label_distribution": {
+          "yes": 1,
+          "yes but not complete": 1
+        },
+        "prediction_distribution": {
+          "no": 2
+        },
+        "page_text_sources": {
+          "manifest_excerpt": 2
+        },
+        "missing_page_text_records": 0,
+        "failed_predictions": 0
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "no",
+        "yes but not complete",
+        "yes"
+      ],
+      "matrix": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "records": [
+    {
+      "id": "test_english_000158",
+      "split": "test",
+      "language": "english",
+      "doc_id": "english::06-21-gb-lvmh-rse2022",
+      "cid": "06-21_gb-_lvmh_rse2022",
+      "sid": "CG-AA-430b.3",
+      "code": "CG-AA-430b.3",
+      "page": 32,
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/english/06-21_gb-_lvmh_rse2022.pdf",
+      "topic": "Labour Conditions in the Supply Chain",
+      "metric": "Description of the greatest (1) labour and (2) environmental, health and safety risks in the supply chain",
+      "category": null,
+      "unit": "N/A",
+      "value": "N/A",
+      "label": "yes",
+      "predicted_label": "no",
+      "correct": false,
+      "page_text_source": "manifest_excerpt",
+      "page_text_chars": 353,
+      "page_text_excerpt": "Designed to provide a common ethical foundation for the Group and its Maisons, the LVMH Code of Conduct outlines the …[truncated]",
+      "classifier_status": "ok",
+      "reasoning": "The page only describes the LVMH Code of Conduct for employees and does not discuss labour or environmental, health and safety risks in the supply chain.",
+      "raw_response": "{\"label\":\"no\",\"reasoning\":\"The page only describes the LVMH Code of Conduct for employees and does not discuss labour or environmental, health and safety risks in the supply chain.\"}"
+    },
+    {
+      "id": "test_english_000159",
+      "split": "test",
+      "language": "english",
+      "doc_id": "english::06-21-gb-lvmh-rse2022",
+      "cid": "06-21_gb-_lvmh_rse2022",
+      "sid": "CG-AA-430b.2",
+      "code": "CG-AA-430b.2",
+      "page": 32,
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/english/06-21_gb-_lvmh_rse2022.pdf",
+      "topic": "Labour Conditions in the Supply Chain",
+      "metric": "(1) Priority non-conformance rate and (2) associated corrective action rate for suppliers' labour code of conduct audits",
+      "category": null,
+      "unit": "N/A",
+      "value": "N/A",
+      "label": "yes but not complete",
+      "predicted_label": "no",
+      "correct": false,
+      "page_text_source": "manifest_excerpt",
+      "page_text_chars": 214,
+      "page_text_excerpt": "Each Maison in the Group urges its suppliers to uphold the ethical principles set out in the Supplier Code of Conduct…[truncated]",
+      "classifier_status": "ok",
+      "reasoning": "The page mentions expecting suppliers to follow a Supplier Code of Conduct, but it provides no audit non-conformance rate or corrective action rate related to suppliers' labour code of conduct audits.",
+      "raw_response": "{\"label\":\"no\",\"reasoning\":\"The page mentions expecting suppliers to follow a Supplier Code of Conduct, but it provides no audit non-conformance rate or corrective action rate related to suppliers' labour code of conduct audits.\"}"
+    }
+  ],
+  "records_by_language": {
+    "english": [
+      {
+        "id": "test_english_000158",
+        "split": "test",
+        "language": "english",
+        "doc_id": "english::06-21-gb-lvmh-rse2022",
+        "cid": "06-21_gb-_lvmh_rse2022",
+        "sid": "CG-AA-430b.3",
+        "code": "CG-AA-430b.3",
+        "page": 32,
+        "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/english/06-21_gb-_lvmh_rse2022.pdf",
+        "topic": "Labour Conditions in the Supply Chain",
+        "metric": "Description of the greatest (1) labour and (2) environmental, health and safety risks in the supply chain",
+        "category": null,
+        "unit": "N/A",
+        "value": "N/A",
+        "label": "yes",
+        "predicted_label": "no",
+        "correct": false,
+        "page_text_source": "manifest_excerpt",
+        "page_text_chars": 353,
+        "page_text_excerpt": "Designed to provide a common ethical foundation for the Group and its Maisons, the LVMH Code of Conduct outlines the …[truncated]",
+        "classifier_status": "ok",
+        "reasoning": "The page only describes the LVMH Code of Conduct for employees and does not discuss labour or environmental, health and safety risks in the supply chain.",
+        "raw_response": "{\"label\":\"no\",\"reasoning\":\"The page only describes the LVMH Code of Conduct for employees and does not discuss labour or environmental, health and safety risks in the supply chain.\"}"
+      },
+      {
+        "id": "test_english_000159",
+        "split": "test",
+        "language": "english",
+        "doc_id": "english::06-21-gb-lvmh-rse2022",
+        "cid": "06-21_gb-_lvmh_rse2022",
+        "sid": "CG-AA-430b.2",
+        "code": "CG-AA-430b.2",
+        "page": 32,
+        "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/english/06-21_gb-_lvmh_rse2022.pdf",
+        "topic": "Labour Conditions in the Supply Chain",
+        "metric": "(1) Priority non-conformance rate and (2) associated corrective action rate for suppliers' labour code of conduct audits",
+        "category": null,
+        "unit": "N/A",
+        "value": "N/A",
+        "label": "yes but not complete",
+        "predicted_label": "no",
+        "correct": false,
+        "page_text_source": "manifest_excerpt",
+        "page_text_chars": 214,
+        "page_text_excerpt": "Each Maison in the Group urges its suppliers to uphold the ethical principles set out in the Supplier Code of Conduct…[truncated]",
+        "classifier_status": "ok",
+        "reasoning": "The page mentions expecting suppliers to follow a Supplier Code of Conduct, but it provides no audit non-conformance rate or corrective action rate related to suppliers' labour code of conduct audits.",
+        "raw_response": "{\"label\":\"no\",\"reasoning\":\"The page mentions expecting suppliers to follow a Supplier Code of Conduct, but it provides no audit non-conformance rate or corrective action rate related to suppliers' labour code of conduct audits.\"}"
+      }
+    ]
+  }
+}

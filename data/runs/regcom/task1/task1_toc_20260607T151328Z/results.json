@@ -1,0 +1,1166 @@
+{
+  "config": {
+    "run_id": "task1_toc_20260607T151328Z",
+    "created_at": "2026-06-07T15:13:28.164408+00:00",
+    "split": "test",
+    "language": "english",
+    "manifest_path": "/home/panth/Projects/PhD/LSR/data/derived/regcom/task1/splits/english_strict_v1/by_language/english/subtask1_test.jsonl",
+    "cids": [],
+    "limit_docs": 1,
+    "max_sections": 3,
+    "max_pages_per_section": 12,
+    "max_verified_pages": 5,
+    "verifier": "heuristic",
+    "verifier_method": "heuristic",
+    "requested_model": "",
+    "model": "",
+    "page_dpi": 150,
+    "verifier_provider": "local",
+    "verifier_endpoint_alias": "",
+    "verifier_api_key_alias": "",
+    "verifier_deployment": "",
+    "vlm_env_propagated": false,
+    "resolved_vlm_env": {
+      "provider": "local",
+      "endpoint_source": "",
+      "api_key_source": "",
+      "deployment_source": "",
+      "endpoint_required": false,
+      "vlm_ready": false
+    }
+  },
+  "summary": {
+    "run_id": "task1_toc_20260607T151328Z",
+    "split": "test",
+    "language": "english",
+    "documents": 1,
+    "metrics": 15,
+    "macro": {
+      "precision": 0.06666666666666667,
+      "recall": 0.06904761904761904,
+      "f1": 0.06666666666666667
+    }
+  },
+  "documents": [
+    {
+      "doc_id": "english::06-21-gb-lvmh-rse2022",
+      "cid": "06-21_gb-_lvmh_rse2022",
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/english/06-21_gb-_lvmh_rse2022.pdf",
+      "toc_entry_count": 0,
+      "toc_entries": [],
+      "metrics": [
+        {
+          "sid": "CG-AA-250a.1",
+          "topic": "Management of Chemicals in Products",
+          "metric": "Discussion of processes to maintain compliance with restricted substances regulations",
+          "gold_pages": [
+            81,
+            87,
+            89,
+            106
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            35,
+            106,
+            75,
+            84,
+            108
+          ],
+          "predicted_pages": [
+            35,
+            75,
+            84,
+            106,
+            108
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 35,
+              "score": 0.058351,
+              "excerpt": "30 • 31 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t creating…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 106,
+              "score": 0.05755,
+              "excerpt": "guaranteeing complete product safety priorities hazardous chemicals may be released throughout the product life cycle…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 75,
+              "score": 0.056481,
+              "excerpt": "70 • 71 “with our maisons – some of them centuries-old – we’ve always been aware of what we owe nature, the sheer bea…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 84,
+              "score": 0.056478,
+              "excerpt": "a new paradigm creative circularity under its life 360 program, lvmh has set itself a strategic goal of applying eco-…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 108,
+              "score": 0.054592,
+              "excerpt": "traceability case study – cashmere wool in a sweater lvmh takes various measures to provide the highest level of trac…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 1,
+            "fp": 4,
+            "fn": 3,
+            "precision": 0.2,
+            "recall": 0.25,
+            "f1": 0.22222222222222224
+          }
+        },
+        {
+          "sid": "CG-AA-250a.1",
+          "topic": "Management of Chemicals in Products",
+          "metric": "Discussion of processes to maintain compliance with restricted substances regulations",
+          "gold_pages": [
+            86
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            35,
+            106,
+            75,
+            84,
+            108
+          ],
+          "predicted_pages": [
+            35,
+            75,
+            84,
+            106,
+            108
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 35,
+              "score": 0.058351,
+              "excerpt": "30 • 31 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t creating…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 106,
+              "score": 0.05755,
+              "excerpt": "guaranteeing complete product safety priorities hazardous chemicals may be released throughout the product life cycle…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 75,
+              "score": 0.056481,
+              "excerpt": "70 • 71 “with our maisons – some of them centuries-old – we’ve always been aware of what we owe nature, the sheer bea…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 84,
+              "score": 0.056478,
+              "excerpt": "a new paradigm creative circularity under its life 360 program, lvmh has set itself a strategic goal of applying eco-…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 108,
+              "score": 0.054592,
+              "excerpt": "traceability case study – cashmere wool in a sweater lvmh takes various measures to provide the highest level of trac…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-AA-250a.2",
+          "topic": "Management of Chemicals in Products",
+          "metric": "Discussion of processes to assess and manage risks or hazards associated with chemicals in products",
+          "gold_pages": [
+            81,
+            82,
+            87,
+            106
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            20,
+            47,
+            84,
+            57,
+            75
+          ],
+          "predicted_pages": [
+            20,
+            47,
+            57,
+            75,
+            84
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 20,
+              "score": 0.04694,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y group governance as the custodians of the group’s long-term vis…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 47,
+              "score": 0.046184,
+              "excerpt": "gender equity 45% of the group’s key positions are held by women (vs. 44% in 2021) 65% of executives and managers are…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 84,
+              "score": 0.044996,
+              "excerpt": "a new paradigm creative circularity under its life 360 program, lvmh has set itself a strategic goal of applying eco-…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 57,
+              "score": 0.044128,
+              "excerpt": "52 • 53 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t moët hen…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 75,
+              "score": 0.042757,
+              "excerpt": "70 • 71 “with our maisons – some of them centuries-old – we’ve always been aware of what we owe nature, the sheer bea…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-AA-250a.2",
+          "topic": "Management of Chemicals in Products",
+          "metric": "Discussion of processes to assess and manage risks or hazards associated with chemicals in products",
+          "gold_pages": [],
+          "candidate_sections": [],
+          "candidate_pages": [
+            20,
+            47,
+            84,
+            57,
+            75
+          ],
+          "predicted_pages": [
+            20,
+            47,
+            57,
+            75,
+            84
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 20,
+              "score": 0.04694,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y group governance as the custodians of the group’s long-term vis…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 47,
+              "score": 0.046184,
+              "excerpt": "gender equity 45% of the group’s key positions are held by women (vs. 44% in 2021) 65% of executives and managers are…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 84,
+              "score": 0.044996,
+              "excerpt": "a new paradigm creative circularity under its life 360 program, lvmh has set itself a strategic goal of applying eco-…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 57,
+              "score": 0.044128,
+              "excerpt": "52 • 53 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t moët hen…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 75,
+              "score": 0.042757,
+              "excerpt": "70 • 71 “with our maisons – some of them centuries-old – we’ve always been aware of what we owe nature, the sheer bea…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-AA-430a.1",
+          "topic": "Environmental Impacts in the Supply Chain",
+          "metric": "Percentage of (1) Tier 1 supplier facilities and (2) supplier facilities beyond Tier 1 in compliance with wastewater discharge permits or contractual agreements",
+          "gold_pages": [
+            106
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            109,
+            35,
+            7,
+            1,
+            108
+          ],
+          "predicted_pages": [
+            1,
+            7,
+            35,
+            108,
+            109
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 109,
+              "score": 0.08285,
+              "excerpt": "104 • 105 “segregated” cashmere the sweater contains 100 g of certified cashmere, sourced from various certified farm…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 35,
+              "score": 0.078224,
+              "excerpt": "30 • 31 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t creating…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 7,
+              "score": 0.076816,
+              "excerpt": "02 • 03 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t meaningf…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 1,
+              "score": 0.076471,
+              "excerpt": "2 0 2 2 s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t committed to positive imp…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 108,
+              "score": 0.075686,
+              "excerpt": "traceability case study – cashmere wool in a sweater lvmh takes various measures to provide the highest level of trac…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-AA-430b.1",
+          "topic": "Labour Conditions in the Supply Chain",
+          "metric": "Percentage of (1) Tier 1 supplier facilities and (2) supplier facilities beyond Tier 1 that have been audited to a labour code of conduct, (3) percentage of total audits conducted by a third-party auditor",
+          "gold_pages": [
+            79
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            128,
+            109,
+            130,
+            111,
+            35
+          ],
+          "predicted_pages": [
+            35,
+            109,
+            111,
+            128,
+            130
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 128,
+              "score": 0.080121,
+              "excerpt": "lvmh sets a high bar for its suppliers and sub-contractors lvmh actively manages its purchases and its supplier relat…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 109,
+              "score": 0.078513,
+              "excerpt": "104 • 105 “segregated” cashmere the sweater contains 100 g of certified cashmere, sourced from various certified farm…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 130,
+              "score": 0.070649,
+              "excerpt": "first of these. the second is evaluating the most critical suppliers, which includes requiring them to complete the e…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 111,
+              "score": 0.067823,
+              "excerpt": "106 • 107 fendi enhancing transparency in the fashion industry — each year, the fashion transparency index examines t…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 35,
+              "score": 0.06526,
+              "excerpt": "30 • 31 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t creating…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-AA-430b.1",
+          "topic": "Labour Conditions in the Supply Chain",
+          "metric": "Percentage of (1) Tier 1 supplier facilities and (2) supplier facilities beyond Tier 1 that have been audited to a labour code of conduct, (3) percentage of total audits conducted by a third-party auditor",
+          "gold_pages": [
+            128,
+            129,
+            130,
+            130,
+            132,
+            132,
+            132
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            128,
+            109,
+            130,
+            111,
+            35
+          ],
+          "predicted_pages": [
+            35,
+            109,
+            111,
+            128,
+            130
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 128,
+              "score": 0.080121,
+              "excerpt": "lvmh sets a high bar for its suppliers and sub-contractors lvmh actively manages its purchases and its supplier relat…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 109,
+              "score": 0.078513,
+              "excerpt": "104 • 105 “segregated” cashmere the sweater contains 100 g of certified cashmere, sourced from various certified farm…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 130,
+              "score": 0.070649,
+              "excerpt": "first of these. the second is evaluating the most critical suppliers, which includes requiring them to complete the e…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 111,
+              "score": 0.067823,
+              "excerpt": "106 • 107 fendi enhancing transparency in the fashion industry — each year, the fashion transparency index examines t…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 35,
+              "score": 0.06526,
+              "excerpt": "30 • 31 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t creating…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 2,
+            "fp": 3,
+            "fn": 2,
+            "precision": 0.4,
+            "recall": 0.5,
+            "f1": 0.4444444444444445
+          }
+        },
+        {
+          "sid": "CG-AA-430b.2",
+          "topic": "Labour Conditions in the Supply Chain",
+          "metric": "(1) Priority non-conformance rate and (2) associated corrective action rate for suppliers' labour code of conduct audits",
+          "gold_pages": [
+            33
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            109,
+            35,
+            130,
+            108,
+            128
+          ],
+          "predicted_pages": [
+            35,
+            108,
+            109,
+            128,
+            130
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 109,
+              "score": 0.092415,
+              "excerpt": "104 • 105 “segregated” cashmere the sweater contains 100 g of certified cashmere, sourced from various certified farm…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 35,
+              "score": 0.085456,
+              "excerpt": "30 • 31 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t creating…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 130,
+              "score": 0.076961,
+              "excerpt": "first of these. the second is evaluating the most critical suppliers, which includes requiring them to complete the e…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 108,
+              "score": 0.076106,
+              "excerpt": "traceability case study – cashmere wool in a sweater lvmh takes various measures to provide the highest level of trac…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 128,
+              "score": 0.073242,
+              "excerpt": "lvmh sets a high bar for its suppliers and sub-contractors lvmh actively manages its purchases and its supplier relat…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-AA-430b.2",
+          "topic": "Labour Conditions in the Supply Chain",
+          "metric": "(1) Priority non-conformance rate and (2) associated corrective action rate for suppliers' labour code of conduct audits",
+          "gold_pages": [
+            32,
+            132
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            109,
+            35,
+            130,
+            108,
+            128
+          ],
+          "predicted_pages": [
+            35,
+            108,
+            109,
+            128,
+            130
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 109,
+              "score": 0.092415,
+              "excerpt": "104 • 105 “segregated” cashmere the sweater contains 100 g of certified cashmere, sourced from various certified farm…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 35,
+              "score": 0.085456,
+              "excerpt": "30 • 31 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t creating…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 130,
+              "score": 0.076961,
+              "excerpt": "first of these. the second is evaluating the most critical suppliers, which includes requiring them to complete the e…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 108,
+              "score": 0.076106,
+              "excerpt": "traceability case study – cashmere wool in a sweater lvmh takes various measures to provide the highest level of trac…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 128,
+              "score": 0.073242,
+              "excerpt": "lvmh sets a high bar for its suppliers and sub-contractors lvmh actively manages its purchases and its supplier relat…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-AA-430b.3",
+          "topic": "Labour Conditions in the Supply Chain",
+          "metric": "Description of the greatest (1) labour and (2) environmental, health and safety risks in the supply chain",
+          "gold_pages": [
+            33,
+            57,
+            89,
+            90,
+            101,
+            107,
+            109
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            50,
+            38,
+            109,
+            123,
+            151
+          ],
+          "predicted_pages": [
+            38,
+            50,
+            109,
+            123,
+            151
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 50,
+              "score": 0.101212,
+              "excerpt": "2. taking action to ensure the health, safety & well-being of our employees",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 38,
+              "score": 0.083214,
+              "excerpt": "2025 csr roadmap\b������������������������������������������������������������������������������������������36 1. indi…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 109,
+              "score": 0.081479,
+              "excerpt": "104 • 105 “segregated” cashmere the sweater contains 100 g of certified cashmere, sourced from various certified farm…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 123,
+              "score": 0.076471,
+              "excerpt": "118 • 119 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 151,
+              "score": 0.076471,
+              "excerpt": "146 • 147 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 1,
+            "fp": 4,
+            "fn": 6,
+            "precision": 0.2,
+            "recall": 0.14285714285714285,
+            "f1": 0.16666666666666666
+          }
+        },
+        {
+          "sid": "CG-AA-430b.3",
+          "topic": "Labour Conditions in the Supply Chain",
+          "metric": "Description of the greatest (1) labour and (2) environmental, health and safety risks in the supply chain",
+          "gold_pages": [
+            32,
+            55,
+            77,
+            83,
+            97,
+            98,
+            99,
+            102,
+            103,
+            128
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            50,
+            38,
+            109,
+            123,
+            151
+          ],
+          "predicted_pages": [
+            38,
+            50,
+            109,
+            123,
+            151
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 50,
+              "score": 0.101212,
+              "excerpt": "2. taking action to ensure the health, safety & well-being of our employees",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 38,
+              "score": 0.083214,
+              "excerpt": "2025 csr roadmap\b������������������������������������������������������������������������������������������36 1. indi…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 109,
+              "score": 0.081479,
+              "excerpt": "104 • 105 “segregated” cashmere the sweater contains 100 g of certified cashmere, sourced from various certified farm…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 123,
+              "score": 0.076471,
+              "excerpt": "118 • 119 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 151,
+              "score": 0.076471,
+              "excerpt": "146 • 147 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 10,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-AA-440a.3",
+          "topic": "Raw Materials Sourcing",
+          "metric": "(1) List of priority raw materials; for each priority raw material: (2) environmental or social factor(s) most likely to threaten sourcing, (3) discussion on business risks or opportunities associated with environmental or social factors and (4) management strategy for addressing business risks and opportunities",
+          "gold_pages": [
+            27,
+            79,
+            90,
+            108
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            127,
+            28,
+            35,
+            86,
+            100
+          ],
+          "predicted_pages": [
+            28,
+            35,
+            86,
+            100,
+            127
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 127,
+              "score": 0.1065,
+              "excerpt": "122 • 123 in finer detail sourcing policy\b...........................................................................…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 28,
+              "score": 0.099599,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y lvmh’s contribution to the sdgs the group supports the 17 susta…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 35,
+              "score": 0.093253,
+              "excerpt": "30 • 31 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t creating…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 86,
+              "score": 0.080955,
+              "excerpt": "louis vuitton lv trainers, a product made from responsible recycled materials – lv trainers are now made with 90% rec…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 100,
+              "score": 0.080741,
+              "excerpt": "scope 1 + scope 2 scope 3 100% base 100% base including investments including investments wines and spirits 8% 11% fa…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-AA-440a.3",
+          "topic": "Raw Materials Sourcing",
+          "metric": "(1) List of priority raw materials; for each priority raw material: (2) environmental or social factor(s) most likely to threaten sourcing, (3) discussion on business risks or opportunities associated with environmental or social factors and (4) management strategy for addressing business risks and opportunities",
+          "gold_pages": [
+            77,
+            91,
+            94,
+            95,
+            102,
+            105,
+            110,
+            111
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            127,
+            28,
+            35,
+            86,
+            100
+          ],
+          "predicted_pages": [
+            28,
+            35,
+            86,
+            100,
+            127
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 127,
+              "score": 0.1065,
+              "excerpt": "122 • 123 in finer detail sourcing policy\b...........................................................................…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 28,
+              "score": 0.099599,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y lvmh’s contribution to the sdgs the group supports the 17 susta…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 35,
+              "score": 0.093253,
+              "excerpt": "30 • 31 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t creating…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 86,
+              "score": 0.080955,
+              "excerpt": "louis vuitton lv trainers, a product made from responsible recycled materials – lv trainers are now made with 90% rec…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 100,
+              "score": 0.080741,
+              "excerpt": "scope 1 + scope 2 scope 3 100% base 100% base including investments including investments wines and spirits 8% 11% fa…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 8,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-AA-440a.4",
+          "topic": "Raw Materials Sourcing",
+          "metric": "(1) Amount of priority raw materials purchased, by material, and (2) amount of each priority raw material that is certified to a third-party environmental or social standard, by standard",
+          "gold_pages": [
+            27,
+            79,
+            79,
+            89,
+            108,
+            109,
+            150,
+            153
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            85,
+            127,
+            7,
+            1,
+            109
+          ],
+          "predicted_pages": [
+            1,
+            7,
+            85,
+            109,
+            127
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 85,
+              "score": 0.098282,
+              "excerpt": "80 • 81 rec ycl ed and ce rtif ied new ra w m ater ials , bi oba sed , ra w m ate ria ls eff ici en t m ais on s’ f a…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 127,
+              "score": 0.095753,
+              "excerpt": "122 • 123 in finer detail sourcing policy\b...........................................................................…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 7,
+              "score": 0.087872,
+              "excerpt": "02 • 03 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t meaningf…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 1,
+              "score": 0.075145,
+              "excerpt": "2 0 2 2 s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t committed to positive imp…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 109,
+              "score": 0.074168,
+              "excerpt": "104 • 105 “segregated” cashmere the sweater contains 100 g of certified cashmere, sourced from various certified farm…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 1,
+            "fp": 4,
+            "fn": 6,
+            "precision": 0.2,
+            "recall": 0.14285714285714285,
+            "f1": 0.16666666666666666
+          }
+        },
+        {
+          "sid": "CG-AA-440a.4",
+          "topic": "Raw Materials Sourcing",
+          "metric": "(1) Amount of priority raw materials purchased, by material, and (2) amount of each priority raw material that is certified to a third-party environmental or social standard, by standard",
+          "gold_pages": [],
+          "candidate_sections": [],
+          "candidate_pages": [
+            85,
+            127,
+            7,
+            1,
+            109
+          ],
+          "predicted_pages": [
+            1,
+            7,
+            85,
+            109,
+            127
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 85,
+              "score": 0.098282,
+              "excerpt": "80 • 81 rec ycl ed and ce rtif ied new ra w m ater ials , bi oba sed , ra w m ate ria ls eff ici en t m ais on s’ f a…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 127,
+              "score": 0.095753,
+              "excerpt": "122 • 123 in finer detail sourcing policy\b...........................................................................…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 7,
+              "score": 0.087872,
+              "excerpt": "02 • 03 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t meaningf…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 1,
+              "score": 0.075145,
+              "excerpt": "2 0 2 2 s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t committed to positive imp…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 109,
+              "score": 0.074168,
+              "excerpt": "104 • 105 “segregated” cashmere the sweater contains 100 g of certified cashmere, sourced from various certified farm…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      ],
+      "summary": {
+        "precision": 0.06666666666666667,
+        "recall": 0.06904761904761904,
+        "f1": 0.06666666666666667
+      }
+    }
+  ]
+}

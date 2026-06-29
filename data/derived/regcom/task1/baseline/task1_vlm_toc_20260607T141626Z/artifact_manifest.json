@@ -1,0 +1,31 @@
+{
+  "generated_at": "2026-06-07T15:12:47.436037+00:00",
+  "run_id": "task1_vlm_toc_20260607T141626Z",
+  "method_metadata": {
+    "pipeline_family": "vlm_guided_toc_retrieval",
+    "toc_locator_method": "vlm",
+    "toc_extractor_method": "vlm",
+    "toc_hierarchy_method": "numeric_prefix",
+    "section_reasoner_method": "vlm_toc_section_reasoning",
+    "candidate_expansion_method": "toc_section_text_overlap_neighbor_window",
+    "section_local_expansion_method": "vlm_section_local_expansion_v1_line_protocol",
+    "fallback_method": "full_document_lexical_search",
+    "verifier_method": "heuristic",
+    "model": "gpt-5.4",
+    "method_label": "vlm__vlm__numeric_prefix__vlm_toc_section_reasoning__vlm_section_local_expansion_v1_line_protocol__heuristic_verifier"
+  },
+  "run_dir": "/home/panth/Projects/PhD/LSR/data/runs/regcom/task1/task1_vlm_toc_20260607T141626Z",
+  "source_files": {
+    "config": "/home/panth/Projects/PhD/LSR/data/runs/regcom/task1/task1_vlm_toc_20260607T141626Z/config.json",
+    "results": "/home/panth/Projects/PhD/LSR/data/runs/regcom/task1/task1_vlm_toc_20260607T141626Z/results.json",
+    "summary": "/home/panth/Projects/PhD/LSR/data/runs/regcom/task1/task1_vlm_toc_20260607T141626Z/summary.json"
+  },
+  "output_dir": "/home/panth/Projects/PhD/LSR/data/derived/regcom/task1/baseline/task1_vlm_toc_20260607T141626Z",
+  "outputs": {
+    "macro_summary": "/home/panth/Projects/PhD/LSR/data/derived/regcom/task1/baseline/task1_vlm_toc_20260607T141626Z/macro_summary.csv",
+    "document_summary": "/home/panth/Projects/PhD/LSR/data/derived/regcom/task1/baseline/task1_vlm_toc_20260607T141626Z/document_summary.csv",
+    "metric_details": "/home/panth/Projects/PhD/LSR/data/derived/regcom/task1/baseline/task1_vlm_toc_20260607T141626Z/metric_details.csv",
+    "locator_profile": "/home/panth/Projects/PhD/LSR/data/derived/regcom/task1/baseline/task1_vlm_toc_20260607T141626Z/locator_profile.csv",
+    "error_breakdown": "/home/panth/Projects/PhD/LSR/data/derived/regcom/task1/baseline/task1_vlm_toc_20260607T141626Z/error_breakdown.csv"
+  }
+}

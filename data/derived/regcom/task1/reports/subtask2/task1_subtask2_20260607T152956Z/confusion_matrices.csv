@@ -1,0 +1,19 @@
+scope,language,true_label,predicted_label,count
+overall,all,no,no,46
+overall,all,no,yes but not complete,4
+overall,all,no,yes,7
+overall,all,yes but not complete,no,4
+overall,all,yes but not complete,yes but not complete,6
+overall,all,yes but not complete,yes,4
+overall,all,yes,no,10
+overall,all,yes,yes but not complete,9
+overall,all,yes,yes,31
+language,thai,no,no,46
+language,thai,no,yes but not complete,4
+language,thai,no,yes,7
+language,thai,yes but not complete,no,4
+language,thai,yes but not complete,yes but not complete,6
+language,thai,yes but not complete,yes,4
+language,thai,yes,no,10
+language,thai,yes,yes but not complete,9
+language,thai,yes,yes,31

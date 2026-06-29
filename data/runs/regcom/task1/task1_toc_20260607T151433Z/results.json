@@ -1,0 +1,5007 @@
+{
+  "config": {
+    "run_id": "task1_toc_20260607T151433Z",
+    "created_at": "2026-06-07T15:14:33.122436+00:00",
+    "split": "test",
+    "language": "thai",
+    "manifest_path": null,
+    "cids": [],
+    "limit_docs": 0,
+    "max_sections": 3,
+    "max_pages_per_section": 12,
+    "max_verified_pages": 5,
+    "verifier": "heuristic",
+    "verifier_method": "heuristic",
+    "requested_model": "",
+    "model": "",
+    "page_dpi": 150,
+    "verifier_provider": "local",
+    "verifier_endpoint_alias": "",
+    "verifier_api_key_alias": "",
+    "verifier_deployment": "",
+    "vlm_env_propagated": false,
+    "resolved_vlm_env": {
+      "provider": "local",
+      "endpoint_source": "",
+      "api_key_source": "",
+      "deployment_source": "",
+      "endpoint_required": false,
+      "vlm_ready": false
+    }
+  },
+  "summary": {
+    "run_id": "task1_toc_20260607T151433Z",
+    "split": "test",
+    "language": "thai",
+    "documents": 11,
+    "metrics": 67,
+    "macro": {
+      "precision": 0.13432835820895522,
+      "recall": 0.13432835820895522,
+      "f1": 0.13432835820895522
+    }
+  },
+  "documents": [
+    {
+      "doc_id": "thai::bafs",
+      "cid": "bafs",
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/thai/bafs.pdf",
+      "toc_entry_count": 0,
+      "toc_entries": [],
+      "metrics": [
+        {
+          "sid": "EM-RM-110a.1",
+          "topic": "Greenhouse Gas Emissions",
+          "metric": "Gross global Scope 1 emissions,\npercentage covered under emissionslimiting regulations",
+          "gold_pages": [
+            62
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            222,
+            216,
+            220,
+            217,
+            219
+          ],
+          "predicted_pages": [
+            216,
+            217,
+            219,
+            220,
+            222
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 222,
+              "score": 0.046761,
+              "excerpt": "supply chain management gri 3: material topics 2021 3-3 management of material topics 189 gri 308: supplier environme…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 216,
+              "score": 0.044985,
+              "excerpt": "gri 2: general disclosures 2021 2-17 collective knowledge of the highest governance body form 56-1 147 2-18 evaluatio…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 220,
+              "score": 0.034262,
+              "excerpt": "employee engagement, diversity & inclusion gri 3: material topics 2021 3-3 management of material topics 96 gri 401: …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 217,
+              "score": 0.034071,
+              "excerpt": "gri 305: emissions 2016 305-4 ghg emissions intensity 210 305-5 reduction of ghg emissions 61 305-6 emissions of ozon…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 219,
+              "score": 0.031771,
+              "excerpt": "gri 403: occupational health and safety 2018 403-3 occupational health services 127 403-4 worker participation, consu…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "EM-RM-110a.2",
+          "topic": "Greenhouse Gas Emissions",
+          "metric": "Discussion of long- and short-term strategy or plan to manage Scope 1 emissions, emissions reduction targets, and an analysis of performance against those targets",
+          "gold_pages": [
+            62
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            222,
+            216,
+            218,
+            220,
+            217
+          ],
+          "predicted_pages": [
+            216,
+            217,
+            218,
+            220,
+            222
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 222,
+              "score": 0.060498,
+              "excerpt": "supply chain management gri 3: material topics 2021 3-3 management of material topics 189 gri 308: supplier environme…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 216,
+              "score": 0.060482,
+              "excerpt": "gri 2: general disclosures 2021 2-17 collective knowledge of the highest governance body form 56-1 147 2-18 evaluatio…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 218,
+              "score": 0.055822,
+              "excerpt": "data security gri 3: material topics 2021 3-3 management of material topics 202 gri 418: customer privacy 2016 418-1 …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 220,
+              "score": 0.050313,
+              "excerpt": "employee engagement, diversity & inclusion gri 3: material topics 2021 3-3 management of material topics 96 gri 401: …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 217,
+              "score": 0.049855,
+              "excerpt": "gri 305: emissions 2016 305-4 ghg emissions intensity 210 305-5 reduction of ghg emissions 61 305-6 emissions of ozon…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "EM-RM-120a.1",
+          "topic": "Air Quality",
+          "metric": "Air emissions of  volatile organic compounds (VOCs)",
+          "gold_pages": [
+            210
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            217,
+            215,
+            218,
+            222,
+            216
+          ],
+          "predicted_pages": [
+            215,
+            217,
+            218
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 217,
+              "score": 0.028477,
+              "excerpt": "gri 305: emissions 2016 305-4 ghg emissions intensity 210 305-5 reduction of ghg emissions 61 305-6 emissions of ozon…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 215,
+              "score": 0.026686,
+              "excerpt": "gri standard/ other sources disclosure location omission gri sector standard ref. no. requirement(s) omitted reason e…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 218,
+              "score": 0.024541,
+              "excerpt": "data security gri 3: material topics 2021 3-3 management of material topics 202 gri 418: customer privacy 2016 418-1 …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 222,
+              "score": 0.019836,
+              "excerpt": "supply chain management gri 3: material topics 2021 3-3 management of material topics 189 gri 308: supplier environme…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 216,
+              "score": 0.018983,
+              "excerpt": "gri 2: general disclosures 2021 2-17 collective knowledge of the highest governance body form 56-1 147 2-18 evaluatio…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "EM-RM-140a.1",
+          "topic": "Water Management",
+          "metric": "Total water withdrawn",
+          "gold_pages": [],
+          "candidate_sections": [],
+          "candidate_pages": [
+            222,
+            216,
+            218,
+            191,
+            217
+          ],
+          "predicted_pages": [
+            216,
+            222
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 222,
+              "score": 0.028513,
+              "excerpt": "supply chain management gri 3: material topics 2021 3-3 management of material topics 189 gri 308: supplier environme…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 216,
+              "score": 0.025734,
+              "excerpt": "gri 2: general disclosures 2021 2-17 collective knowledge of the highest governance body form 56-1 147 2-18 evaluatio…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 218,
+              "score": 0.018542,
+              "excerpt": "data security gri 3: material topics 2021 3-3 management of material topics 202 gri 418: customer privacy 2016 418-1 …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 191,
+              "score": 0.018434,
+              "excerpt": "management process of esg risks in supply chain erm iso 9001 iso 45001 bcms pipeline transportation hydrant system oi…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 217,
+              "score": 0.01842,
+              "excerpt": "gri 305: emissions 2016 305-4 ghg emissions intensity 210 305-5 reduction of ghg emissions 61 305-6 emissions of ozon…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "EM-RM-150a.1",
+          "topic": "Hazardous Materials Management",
+          "metric": "Percentage recycled",
+          "gold_pages": [
+            60
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            217,
+            222,
+            221,
+            218,
+            220
+          ],
+          "predicted_pages": [
+            217,
+            218,
+            220,
+            221,
+            222
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 217,
+              "score": 0.041036,
+              "excerpt": "gri 305: emissions 2016 305-4 ghg emissions intensity 210 305-5 reduction of ghg emissions 61 305-6 emissions of ozon…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 222,
+              "score": 0.035955,
+              "excerpt": "supply chain management gri 3: material topics 2021 3-3 management of material topics 189 gri 308: supplier environme…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 221,
+              "score": 0.031033,
+              "excerpt": "business ethics gri 3: material topics 2021 3-3 management of material topics 182 gri 205: anti-corruption 2016 205-1…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 218,
+              "score": 0.028422,
+              "excerpt": "data security gri 3: material topics 2021 3-3 management of material topics 202 gri 418: customer privacy 2016 418-1 …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 220,
+              "score": 0.024391,
+              "excerpt": "employee engagement, diversity & inclusion gri 3: material topics 2021 3-3 management of material topics 96 gri 401: …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "EM-RM-320a.1",
+          "topic": "Workforce Health & Safety",
+          "metric": "Fatality rate",
+          "gold_pages": [
+            121
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            218,
+            219,
+            209,
+            118,
+            121
+          ],
+          "predicted_pages": [
+            218,
+            219
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 218,
+              "score": 0.031703,
+              "excerpt": "data security gri 3: material topics 2021 3-3 management of material topics 202 gri 418: customer privacy 2016 418-1 …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 219,
+              "score": 0.02601,
+              "excerpt": "gri 403: occupational health and safety 2018 403-3 occupational health services 127 403-4 worker participation, consu…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 209,
+              "score": 0.017243,
+              "excerpt": "สรุปผล การดำำ�เนิินงานมิิติสังคม ความปลอดภััย อาชีีวอนามััย และสภา พแวดล้อมในการทำำêงาน 2567 2566 2565 หน่วย ชั่่ħวโม…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 118,
+              "score": 0.014193,
+              "excerpt": "ความปลอดภัย อาชีวอนามัย และสภาพแวดล้อมในการทำ�งาน safety, occupational health and environment เป้าหมายและผลการดำ�เนิน…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 121,
+              "score": 0.012856,
+              "excerpt": "สถิติด้านความปลอดภัย บริิษัทมีีระบบบริิหารจัดการมาตรฐานความปลอดภัยระดับสากล ได้แก่่ ระบบการจัดการอาชีีวอนามัยและความป…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "EM-RM-320a.2",
+          "topic": "Workforce Health & Safety",
+          "metric": "Discussion of management systems used to integrate a culture of safety",
+          "gold_pages": [
+            121
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            218,
+            219,
+            222,
+            221,
+            215
+          ],
+          "predicted_pages": [
+            215,
+            218,
+            219,
+            221,
+            222
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 218,
+              "score": 0.059493,
+              "excerpt": "data security gri 3: material topics 2021 3-3 management of material topics 202 gri 418: customer privacy 2016 418-1 …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 219,
+              "score": 0.055904,
+              "excerpt": "gri 403: occupational health and safety 2018 403-3 occupational health services 127 403-4 worker participation, consu…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 222,
+              "score": 0.037822,
+              "excerpt": "supply chain management gri 3: material topics 2021 3-3 management of material topics 189 gri 308: supplier environme…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 221,
+              "score": 0.037442,
+              "excerpt": "business ethics gri 3: material topics 2021 3-3 management of material topics 182 gri 205: anti-corruption 2016 205-1…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 215,
+              "score": 0.03673,
+              "excerpt": "gri standard/ other sources disclosure location omission gri sector standard ref. no. requirement(s) omitted reason e…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      ],
+      "summary": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    {
+      "doc_id": "thai::cimbt",
+      "cid": "cimbt",
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/thai/cimbt.pdf",
+      "toc_entry_count": 5,
+      "toc_entries": [
+        {
+          "rank": 2,
+          "title": "รายงานความยั่งยืนประจําปี 2567 ฉบับนี้จัดทําตามมาตรฐานกรอบการรายงานของ Global Reporting Initiative (GRI) ซึ่งเป็นข้อม…[truncated]",
+          "section_number": "",
+          "page_label": "2567",
+          "page_number": 2567,
+          "pdf_page_start": 29,
+          "pdf_page_end": 29,
+          "level": 1
+        },
+        {
+          "rank": 10,
+          "title": "ข้อมูลสำ�คัญด้านความยั่งยืนของประเทศไทย ปี",
+          "section_number": "23",
+          "page_label": "2567",
+          "page_number": 2567,
+          "pdf_page_start": 29,
+          "pdf_page_end": 29,
+          "level": 1
+        },
+        {
+          "rank": 13,
+          "title": "เกี่ยวกับรายงานความยั่งยืนของ ธนาคาร ซีไอเอ็มบี ไทย ประจำ�ปี",
+          "section_number": "68",
+          "page_label": "2567",
+          "page_number": 2567,
+          "pdf_page_start": 29,
+          "pdf_page_end": 29,
+          "level": 1
+        },
+        {
+          "rank": 19,
+          "title": "เอกสารแนบ 1 External Assurance Certificate",
+          "section_number": "181",
+          "page_label": "2024",
+          "page_number": 2024,
+          "pdf_page_start": 1,
+          "pdf_page_end": 1,
+          "level": 1
+        },
+        {
+          "rank": 20,
+          "title": "เอกสารแนบ 2 Renewable Energy Certificate",
+          "section_number": "184",
+          "page_label": "2024",
+          "page_number": 2024,
+          "pdf_page_start": 1,
+          "pdf_page_end": 96,
+          "level": 1
+        }
+      ],
+      "metrics": [
+        {
+          "sid": "FN-CB-230a.1",
+          "topic": "Data Security",
+          "metric": "Number of data breaches",
+          "gold_pages": [
+            60
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            90,
+            91,
+            36,
+            59,
+            92
+          ],
+          "predicted_pages": [],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 90,
+              "score": 0.016642,
+              "excerpt": "รายงานความยั่งยืน 2567 179 180 รายงานความยั่งยืน 2567 gri standard/ other source disclosure location omission require…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 91,
+              "score": 0.007777,
+              "excerpt": "รายงานความยั่งยืน 2567 181 182 รายงานความยั่งยืน 2567 เอกสารแนบ 1 : external assurance certificate <wd'\u0003wśžžŵđśăŝ\u0003\u0004ƶě…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 36,
+              "score": 0.007017,
+              "excerpt": "72 รายงานความยั่งยืน 2567 รายงานความยั่งยืน 2567 71 การปรับปรุงข้อมูลและการเปิดเผยข้อมูล ข้อมูลเกี่ยวกับปริมาณก๊าซเรื…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 59,
+              "score": 0.005869,
+              "excerpt": "รายงานความยั่งยืน 2567 117 118 รายงานความยั่งยืน 2567 ความมั่นคงปลอดภัยทางไซเบอร์และการคุ้มครองข้อมูลส่วนบุคคล ซีไอเอ…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 92,
+              "score": 0.00486,
+              "excerpt": "รายงานความยั่งยืน 2567 183 184 รายงานความยั่งยืน 2567 \u0003 <wd'\u0003wśžžŵđśăŝ\u0003\u0004ƶěŝƚ\u0003>ƚě͕͘\u0003ă\u0003dśăŝ\u0003ůŝŵŝƚğě\u0003ůŝăďŝůŝƚǉ\u0003đžŵɖăŷǉ\u0003ă…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-230a.2",
+          "topic": "Data Security",
+          "metric": "Description of approach to identifying and addressing data security risks",
+          "gold_pages": [],
+          "candidate_sections": [],
+          "candidate_pages": [
+            90,
+            89,
+            92,
+            91,
+            36
+          ],
+          "predicted_pages": [
+            89,
+            90
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 90,
+              "score": 0.024699,
+              "excerpt": "รายงานความยั่งยืน 2567 179 180 รายงานความยั่งยืน 2567 gri standard/ other source disclosure location omission require…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 89,
+              "score": 0.020026,
+              "excerpt": "รายงานความยั่งยืน 2567 177 178 รายงานความยั่งยืน 2567 gri content index gri standard/ other source disclosure locatio…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 92,
+              "score": 0.019686,
+              "excerpt": "รายงานความยั่งยืน 2567 183 184 รายงานความยั่งยืน 2567 \u0003 <wd'\u0003wśžžŵđśăŝ\u0003\u0004ƶěŝƚ\u0003>ƚě͕͘\u0003ă\u0003dśăŝ\u0003ůŝŵŝƚğě\u0003ůŝăďŝůŝƚǉ\u0003đžŵɖăŷǉ\u0003ă…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 91,
+              "score": 0.017548,
+              "excerpt": "รายงานความยั่งยืน 2567 181 182 รายงานความยั่งยืน 2567 เอกสารแนบ 1 : external assurance certificate <wd'\u0003wśžžŵđśăŝ\u0003\u0004ƶě…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 36,
+              "score": 0.015866,
+              "excerpt": "72 รายงานความยั่งยืน 2567 รายงานความยั่งยืน 2567 71 การปรับปรุงข้อมูลและการเปิดเผยข้อมูล ข้อมูลเกี่ยวกับปริมาณก๊าซเรื…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-410b.4",
+          "topic": "Financed Emissions",
+          "metric": "Description of the methodology used to calculate financed emissions",
+          "gold_pages": [],
+          "candidate_sections": [
+            {
+              "rank": 19,
+              "title": "เอกสารแนบ 1 External Assurance Certificate",
+              "section_number": "181",
+              "page_label": "2024",
+              "page_number": 2024,
+              "pdf_page_start": 1,
+              "pdf_page_end": 1,
+              "level": 1,
+              "score": 0.021429
+            },
+            {
+              "rank": 20,
+              "title": "เอกสารแนบ 2 Renewable Energy Certificate",
+              "section_number": "184",
+              "page_label": "2024",
+              "page_number": 2024,
+              "pdf_page_start": 1,
+              "pdf_page_end": 96,
+              "level": 1,
+              "score": 0.007222
+            }
+          ],
+          "candidate_pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "predicted_pages": [
+            2
+          ],
+          "locator_source": "toc",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 2,
+              "score": 0.046991,
+              "excerpt": "ยินดีต้อนรับสู่รายงานความยั่งยืน ของธนาคาร ซีไอเอ็มบี ไทย จํากัด (มหาชน) รายงานความยั่งยืนประจําปี 2567 ฉบับนี้จัดทํา…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 6,
+              "score": 0.012682,
+              "excerpt": "12 รายงานความยั่งยืน 2567 รายงานความยั่งยืน 2567 11 และเพื่อให้สอดคล้องกับเป้าหมายการลดคาร์บอนของประเทศ ธนาคารได้กำ�ห…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 7,
+              "score": 0.009679,
+              "excerpt": "รายงานความยั่งยืน 2567 13 14 รายงานความยั่งยืน 2567 ในปัจจุบันความยั่งยืนได้กลายเป็นรากฐานสำ�คัญสำ�หรับการพัฒนาในระยะ…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 11,
+              "score": 0.008926,
+              "excerpt": "22 รายงานความยั่งยืน 2567 รายงานความยั่งยืน 2567 21 ทีม technology & data th ในปี 2567 มุ่งเน้นที่sustainable technol…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 10,
+              "score": 0.007676,
+              "excerpt": "รายงานความยั่งยืน 2567 19 20 รายงานความยั่งยืน 2567 ในฐานะหัวหน้าทีมด้านความยั่งยืนในธุรกิจธนาคารขายส่งและธุรกรรมทางก…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 8,
+              "score": 0.006454,
+              "excerpt": "ดร.วรพงษ์ จันยั่งยืน board sustainability champion 16 รายงานความยั่งยืน 2567 รายงานความยั่งยืน 2567 15 3. การบริหารคว…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 12,
+              "score": 0.005975,
+              "excerpt": "รายงานความยั่งยืน 2567 23 24 รายงานความยั่งยืน 2567 ในปี 2567 ประเทศไทยมีความก้าวหน้าในการพัฒนาด้านความยั่งยืนอย่างมี…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 4,
+              "score": 0.005533,
+              "excerpt": "8 รายงานความยั่งยืน 2567 รายงานความยั่งยืน 2567 7 บริการที่เป็นมิตร ต่อสิ่งแวดล้อม สังคม และความยั่งยืน (gssips) ซึ่ง…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 9,
+              "score": 0.005237,
+              "excerpt": "รายงานความยั่งยืน 2567 17 18 รายงานความยั่งยืน 2567 เสียงจาก cimb thai everyday champions “ความยั่งยืนไม่ใช่กลยุทธ์ขอ…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 5,
+              "score": 0.003023,
+              "excerpt": "รายงานความยั่งยืน 2567 9 10 รายงานความยั่งยืน 2567 เรียน ท่านผู้มีส่วนได้เสีย ในปี 2567 เป็นปีที่มีความสำ�คัญอย่างยิ่…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 3,
+              "score": 0.001157,
+              "excerpt": "รายงานความยั่งยืน 2567 5 6 รายงานความยั่งยืน 2567 เรียน ท่านผู้มีส่วนได้เสีย นับเป็นเกียรติและความภาคภูมิใจอย่างยิ่งท…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 1,
+              "score": 0.0,
+              "excerpt": "",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-510a.1",
+          "topic": "Business Ethics",
+          "metric": "Total amount of monetary losses as a result of legal proceedings associated with fraud, insider trading, antitrust, anticompetitive behaviour, market manipulation, malpractice, or other related financial industry laws or regulations",
+          "gold_pages": [],
+          "candidate_sections": [],
+          "candidate_pages": [
+            89,
+            90,
+            91,
+            92,
+            36
+          ],
+          "predicted_pages": [
+            89,
+            90,
+            91,
+            92
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 89,
+              "score": 0.062816,
+              "excerpt": "รายงานความยั่งยืน 2567 177 178 รายงานความยั่งยืน 2567 gri content index gri standard/ other source disclosure locatio…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 90,
+              "score": 0.05477,
+              "excerpt": "รายงานความยั่งยืน 2567 179 180 รายงานความยั่งยืน 2567 gri standard/ other source disclosure location omission require…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 91,
+              "score": 0.046938,
+              "excerpt": "รายงานความยั่งยืน 2567 181 182 รายงานความยั่งยืน 2567 เอกสารแนบ 1 : external assurance certificate <wd'\u0003wśžžŵđśăŝ\u0003\u0004ƶě…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 92,
+              "score": 0.040112,
+              "excerpt": "รายงานความยั่งยืน 2567 183 184 รายงานความยั่งยืน 2567 \u0003 <wd'\u0003wśžžŵđśăŝ\u0003\u0004ƶěŝƚ\u0003>ƚě͕͘\u0003ă\u0003dśăŝ\u0003ůŝŵŝƚğě\u0003ůŝăďŝůŝƚǉ\u0003đžŵɖăŷǉ\u0003ă…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 36,
+              "score": 0.026547,
+              "excerpt": "72 รายงานความยั่งยืน 2567 รายงานความยั่งยืน 2567 71 การปรับปรุงข้อมูลและการเปิดเผยข้อมูล ข้อมูลเกี่ยวกับปริมาณก๊าซเรื…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-510a.2",
+          "topic": "Business Ethics",
+          "metric": "Description of whistleblower policies and procedures",
+          "gold_pages": [
+            32
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            91,
+            89,
+            92,
+            90,
+            36
+          ],
+          "predicted_pages": [
+            89
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 89,
+              "score": 0.020105,
+              "excerpt": "รายงานความยั่งยืน 2567 177 178 รายงานความยั่งยืน 2567 gri content index gri standard/ other source disclosure locatio…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 92,
+              "score": 0.018741,
+              "excerpt": "รายงานความยั่งยืน 2567 183 184 รายงานความยั่งยืน 2567 \u0003 <wd'\u0003wśžžŵđśăŝ\u0003\u0004ƶěŝƚ\u0003>ƚě͕͘\u0003ă\u0003dśăŝ\u0003ůŝŵŝƚğě\u0003ůŝăďŝůŝƚǉ\u0003đžŵɖăŷǉ\u0003ă…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 90,
+              "score": 0.018519,
+              "excerpt": "รายงานความยั่งยืน 2567 179 180 รายงานความยั่งยืน 2567 gri standard/ other source disclosure location omission require…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 91,
+              "score": 0.017593,
+              "excerpt": "รายงานความยั่งยืน 2567 181 182 รายงานความยั่งยืน 2567 เอกสารแนบ 1 : external assurance certificate <wd'\u0003wśžžŵđśăŝ\u0003\u0004ƶě…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 36,
+              "score": 0.013852,
+              "excerpt": "72 รายงานความยั่งยืน 2567 รายงานความยั่งยืน 2567 71 การปรับปรุงข้อมูลและการเปิดเผยข้อมูล ข้อมูลเกี่ยวกับปริมาณก๊าซเรื…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      ],
+      "summary": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    {
+      "doc_id": "thai::cpall",
+      "cid": "cpall",
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/thai/cpall.pdf",
+      "toc_entry_count": 5,
+      "toc_entries": [
+        {
+          "rank": 0,
+          "title": "รายงานการพััฒนาอย่างยั่่Iงยืน ปีี 2567",
+          "section_number": "",
+          "page_label": "1",
+          "page_number": 1,
+          "pdf_page_start": 8,
+          "pdf_page_end": 318,
+          "level": 4
+        },
+        {
+          "rank": 18,
+          "title": "“บริษัท” ที่กล่าวในข้อมูลบริษัทโดยสรุปนี้ หมายถึง บริษัท ซีพี ออลล์ จำNำกัด (มหาชน) (หรือคำNำย่อว่า “ซีพี ออลล์”) และ…[truncated]",
+          "section_number": "",
+          "page_label": "2567",
+          "page_number": 2567,
+          "pdf_page_start": 319,
+          "pdf_page_end": 319,
+          "level": 2
+        },
+        {
+          "rank": 27,
+          "title": "ยุทธศาสตร์ความยั่งยืน",
+          "section_number": "",
+          "page_label": "01",
+          "page_number": 1,
+          "pdf_page_start": 8,
+          "pdf_page_end": 9,
+          "level": 2
+        },
+        {
+          "rank": 28,
+          "title": "การดำำ�เนิินงาน ประเด็นความยั่่Qงยืนที่่Qมีนัยสำ�คัญ (Significant Material Topics)",
+          "section_number": "",
+          "page_label": "03",
+          "page_number": 3,
+          "pdf_page_start": 10,
+          "pdf_page_end": 11,
+          "level": 2
+        },
+        {
+          "rank": 31,
+          "title": "เปด 06.00-22.00 น. เปด 24 ชม. ประตูบานเลíอนอัตโนมัติ (AUTO DOOR) ประตูบานเลíอนอัตโนมัติ (AUTO DOOR)",
+          "section_number": "",
+          "page_label": "05",
+          "page_number": 5,
+          "pdf_page_start": 12,
+          "pdf_page_end": 319,
+          "level": 4
+        }
+      ],
+      "metrics": [
+        {
+          "sid": "CG-MR-000.A",
+          "topic": "Activity",
+          "metric": "Number of retail locations",
+          "gold_pages": [
+            8
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            302,
+            303,
+            304,
+            305,
+            306
+          ],
+          "predicted_pages": [
+            302
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 302,
+              "score": 0.021158,
+              "excerpt": "gri content index บริษัท ซีพี ออลล์ จํํากัด (มหาชน) 300 ประเด็็นที่่iมีีนัยสำำ6คััญ ยุทธศาสตร์ความยั่่iงยืน รู้ĕจััก …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 303,
+              "score": 0.017828,
+              "excerpt": "301 รายงานการพััฒนาอย่างยั่่iงยืน ปีี 2567 ประเด็็นที่่iมีีนัยสำำ6คััญ ยุทธศาสตร์ความยั่่iงยืน รู้ĕจััก ซีีพีี ออลล์ …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 304,
+              "score": 0.016127,
+              "excerpt": "บริษัท ซีพี ออลล์ จํํากัด (มหาชน) 302 ประเด็็นที่่iมีีนัยสำำ6คััญ ยุทธศาสตร์ความยั่่iงยืน รู้ĕจััก ซีีพีี ออลล์ และบร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 305,
+              "score": 0.015212,
+              "excerpt": "303 รายงานการพััฒนาอย่างยั่่iงยืน ปีี 2567 ประเด็็นที่่iมีีนัยสำำ6คััญ ยุทธศาสตร์ความยั่่iงยืน รู้ĕจััก ซีีพีี ออลล์ …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 306,
+              "score": 0.011358,
+              "excerpt": "บริษัท ซีพี ออลล์ จํํากัด (มหาชน) 304 ประเด็็นที่่iมีีนัยสำำ6คััญ ยุทธศาสตร์ความยั่่iงยืน รู้ĕจััก ซีีพีี ออลล์ และบร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-MR-130a.1",
+          "topic": "Energy Management in Retail & Distribution",
+          "metric": "percentage grid electricity",
+          "gold_pages": [
+            58,
+            58
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            306,
+            307,
+            305,
+            316,
+            310
+          ],
+          "predicted_pages": [
+            305,
+            306,
+            307,
+            310,
+            316
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 306,
+              "score": 0.039814,
+              "excerpt": "บริษัท ซีพี ออลล์ จํํากัด (มหาชน) 304 ประเด็็นที่่iมีีนัยสำำ6คััญ ยุทธศาสตร์ความยั่่iงยืน รู้ĕจััก ซีีพีี ออลล์ และบร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 307,
+              "score": 0.033825,
+              "excerpt": "305 รายงานการพััฒนาอย่างยั่่iงยืน ปีี 2567 ประเด็็นที่่iมีีนัยสำำ6คััญ ยุทธศาสตร์ความยั่่iงยืน รู้ĕจััก ซีีพีี ออลล์ …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 305,
+              "score": 0.028113,
+              "excerpt": "303 รายงานการพััฒนาอย่างยั่่iงยืน ปีี 2567 ประเด็็นที่่iมีีนัยสำำ6คััญ ยุทธศาสตร์ความยั่่iงยืน รู้ĕจััก ซีีพีี ออลล์ …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 316,
+              "score": 0.027953,
+              "excerpt": "united nations sustainability development goals บริษัท ซีพี ออลล์ จํํากัด (มหาชน) 314 ประเด็็นที่่iมีีนัยสำำ6คััญ ยุท…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 310,
+              "score": 0.026596,
+              "excerpt": "บริษัท ซีพี ออลล์ จํํากัด (มหาชน) 308 ประเด็็นที่่iมีีนัยสำำ6คััญ ยุทธศาสตร์ความยั่่iงยืน รู้ĕจััก ซีีพีี ออลล์ และบร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-MR-230a.1",
+          "topic": "Data Security",
+          "metric": "Description of approach to identifying and addressing data security risks",
+          "gold_pages": [
+            44
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            318,
+            311,
+            312,
+            314,
+            315
+          ],
+          "predicted_pages": [
+            311,
+            312,
+            314,
+            315,
+            318
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 311,
+              "score": 0.025585,
+              "excerpt": "309 รายงานการพััฒนาอย่างยั่่iงยืน ปีี 2567 ประเด็็นที่่iมีีนัยสำำ6คััญ ยุทธศาสตร์ความยั่่iงยืน รู้ĕจััก ซีีพีี ออลล์ …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 312,
+              "score": 0.025202,
+              "excerpt": "บริษัท ซีพี ออลล์ จํํากัด (มหาชน) 310 ประเด็็นที่่iมีีนัยสำำ6คััญ ยุทธศาสตร์ความยั่่iงยืน รู้ĕจััก ซีีพีี ออลล์ และบร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 314,
+              "score": 0.025111,
+              "excerpt": "บริษัท ซีพี ออลล์ จํํากัด (มหาชน) 312 ประเด็็นที่่iมีีนัยสำำ6คััญ ยุทธศาสตร์ความยั่่iงยืน รู้ĕจััก ซีีพีี ออลล์ และบร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 315,
+              "score": 0.024634,
+              "excerpt": "313 รายงานการพััฒนาอย่างยั่่iงยืน ปีี 2567 ประเด็็นที่่iมีีนัยสำำ6คััญ ยุทธศาสตร์ความยั่่iงยืน รู้ĕจััก ซีีพีี ออลล์ …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 318,
+              "score": 0.022634,
+              "excerpt": "lrqa’s approach lrqa’s assurance engagements are carried out in accordance with aa1000as v3. the following tasks thou…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-MR-230a.2",
+          "topic": "Data Security",
+          "metric": "Number of data breaches",
+          "gold_pages": [
+            163,
+            163
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            311,
+            302,
+            303,
+            304,
+            317
+          ],
+          "predicted_pages": [],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 311,
+              "score": 0.01751,
+              "excerpt": "309 รายงานการพััฒนาอย่างยั่่iงยืน ปีี 2567 ประเด็็นที่่iมีีนัยสำำ6คััญ ยุทธศาสตร์ความยั่่iงยืน รู้ĕจััก ซีีพีี ออลล์ …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 302,
+              "score": 0.012144,
+              "excerpt": "gri content index บริษัท ซีพี ออลล์ จํํากัด (มหาชน) 300 ประเด็็นที่่iมีีนัยสำำ6คััญ ยุทธศาสตร์ความยั่่iงยืน รู้ĕจััก …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 303,
+              "score": 0.012138,
+              "excerpt": "301 รายงานการพััฒนาอย่างยั่่iงยืน ปีี 2567 ประเด็็นที่่iมีีนัยสำำ6คััญ ยุทธศาสตร์ความยั่่iงยืน รู้ĕจััก ซีีพีี ออลล์ …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 304,
+              "score": 0.011699,
+              "excerpt": "บริษัท ซีพี ออลล์ จํํากัด (มหาชน) 302 ประเด็็นที่่iมีีนัยสำำ6คััญ ยุทธศาสตร์ความยั่่iงยืน รู้ĕจััก ซีีพีี ออลล์ และบร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 317,
+              "score": 0.009366,
+              "excerpt": "lrqa independent assurance statement relating to cp all public company limited’s sustainability report for the calend…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-MR-330a.1",
+          "topic": "Workforce Diversity & Inclusion",
+          "metric": "Percentage of gender for executive management",
+          "gold_pages": [
+            191,
+            191,
+            294
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            313,
+            314,
+            303,
+            311,
+            316
+          ],
+          "predicted_pages": [
+            303,
+            311,
+            313,
+            314,
+            316
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 313,
+              "score": 0.034487,
+              "excerpt": "311 รายงานการพััฒนาอย่างยั่่iงยืน ปีี 2567 ประเด็็นที่่iมีีนัยสำำ6คััญ ยุทธศาสตร์ความยั่่iงยืน รู้ĕจััก ซีีพีี ออลล์ …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 314,
+              "score": 0.033723,
+              "excerpt": "บริษัท ซีพี ออลล์ จํํากัด (มหาชน) 312 ประเด็็นที่่iมีีนัยสำำ6คััญ ยุทธศาสตร์ความยั่่iงยืน รู้ĕจััก ซีีพีี ออลล์ และบร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 303,
+              "score": 0.031755,
+              "excerpt": "301 รายงานการพััฒนาอย่างยั่่iงยืน ปีี 2567 ประเด็็นที่่iมีีนัยสำำ6คััญ ยุทธศาสตร์ความยั่่iงยืน รู้ĕจััก ซีีพีี ออลล์ …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 311,
+              "score": 0.030768,
+              "excerpt": "309 รายงานการพััฒนาอย่างยั่่iงยืน ปีี 2567 ประเด็็นที่่iมีีนัยสำำ6คััญ ยุทธศาสตร์ความยั่่iงยืน รู้ĕจััก ซีีพีี ออลล์ …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 316,
+              "score": 0.030502,
+              "excerpt": "united nations sustainability development goals บริษัท ซีพี ออลล์ จํํากัด (มหาชน) 314 ประเด็็นที่่iมีีนัยสำำ6คััญ ยุท…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-MR-410a.3",
+          "topic": "Product Sourcing, Packaging & Marketing",
+          "metric": "Discussion of strategies to reduce the environmental impact of packaging",
+          "gold_pages": [
+            72
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            308,
+            307,
+            314,
+            309,
+            306
+          ],
+          "predicted_pages": [
+            306,
+            307,
+            308,
+            309,
+            314
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 308,
+              "score": 0.053398,
+              "excerpt": "บริษัท ซีพี ออลล์ จํํากัด (มหาชน) 306 ประเด็็นที่่iมีีนัยสำำ6คััญ ยุทธศาสตร์ความยั่่iงยืน รู้ĕจััก ซีีพีี ออลล์ และบร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 307,
+              "score": 0.050865,
+              "excerpt": "305 รายงานการพััฒนาอย่างยั่่iงยืน ปีี 2567 ประเด็็นที่่iมีีนัยสำำ6คััญ ยุทธศาสตร์ความยั่่iงยืน รู้ĕจััก ซีีพีี ออลล์ …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 314,
+              "score": 0.041288,
+              "excerpt": "บริษัท ซีพี ออลล์ จํํากัด (มหาชน) 312 ประเด็็นที่่iมีีนัยสำำ6คััญ ยุทธศาสตร์ความยั่่iงยืน รู้ĕจััก ซีีพีี ออลล์ และบร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 309,
+              "score": 0.041187,
+              "excerpt": "307 รายงานการพััฒนาอย่างยั่่iงยืน ปีี 2567 ประเด็็นที่่iมีีนัยสำำ6คััญ ยุทธศาสตร์ความยั่่iงยืน รู้ĕจััก ซีีพีี ออลล์ …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 306,
+              "score": 0.040799,
+              "excerpt": "บริษัท ซีพี ออลล์ จํํากัด (มหาชน) 304 ประเด็็นที่่iมีีนัยสำำ6คััญ ยุทธศาสตร์ความยั่่iงยืน รู้ĕจััก ซีีพีี ออลล์ และบร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      ],
+      "summary": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    {
+      "doc_id": "thai::crc",
+      "cid": "crc",
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/thai/crc.pdf",
+      "toc_entry_count": 1,
+      "toc_entries": [
+        {
+          "rank": 24,
+          "title": "OVERVIEW รายงานความยั่\u0016งยืน ประจํําปี",
+          "section_number": "",
+          "page_label": "2567",
+          "page_number": 2567,
+          "pdf_page_start": 64,
+          "pdf_page_end": 64,
+          "level": 4
+        }
+      ],
+      "metrics": [
+        {
+          "sid": "CG-MR-000.A",
+          "topic": "Activity",
+          "metric": "Number of retail locations",
+          "gold_pages": [],
+          "candidate_sections": [],
+          "candidate_pages": [
+            64,
+            63,
+            62,
+            61,
+            65
+          ],
+          "predicted_pages": [
+            64
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 64,
+              "score": 0.020146,
+              "excerpt": "innovation supply chain management cybersecurity and privacy protection governance dimension gri 3: material topics 2…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 63,
+              "score": 0.01827,
+              "excerpt": "gri 304: biodiversity 2016 gri 3: material topics 2021 gri 3: material topics 2021 gri 401: employment gri 416: custo…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 62,
+              "score": 0.017969,
+              "excerpt": "general standard disclosure material topics environmental dimension climate change gri 2: general disclosures 2021 gr…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 61,
+              "score": 0.017122,
+              "excerpt": "general standard disclosure gri 2: general disclosures 2021 gri standard external assurance requirement (s) omitted r…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 65,
+              "score": 0.016049,
+              "excerpt": "บริษัท เซ็นทรัล รีเทล คอร์ปอเรชั่น จำกัด (มหาชน) 22 ซอยสมคิด ถนนเพลินจิต แขวงลุมพินี เขตปทุมวัน กรุงเทพฯ 10330 +66 2 …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-MR-000.B",
+          "topic": "Activity",
+          "metric": "Total area of retail space",
+          "gold_pages": [],
+          "candidate_sections": [],
+          "candidate_pages": [
+            65,
+            61,
+            1,
+            63,
+            62
+          ],
+          "predicted_pages": [],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 65,
+              "score": 0.016149,
+              "excerpt": "บริษัท เซ็นทรัล รีเทล คอร์ปอเรชั่น จำกัด (มหาชน) 22 ซอยสมคิด ถนนเพลินจิต แขวงลุมพินี เขตปทุมวัน กรุงเทพฯ 10330 +66 2 …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 61,
+              "score": 0.015168,
+              "excerpt": "general standard disclosure gri 2: general disclosures 2021 gri standard external assurance requirement (s) omitted r…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 1,
+              "score": 0.01413,
+              "excerpt": "leading excellence, advancing sustainability รายงานความยั่งยืน ประจำปี 2567",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 63,
+              "score": 0.012704,
+              "excerpt": "gri 304: biodiversity 2016 gri 3: material topics 2021 gri 3: material topics 2021 gri 401: employment gri 416: custo…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 62,
+              "score": 0.011377,
+              "excerpt": "general standard disclosure material topics environmental dimension climate change gri 2: general disclosures 2021 gr…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        {
+          "sid": "CG-MR-130a.1",
+          "topic": "Energy Management in Retail & Distribution",
+          "metric": "Total energy consumed",
+          "gold_pages": [
+            24,
+            24,
+            24
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            62,
+            64,
+            7,
+            63,
+            61
+          ],
+          "predicted_pages": [
+            7,
+            61,
+            62,
+            63,
+            64
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 62,
+              "score": 0.034993,
+              "excerpt": "general standard disclosure material topics environmental dimension climate change gri 2: general disclosures 2021 gr…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 64,
+              "score": 0.02965,
+              "excerpt": "innovation supply chain management cybersecurity and privacy protection governance dimension gri 3: material topics 2…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 7,
+              "score": 0.027316,
+              "excerpt": "5. รางวัลด้านนักลงทุนสัมพันธ์ (investor relations) ได้รับ 4 รางวัล ได้แก่ รางวัล best investor relations ระดับ silver…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 63,
+              "score": 0.025766,
+              "excerpt": "gri 304: biodiversity 2016 gri 3: material topics 2021 gri 3: material topics 2021 gri 401: employment gri 416: custo…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 61,
+              "score": 0.02505,
+              "excerpt": "general standard disclosure gri 2: general disclosures 2021 gri standard external assurance requirement (s) omitted r…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-MR-310a.2",
+          "topic": "Labour Practices",
+          "metric": "Voluntary turnover rate for in-store and distribution centre employees",
+          "gold_pages": [
+            47,
+            47
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            63,
+            7,
+            61,
+            64,
+            62
+          ],
+          "predicted_pages": [
+            7,
+            61,
+            62,
+            63,
+            64
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 63,
+              "score": 0.033677,
+              "excerpt": "gri 304: biodiversity 2016 gri 3: material topics 2021 gri 3: material topics 2021 gri 401: employment gri 416: custo…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 7,
+              "score": 0.027327,
+              "excerpt": "5. รางวัลด้านนักลงทุนสัมพันธ์ (investor relations) ได้รับ 4 รางวัล ได้แก่ รางวัล best investor relations ระดับ silver…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 61,
+              "score": 0.027166,
+              "excerpt": "general standard disclosure gri 2: general disclosures 2021 gri standard external assurance requirement (s) omitted r…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 64,
+              "score": 0.026552,
+              "excerpt": "innovation supply chain management cybersecurity and privacy protection governance dimension gri 3: material topics 2…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 62,
+              "score": 0.024762,
+              "excerpt": "general standard disclosure material topics environmental dimension climate change gri 2: general disclosures 2021 gr…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-MR-330a.1",
+          "topic": "Workforce Diversity & Inclusion",
+          "metric": "Percentage of gender for executive management",
+          "gold_pages": [
+            30,
+            46,
+            46
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            63,
+            64,
+            62,
+            61,
+            7
+          ],
+          "predicted_pages": [
+            7,
+            61,
+            62,
+            63,
+            64
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 63,
+              "score": 0.039394,
+              "excerpt": "gri 304: biodiversity 2016 gri 3: material topics 2021 gri 3: material topics 2021 gri 401: employment gri 416: custo…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 64,
+              "score": 0.033663,
+              "excerpt": "innovation supply chain management cybersecurity and privacy protection governance dimension gri 3: material topics 2…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 62,
+              "score": 0.028729,
+              "excerpt": "general standard disclosure material topics environmental dimension climate change gri 2: general disclosures 2021 gr…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 61,
+              "score": 0.026233,
+              "excerpt": "general standard disclosure gri 2: general disclosures 2021 gri standard external assurance requirement (s) omitted r…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 7,
+              "score": 0.022313,
+              "excerpt": "5. รางวัลด้านนักลงทุนสัมพันธ์ (investor relations) ได้รับ 4 รางวัล ได้แก่ รางวัล best investor relations ระดับ silver…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-MR-410a.3",
+          "topic": "Product Sourcing, Packaging & Marketing",
+          "metric": "Discussion of strategies to reduce the environmental impact of packaging",
+          "gold_pages": [],
+          "candidate_sections": [],
+          "candidate_pages": [
+            64,
+            11,
+            13,
+            63,
+            60
+          ],
+          "predicted_pages": [
+            11,
+            13,
+            60,
+            63,
+            64
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 64,
+              "score": 0.045812,
+              "excerpt": "innovation supply chain management cybersecurity and privacy protection governance dimension gri 3: material topics 2…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 11,
+              "score": 0.043624,
+              "excerpt": "20 21 overview รายงานความยั่\u0016งยืน ประจํําปี 2567 environment social governance appendix",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 13,
+              "score": 0.043624,
+              "excerpt": "25 overview environment social governance appendix รายงานความยั่\u0016งยืน ประจํําปี 2567 24",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 63,
+              "score": 0.043517,
+              "excerpt": "gri 304: biodiversity 2016 gri 3: material topics 2021 gri 3: material topics 2021 gri 401: employment gri 416: custo…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 60,
+              "score": 0.042763,
+              "excerpt": "overview environment social governance appendix 119 รายงานความยั่่�งยืน ประจํําปี 2567 118",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      ],
+      "summary": {
+        "precision": 0.16666666666666666,
+        "recall": 0.16666666666666666,
+        "f1": 0.16666666666666666
+      }
+    },
+    {
+      "doc_id": "thai::cv",
+      "cid": "cv",
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/thai/cv.pdf",
+      "toc_entry_count": 0,
+      "toc_entries": [],
+      "metrics": [
+        {
+          "sid": "EM-CO-150a.2",
+          "topic": "Waste Management",
+          "metric": "Total weight of non-mineral waste\ngenerated",
+          "gold_pages": [],
+          "candidate_sections": [],
+          "candidate_pages": [
+            17,
+            29,
+            10,
+            3,
+            30
+          ],
+          "predicted_pages": [
+            17
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 17,
+              "score": 0.031064,
+              "excerpt": "16 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) รายงานสถานการณ์ขยะภาพรวม หมายเหตุ: …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 29,
+              "score": 0.00954,
+              "excerpt": "28 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) จำนวนพนักงานของกลุ่มบริษัท ณ วันที่…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 10,
+              "score": 0.008191,
+              "excerpt": "9 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) 5.การจัดการสิ่งแวดล้อม -การจัดการกาก…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 3,
+              "score": 0.003594,
+              "excerpt": "2 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) บริษัทได้ให้ความสำคัญกับการดำเนินกิจ…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 30,
+              "score": 0.003255,
+              "excerpt": "29 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) ภาพรวมธุรกิจ ผลิตภัณฑ์และการบริการต…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "EM-CO-150a.5",
+          "topic": null,
+          "metric": "Total weight of hazardous waste\ngenerated",
+          "gold_pages": [],
+          "candidate_sections": [],
+          "candidate_pages": [
+            17,
+            10,
+            20,
+            23,
+            30
+          ],
+          "predicted_pages": [
+            17
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 17,
+              "score": 0.049828,
+              "excerpt": "16 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) รายงานสถานการณ์ขยะภาพรวม หมายเหตุ: …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 10,
+              "score": 0.008387,
+              "excerpt": "9 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) 5.การจัดการสิ่งแวดล้อม -การจัดการกาก…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 20,
+              "score": 0.002476,
+              "excerpt": "19 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) carbon footprint organization (cfo)…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 23,
+              "score": 0.001708,
+              "excerpt": "22 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) การจัดการด้านความยั่งยืนในมิติสังคม…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 30,
+              "score": 0.001639,
+              "excerpt": "29 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) ภาพรวมธุรกิจ ผลิตภัณฑ์และการบริการต…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "EM-CO-150a.8",
+          "topic": null,
+          "metric": "Description of waste management policies\nand procedures for active and inactive\noperations",
+          "gold_pages": [],
+          "candidate_sections": [],
+          "candidate_pages": [
+            17,
+            3,
+            29,
+            10,
+            30
+          ],
+          "predicted_pages": [],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 17,
+              "score": 0.014365,
+              "excerpt": "16 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) รายงานสถานการณ์ขยะภาพรวม หมายเหตุ: …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 3,
+              "score": 0.008856,
+              "excerpt": "2 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) บริษัทได้ให้ความสำคัญกับการดำเนินกิจ…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 29,
+              "score": 0.008666,
+              "excerpt": "28 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) จำนวนพนักงานของกลุ่มบริษัท ณ วันที่…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 10,
+              "score": 0.008125,
+              "excerpt": "9 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) 5.การจัดการสิ่งแวดล้อม -การจัดการกาก…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 30,
+              "score": 0.00749,
+              "excerpt": "29 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) ภาพรวมธุรกิจ ผลิตภัณฑ์และการบริการต…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        {
+          "sid": "EM-CO-160a.1",
+          "topic": "Biodiversity\nImpacts",
+          "metric": "Description of environmental management\npolicies and practices for active sites",
+          "gold_pages": [],
+          "candidate_sections": [],
+          "candidate_pages": [
+            3,
+            22,
+            11,
+            29,
+            30
+          ],
+          "predicted_pages": [],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 3,
+              "score": 0.012364,
+              "excerpt": "2 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) บริษัทได้ให้ความสำคัญกับการดำเนินกิจ…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 22,
+              "score": 0.010362,
+              "excerpt": "21 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) cv กับการอนุรักษ์ความหลากหลายทางชีว…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 11,
+              "score": 0.009431,
+              "excerpt": "10 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) การจัดการด้านความยั่งยืนในมิติสิ่งแ…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 29,
+              "score": 0.007873,
+              "excerpt": "28 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) จำนวนพนักงานของกลุ่มบริษัท ณ วันที่…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 30,
+              "score": 0.007435,
+              "excerpt": "29 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) ภาพรวมธุรกิจ ผลิตภัณฑ์และการบริการต…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        {
+          "sid": "EM-CO-210a.2",
+          "topic": null,
+          "metric": "Discussion of engagement processes and\ndue diligence practices with respect to the\nmanagement of indigenous rights",
+          "gold_pages": [],
+          "candidate_sections": [],
+          "candidate_pages": [
+            29,
+            30,
+            17,
+            3,
+            11
+          ],
+          "predicted_pages": [],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 29,
+              "score": 0.009158,
+              "excerpt": "28 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) จำนวนพนักงานของกลุ่มบริษัท ณ วันที่…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 30,
+              "score": 0.007374,
+              "excerpt": "29 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) ภาพรวมธุรกิจ ผลิตภัณฑ์และการบริการต…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 17,
+              "score": 0.00693,
+              "excerpt": "16 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) รายงานสถานการณ์ขยะภาพรวม หมายเหตุ: …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 3,
+              "score": 0.005778,
+              "excerpt": "2 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) บริษัทได้ให้ความสำคัญกับการดำเนินกิจ…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 11,
+              "score": 0.004838,
+              "excerpt": "10 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) การจัดการด้านความยั่งยืนในมิติสิ่งแ…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        {
+          "sid": "EM-CO-210b.1",
+          "topic": "Community\nRelations",
+          "metric": "Discussion of process to manage risks\nand opportunities associated with\ncommunity rights and interests",
+          "gold_pages": [
+            23
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            30,
+            3,
+            4,
+            35,
+            23
+          ],
+          "predicted_pages": [],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 30,
+              "score": 0.009647,
+              "excerpt": "29 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) ภาพรวมธุรกิจ ผลิตภัณฑ์และการบริการต…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 3,
+              "score": 0.009269,
+              "excerpt": "2 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) บริษัทได้ให้ความสำคัญกับการดำเนินกิจ…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 4,
+              "score": 0.008442,
+              "excerpt": "3 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report)",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 35,
+              "score": 0.008387,
+              "excerpt": "34 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report)",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 23,
+              "score": 0.007204,
+              "excerpt": "22 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) การจัดการด้านความยั่งยืนในมิติสังคม…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "EM-CO-310a.1",
+          "topic": "Labour\nRelations",
+          "metric": "Percentage of active workforce employed\nunder collective agreements",
+          "gold_pages": [
+            29
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            17,
+            30,
+            3,
+            18,
+            29
+          ],
+          "predicted_pages": [],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 17,
+              "score": 0.005817,
+              "excerpt": "16 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) รายงานสถานการณ์ขยะภาพรวม หมายเหตุ: …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 30,
+              "score": 0.00535,
+              "excerpt": "29 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) ภาพรวมธุรกิจ ผลิตภัณฑ์และการบริการต…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 3,
+              "score": 0.00471,
+              "excerpt": "2 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) บริษัทได้ให้ความสำคัญกับการดำเนินกิจ…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 18,
+              "score": 0.003786,
+              "excerpt": "17 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) cv กับการจัดการเพื่อลดปัญหาก๊าซเรือ…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 29,
+              "score": 0.002805,
+              "excerpt": "28 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) จำนวนพนักงานของกลุ่มบริษัท ณ วันที่…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "EM-CO-320a.2",
+          "topic": null,
+          "metric": "Discussion of management of accident\nand safety risks and long-term health and\nsafety risks",
+          "gold_pages": [],
+          "candidate_sections": [],
+          "candidate_pages": [
+            29,
+            20,
+            3,
+            30,
+            21
+          ],
+          "predicted_pages": [],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 29,
+              "score": 0.007961,
+              "excerpt": "28 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) จำนวนพนักงานของกลุ่มบริษัท ณ วันที่…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 20,
+              "score": 0.004233,
+              "excerpt": "19 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) carbon footprint organization (cfo)…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 3,
+              "score": 0.003539,
+              "excerpt": "2 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) บริษัทได้ให้ความสำคัญกับการดำเนินกิจ…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 30,
+              "score": 0.00321,
+              "excerpt": "29 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) ภาพรวมธุรกิจ ผลิตภัณฑ์และการบริการต…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 21,
+              "score": 0.00227,
+              "excerpt": "20 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) นอกจากนี้ทางโรงไฟฟ้าได้เลือกใช้เทคโ…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        {
+          "sid": "M-CO-110a.2",
+          "topic": null,
+          "metric": "Discussion of long- and short-term strategy or plan to manage Scope 1 emissions, emissions reduction targets, and an analysis of performance against those targets",
+          "gold_pages": [],
+          "candidate_sections": [],
+          "candidate_pages": [
+            3,
+            19,
+            20,
+            18,
+            30
+          ],
+          "predicted_pages": [],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 3,
+              "score": 0.010218,
+              "excerpt": "2 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) บริษัทได้ให้ความสำคัญกับการดำเนินกิจ…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 19,
+              "score": 0.009419,
+              "excerpt": "18 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) 2. การรับรองการประเมินคาร์บอนฟุตพริ…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 20,
+              "score": 0.007518,
+              "excerpt": "19 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) carbon footprint organization (cfo)…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 18,
+              "score": 0.00698,
+              "excerpt": "17 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) cv กับการจัดการเพื่อลดปัญหาก๊าซเรือ…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 30,
+              "score": 0.006171,
+              "excerpt": "29 i บริษัท โคลเวอร์ เพาเวอร์ จ ากัด (มหาชน) รายงานความยั่งยืนปี 2566 (sd report) ภาพรวมธุรกิจ ผลิตภัณฑ์และการบริการต…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        }
+      ],
+      "summary": {
+        "precision": 0.5555555555555556,
+        "recall": 0.5555555555555556,
+        "f1": 0.5555555555555556
+      }
+    },
+    {
+      "doc_id": "thai::icc",
+      "cid": "icc",
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/thai/icc.pdf",
+      "toc_entry_count": 0,
+      "toc_entries": [],
+      "metrics": [
+        {
+          "sid": "CG-MR-130a.1",
+          "topic": "Energy Management in Retail & Distribution",
+          "metric": "percentage renewable",
+          "gold_pages": [],
+          "candidate_sections": [],
+          "candidate_pages": [
+            103,
+            9,
+            104,
+            100,
+            101
+          ],
+          "predicted_pages": [
+            9,
+            100,
+            101,
+            103,
+            104
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 103,
+              "score": 0.031239,
+              "excerpt": "101 รายงานการพััฒนาอย่างยั่่üงยืน 2567 บริษััท ไอ.ซีี.ซีี. อินเตอร์เนชั่่üนแนล จำำ�กัด (มหาชน) ดัชนีชี้้ýวััดตามกรอบแ…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 9,
+              "score": 0.030358,
+              "excerpt": "7 รายงานการพััฒนาอย่างยั่่üงยืน 2567 บริษััท ไอ.ซีี.ซีี. อินเตอร์เนชั่่üนแนล จำำ�กัด (มหาชน) corporate marketing and …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 104,
+              "score": 0.02772,
+              "excerpt": "รายงานการพััฒนาอย่างยั่่üงยืน 2567 บริษััท ไอ.ซีี.ซีี. อินเตอร์เนชั่่üนแนล จำำ�กัด (มหาชน) 102 ดัชนีชี้้ýวััดตามกรอบแ…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 100,
+              "score": 0.027024,
+              "excerpt": "รายงานการพััฒนาอย่างยั่่üงยืน 2567 บริษััท ไอ.ซีี.ซีี. อินเตอร์เนชั่่üนแนล จำำ�กัด (มหาชน) 98 ดัชนีชี้้ýวััดตามกรอบแน…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 101,
+              "score": 0.024867,
+              "excerpt": "99 รายงานการพััฒนาอย่างยั่่üงยืน 2567 บริษััท ไอ.ซีี.ซีี. อินเตอร์เนชั่่üนแนล จำำ�กัด (มหาชน) ดัชนีชี้้ýวััดตามกรอบแน…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-MR-230a.1",
+          "topic": "Data Security",
+          "metric": "Description of approach to identifying and addressing data security risks",
+          "gold_pages": [
+            72
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            106,
+            102,
+            9,
+            101,
+            104
+          ],
+          "predicted_pages": [
+            9,
+            101,
+            102,
+            104,
+            106
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 106,
+              "score": 0.033095,
+              "excerpt": "รายงานการพััฒนาอย่างยั่่üงยืน 2567 บริษััท ไอ.ซีี.ซีี. อินเตอร์เนชั่่üนแนล จำำ�กัด (มหาชน) 104 ดัชนีชี้้ýวััดตามกรอบแ…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 102,
+              "score": 0.027266,
+              "excerpt": "รายงานการพััฒนาอย่างยั่่üงยืน 2567 บริษััท ไอ.ซีี.ซีี. อินเตอร์เนชั่่üนแนล จำำ�กัด (มหาชน) 100 ดัชนีชี้้ýวััดตามกรอบแ…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 9,
+              "score": 0.025547,
+              "excerpt": "7 รายงานการพััฒนาอย่างยั่่üงยืน 2567 บริษััท ไอ.ซีี.ซีี. อินเตอร์เนชั่่üนแนล จำำ�กัด (มหาชน) corporate marketing and …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 101,
+              "score": 0.022967,
+              "excerpt": "99 รายงานการพััฒนาอย่างยั่่üงยืน 2567 บริษััท ไอ.ซีี.ซีี. อินเตอร์เนชั่่üนแนล จำำ�กัด (มหาชน) ดัชนีชี้้ýวััดตามกรอบแน…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 104,
+              "score": 0.021547,
+              "excerpt": "รายงานการพััฒนาอย่างยั่่üงยืน 2567 บริษััท ไอ.ซีี.ซีี. อินเตอร์เนชั่่üนแนล จำำ�กัด (มหาชน) 102 ดัชนีชี้้ýวััดตามกรอบแ…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-MR-230a.2",
+          "topic": "Data Security",
+          "metric": "Number of data breaches",
+          "gold_pages": [
+            21
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            106,
+            9,
+            100,
+            109,
+            104
+          ],
+          "predicted_pages": [
+            106
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 106,
+              "score": 0.021136,
+              "excerpt": "รายงานการพััฒนาอย่างยั่่üงยืน 2567 บริษััท ไอ.ซีี.ซีี. อินเตอร์เนชั่่üนแนล จำำ�กัด (มหาชน) 104 ดัชนีชี้้ýวััดตามกรอบแ…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 9,
+              "score": 0.010031,
+              "excerpt": "7 รายงานการพััฒนาอย่างยั่่üงยืน 2567 บริษััท ไอ.ซีี.ซีี. อินเตอร์เนชั่่üนแนล จำำ�กัด (มหาชน) corporate marketing and …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 100,
+              "score": 0.004779,
+              "excerpt": "รายงานการพััฒนาอย่างยั่่üงยืน 2567 บริษััท ไอ.ซีี.ซีี. อินเตอร์เนชั่่üนแนล จำำ�กัด (มหาชน) 98 ดัชนีชี้้ýวััดตามกรอบแน…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 109,
+              "score": 0.004676,
+              "excerpt": "มุ่่ĉงมั่่ûนสู่่ĉการเติิบโตอย่่างยั่ûงยืน ด้้วยความซื่่ûอสััตย์์ และจริงใจ #movingforwardtosustainability #everydayev…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 104,
+              "score": 0.00459,
+              "excerpt": "รายงานการพััฒนาอย่างยั่่üงยืน 2567 บริษััท ไอ.ซีี.ซีี. อินเตอร์เนชั่่üนแนล จำำ�กัด (มหาชน) 102 ดัชนีชี้้ýวััดตามกรอบแ…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-MR-330a.1",
+          "topic": "Workforce Diversity & Inclusion",
+          "metric": "Percentage of gender for executive management",
+          "gold_pages": [
+            52,
+            52,
+            52
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            9,
+            105,
+            100,
+            103,
+            102
+          ],
+          "predicted_pages": [
+            9,
+            100,
+            102,
+            103,
+            105
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 9,
+              "score": 0.038859,
+              "excerpt": "7 รายงานการพััฒนาอย่างยั่่üงยืน 2567 บริษััท ไอ.ซีี.ซีี. อินเตอร์เนชั่่üนแนล จำำ�กัด (มหาชน) corporate marketing and …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 105,
+              "score": 0.037799,
+              "excerpt": "103 รายงานการพััฒนาอย่างยั่่üงยืน 2567 บริษััท ไอ.ซีี.ซีี. อินเตอร์เนชั่่üนแนล จำำ�กัด (มหาชน) ดัชนีชี้้ýวััดตามกรอบแ…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 100,
+              "score": 0.03251,
+              "excerpt": "รายงานการพััฒนาอย่างยั่่üงยืน 2567 บริษััท ไอ.ซีี.ซีี. อินเตอร์เนชั่่üนแนล จำำ�กัด (มหาชน) 98 ดัชนีชี้้ýวััดตามกรอบแน…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 103,
+              "score": 0.030523,
+              "excerpt": "101 รายงานการพััฒนาอย่างยั่่üงยืน 2567 บริษััท ไอ.ซีี.ซีี. อินเตอร์เนชั่่üนแนล จำำ�กัด (มหาชน) ดัชนีชี้้ýวััดตามกรอบแ…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 102,
+              "score": 0.028186,
+              "excerpt": "รายงานการพััฒนาอย่างยั่่üงยืน 2567 บริษััท ไอ.ซีี.ซีี. อินเตอร์เนชั่่üนแนล จำำ�กัด (มหาชน) 100 ดัชนีชี้้ýวััดตามกรอบแ…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-MR-410a.3",
+          "topic": "Product Sourcing, Packaging & Marketing",
+          "metric": "Discussion of strategies to reduce the environmental impact of packaging",
+          "gold_pages": [],
+          "candidate_sections": [],
+          "candidate_pages": [
+            104,
+            106,
+            102,
+            103,
+            9
+          ],
+          "predicted_pages": [
+            9,
+            102,
+            103,
+            104,
+            106
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 104,
+              "score": 0.040241,
+              "excerpt": "รายงานการพััฒนาอย่างยั่่üงยืน 2567 บริษััท ไอ.ซีี.ซีี. อินเตอร์เนชั่่üนแนล จำำ�กัด (มหาชน) 102 ดัชนีชี้้ýวััดตามกรอบแ…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 106,
+              "score": 0.039963,
+              "excerpt": "รายงานการพััฒนาอย่างยั่่üงยืน 2567 บริษััท ไอ.ซีี.ซีี. อินเตอร์เนชั่่üนแนล จำำ�กัด (มหาชน) 104 ดัชนีชี้้ýวััดตามกรอบแ…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 102,
+              "score": 0.039602,
+              "excerpt": "รายงานการพััฒนาอย่างยั่่üงยืน 2567 บริษััท ไอ.ซีี.ซีี. อินเตอร์เนชั่่üนแนล จำำ�กัด (มหาชน) 100 ดัชนีชี้้ýวััดตามกรอบแ…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 103,
+              "score": 0.03447,
+              "excerpt": "101 รายงานการพััฒนาอย่างยั่่üงยืน 2567 บริษััท ไอ.ซีี.ซีี. อินเตอร์เนชั่่üนแนล จำำ�กัด (มหาชน) ดัชนีชี้้ýวััดตามกรอบแ…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 9,
+              "score": 0.029871,
+              "excerpt": "7 รายงานการพััฒนาอย่างยั่่üงยืน 2567 บริษััท ไอ.ซีี.ซีี. อินเตอร์เนชั่่üนแนล จำำ�กัด (มหาชน) corporate marketing and …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      ],
+      "summary": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    {
+      "doc_id": "thai::kbank",
+      "cid": "kbank",
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/thai/kbank.pdf",
+      "toc_entry_count": 0,
+      "toc_entries": [],
+      "metrics": [
+        {
+          "sid": "FN-CB-230a.1",
+          "topic": "Data Security",
+          "metric": "Number of data breaches",
+          "gold_pages": [
+            103,
+            103
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            243,
+            240,
+            238,
+            236,
+            217
+          ],
+          "predicted_pages": [],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 243,
+              "score": 0.018002,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 240,
+              "score": 0.012201,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 238,
+              "score": 0.009922,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 217,
+              "score": 0.009435,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 236,
+              "score": 0.009246,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-240a.1",
+          "topic": "Financial Inclusion & Capacity Building",
+          "metric": "Amount of loans outstanding that qualify for programmes designed to promote small business and community development",
+          "gold_pages": [
+            92
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            240,
+            241,
+            4,
+            5,
+            243
+          ],
+          "predicted_pages": [
+            4,
+            5,
+            240,
+            241,
+            243
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 240,
+              "score": 0.056155,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 241,
+              "score": 0.043775,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 4,
+              "score": 0.043309,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม มิติธรรมาภิบาล และเศรษฐกิจ ภาคผนวก สารจาก ประธานเจ…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 5,
+              "score": 0.042036,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม มิติธรรมาภิบาล และเศรษฐกิจ ภาคผนวก สารจาก ประธานเจ…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 243,
+              "score": 0.039646,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-240a.2",
+          "topic": "Financial Inclusion & Capacity Building",
+          "metric": "Amout of of past due and nonaccrual loans or loans subject to forbearance that qualify for programmes designed to promote small business and community development",
+          "gold_pages": [
+            92
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            240,
+            241,
+            217,
+            5,
+            237
+          ],
+          "predicted_pages": [
+            5,
+            217,
+            237,
+            240,
+            241
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 240,
+              "score": 0.057201,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 241,
+              "score": 0.043834,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 5,
+              "score": 0.043523,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม มิติธรรมาภิบาล และเศรษฐกิจ ภาคผนวก สารจาก ประธานเจ…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 217,
+              "score": 0.043475,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 237,
+              "score": 0.037934,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-410a.2",
+          "topic": "Incorporation of Environmental, Social, and Governance Factors in Credit Analysis",
+          "metric": "Description of approach to incorporation of environmental, social and governance (ESG) factors in credit analysis",
+          "gold_pages": [
+            66
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            236,
+            240,
+            241,
+            238,
+            217
+          ],
+          "predicted_pages": [
+            217,
+            236,
+            238,
+            240,
+            241
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 236,
+              "score": 0.032235,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 240,
+              "score": 0.030421,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 241,
+              "score": 0.030245,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 238,
+              "score": 0.028538,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 217,
+              "score": 0.028436,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-410b.1",
+          "topic": "Financed Emissions",
+          "metric": "Absolute gross financed emissions, disaggregated by Scope 1",
+          "gold_pages": [],
+          "candidate_sections": [],
+          "candidate_pages": [
+            5,
+            236,
+            238,
+            237,
+            241
+          ],
+          "predicted_pages": [],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 5,
+              "score": 0.018695,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม มิติธรรมาภิบาล และเศรษฐกิจ ภาคผนวก สารจาก ประธานเจ…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 236,
+              "score": 0.017981,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 238,
+              "score": 0.014804,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 237,
+              "score": 0.014514,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 241,
+              "score": 0.013936,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        {
+          "sid": "FN-CB-410b.2",
+          "topic": "Financed Emissions",
+          "metric": "Gross exposure for each industry by asset class",
+          "gold_pages": [],
+          "candidate_sections": [],
+          "candidate_pages": [
+            5,
+            210,
+            239,
+            236,
+            6
+          ],
+          "predicted_pages": [
+            5
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 5,
+              "score": 0.020133,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม มิติธรรมาภิบาล และเศรษฐกิจ ภาคผนวก สารจาก ประธานเจ…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 210,
+              "score": 0.017931,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 239,
+              "score": 0.017278,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 6,
+              "score": 0.016406,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม มิติธรรมาภิบาล และเศรษฐกิจ ภาคผนวก สารจาก ประธานเจ…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 236,
+              "score": 0.015994,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-410b.4",
+          "topic": "Financed Emissions",
+          "metric": "Description of the methodology used to calculate financed emissions",
+          "gold_pages": [
+            194
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            236,
+            5,
+            210,
+            241,
+            238
+          ],
+          "predicted_pages": [],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 5,
+              "score": 0.019912,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม มิติธรรมาภิบาล และเศรษฐกิจ ภาคผนวก สารจาก ประธานเจ…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 210,
+              "score": 0.019763,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 236,
+              "score": 0.01968,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 241,
+              "score": 0.019033,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 238,
+              "score": 0.01816,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-510a.2",
+          "topic": "Business Ethics",
+          "metric": "Description of whistleblower policies and procedures",
+          "gold_pages": [
+            150
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            4,
+            5,
+            240,
+            241,
+            238
+          ],
+          "predicted_pages": [
+            4,
+            5,
+            240,
+            241
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 4,
+              "score": 0.028903,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม มิติธรรมาภิบาล และเศรษฐกิจ ภาคผนวก สารจาก ประธานเจ…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 5,
+              "score": 0.027585,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม มิติธรรมาภิบาล และเศรษฐกิจ ภาคผนวก สารจาก ประธานเจ…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 240,
+              "score": 0.020962,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 241,
+              "score": 0.020804,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 238,
+              "score": 0.018043,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-550a.2",
+          "topic": "Systemic Risk Management",
+          "metric": "Description of approach to integrate results of mandatory and voluntary stress tests into capital adequacy planning, longterm corporate strategy, and other business activities",
+          "gold_pages": [
+            154
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            217,
+            240,
+            5,
+            4,
+            210
+          ],
+          "predicted_pages": [
+            4,
+            5,
+            210,
+            217,
+            240
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 217,
+              "score": 0.051728,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 240,
+              "score": 0.050915,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 5,
+              "score": 0.050307,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม มิติธรรมาภิบาล และเศรษฐกิจ ภาคผนวก สารจาก ประธานเจ…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 4,
+              "score": 0.04918,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม มิติธรรมาภิบาล และเศรษฐกิจ ภาคผนวก สารจาก ประธานเจ…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 210,
+              "score": 0.047579,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      ],
+      "summary": {
+        "precision": 0.1111111111111111,
+        "recall": 0.1111111111111111,
+        "f1": 0.1111111111111111
+      }
+    },
+    {
+      "doc_id": "thai::pttep",
+      "cid": "pttep",
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/thai/pttep.pdf",
+      "toc_entry_count": 3,
+      "toc_entries": [
+        {
+          "rank": 4,
+          "title": "ข้อมูลทั่วไป",
+          "section_number": "",
+          "page_label": "2567",
+          "page_number": 2567,
+          "pdf_page_start": 5,
+          "pdf_page_end": 5,
+          "level": 4
+        },
+        {
+          "rank": 13,
+          "title": "เอกสารแนบ",
+          "section_number": "",
+          "page_label": "280",
+          "page_number": 280,
+          "pdf_page_start": 1,
+          "pdf_page_end": 1,
+          "level": 4
+        },
+        {
+          "rank": 15,
+          "title": "รายงานทางการเงิน",
+          "section_number": "",
+          "page_label": "342",
+          "page_number": 342,
+          "pdf_page_start": 1,
+          "pdf_page_end": 534,
+          "level": 4
+        }
+      ],
+      "metrics": [
+        {
+          "sid": "EM-EP-160a.1",
+          "topic": "Biodiversity Impacts",
+          "metric": "Description of environmental management policies and practices for active sites",
+          "gold_pages": [
+            260
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            173,
+            314,
+            11,
+            278,
+            328
+          ],
+          "predicted_pages": [
+            11,
+            173,
+            278,
+            314,
+            328
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 173,
+              "score": 0.028179,
+              "excerpt": "183 บริษัท ปตท.สำ6รวจและผลิตปิโตรเลียม จำ6กัด (มหาชน) โครงสร้างการกำ�กับดูแลกิจการและข้อมูลสำ�คัญเกี่ยวกับคณะกรรมการบ…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 314,
+              "score": 0.024167,
+              "excerpt": "แบบแสดงรายการข้อมูลประจำ�ปี/รายงานประจำ�ปี 2567 (แบบ 56-1 one report) ครอบคลุมการดำ�เนินงานด้านความยั่งยืน 324 บริษัท…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 11,
+              "score": 0.02398,
+              "excerpt": "18 19 แบบแสดงรายการข้อมูลประจำ�ปี/รายงานประจำ�ปี 2567 (แบบ 56-1 one report) ครอบคลุมการดำ�เนินงานด้านความยั่งยืน บริษ…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 278,
+              "score": 0.023081,
+              "excerpt": "แบบแสดงรายการข้อมูลประจำ�ปี/รายงานประจำ�ปี 2567 (แบบ 56-1 one report) ครอบคลุมการดำ�เนินงานด้านความยั่งยืน 288 บริษัท…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 328,
+              "score": 0.021558,
+              "excerpt": "แบบแสดงรายการข้อมูลประจำ�ปี/รายงานประจำ�ปี 2567 (แบบ 56-1 one report) ครอบคลุมการดำ�เนินงานด้านความยั่งยืน 338 บริษัท…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "EM-EP-320a.1",
+          "topic": "Workforce Health & Safety",
+          "metric": "Total recordable incident rate (TRIR) for direct employees",
+          "gold_pages": [],
+          "candidate_sections": [],
+          "candidate_pages": [
+            89,
+            250,
+            267,
+            131,
+            268
+          ],
+          "predicted_pages": [
+            89
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 89,
+              "score": 0.027194,
+              "excerpt": "99 บริษัท ปตท.สำ6รวจและผลิตปิโตรเลียม จำ6กัด (มหาชน) การบริหารจัดการความเสี่ยง 4) ความเสี่่�ยงในด้านความปลอดภััย มั่่…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 268,
+              "score": 0.017261,
+              "excerpt": "แบบแสดงรายการข้อมูลประจำ�ปี/รายงานประจำ�ปี 2567 (แบบ 56-1 one report) ครอบคลุมการดำ�เนินงานด้านความยั่งยืน 278 บริษัท…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 250,
+              "score": 0.013116,
+              "excerpt": "แบบแสดงรายการข้อมูลประจำ�ปี/รายงานประจำ�ปี 2567 (แบบ 56-1 one report) ครอบคลุมการดำ�เนินงานด้านความยั่งยืน 260 บริษัท…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 267,
+              "score": 0.012253,
+              "excerpt": "277 บริษัท ปตท.สำ6รวจและผลิตปิโตรเลียม จำ6กัด (มหาชน) เส้นทางสู่ความยั่งยืน * อยู่่nในระดัับที่่éเทียบเคียงกัับค่่าเฉ…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 131,
+              "score": 0.012095,
+              "excerpt": "141 การกำ�กับดูแลกิจการ บริษัท ปตท.สำ6รวจและผลิตปิโตรเลียม จำ6กัด (มหาชน) 4.1.4 นโยบายและแนวปฏิิบัติิเกี่่�ยวกับการคุ…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "EM-EP-320a.2",
+          "topic": "Workforce Health & Safety",
+          "metric": "Discussion of management systems used to integrate a culture of safety throughout the exploration and production lifecycle",
+          "gold_pages": [],
+          "candidate_sections": [],
+          "candidate_pages": [
+            328,
+            11,
+            273,
+            184,
+            290
+          ],
+          "predicted_pages": [
+            11,
+            273,
+            328
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 328,
+              "score": 0.028912,
+              "excerpt": "แบบแสดงรายการข้อมูลประจำ�ปี/รายงานประจำ�ปี 2567 (แบบ 56-1 one report) ครอบคลุมการดำ�เนินงานด้านความยั่งยืน 338 บริษัท…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 11,
+              "score": 0.020758,
+              "excerpt": "18 19 แบบแสดงรายการข้อมูลประจำ�ปี/รายงานประจำ�ปี 2567 (แบบ 56-1 one report) ครอบคลุมการดำ�เนินงานด้านความยั่งยืน บริษ…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 273,
+              "score": 0.020357,
+              "excerpt": "283 บริษัท ปตท.สำ6รวจและผลิตปิโตรเลียม จำ6กัด (มหาชน) เอกสารแนบ 1 : รายละเอียดเกี่ยวกับกรรมการ ผู้บริหาร ผู้มีอำ�นาจค…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 184,
+              "score": 0.019989,
+              "excerpt": "แบบแสดงรายการข้อมูลประจำ�ปี/รายงานประจำ�ปี 2567 (แบบ 56-1 one report) ครอบคลุมการดำ�เนินงานด้านความยั่งยืน 194 บริษัท…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 290,
+              "score": 0.019456,
+              "excerpt": "แบบแสดงรายการข้อมูลประจำ�ปี/รายงานประจำ�ปี 2567 (แบบ 56-1 one report) ครอบคลุมการดำ�เนินงานด้านความยั่งยืน 300 บริษัท…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "EM-EP-420a.3",
+          "topic": "Reserves Valuation & Capital Expenditures",
+          "metric": "Amount invested in renewable energy, revenue generated by renewable energy sales",
+          "gold_pages": [],
+          "candidate_sections": [],
+          "candidate_pages": [
+            461,
+            459,
+            446,
+            451,
+            291
+          ],
+          "predicted_pages": [],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 461,
+              "score": 0.016432,
+              "excerpt": "471 หมายเหตุประกอบงบการเงินรวมและงบการเงินเฉพาะกิจการ บริษัท ปตท.สำ6รวจและผลิตปิโตรเลียม จำ6กัด (มหาชน) รายละเอียดเงิ…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 459,
+              "score": 0.015384,
+              "excerpt": "469 หมายเหตุประกอบงบการเงินรวมและงบการเงินเฉพาะกิจการ บริษัท ปตท.สำ6รวจและผลิตปิโตรเลียม จำ6กัด (มหาชน) 17.3 เงินลงทุ…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 446,
+              "score": 0.015301,
+              "excerpt": "456 แบบแสดงรายการข้อมูลประจำ�ปี/รายงานประจำ�ปี 2567 (แบบ 56-1 one report) ครอบคลุมการดำ�เนินงานด้านความยั่งยืน บริษัท…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 451,
+              "score": 0.01476,
+              "excerpt": "461 หมายเหตุประกอบงบการเงินรวมและงบการเงินเฉพาะกิจการ บริษัท ปตท.สำ6รวจและผลิตปิโตรเลียม จำ6กัด (มหาชน) บริษัทที่อยู่…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 291,
+              "score": 0.014514,
+              "excerpt": "301 บริษัท ปตท.สำ6รวจและผลิตปิโตรเลียม จำ6กัด (มหาชน) เอกสารแนบ 1 : รายละเอียดเกี่ยวกับกรรมการ ผู้บริหาร ผู้มีอำ�นาจค…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        }
+      ],
+      "summary": {
+        "precision": 0.25,
+        "recall": 0.25,
+        "f1": 0.25
+      }
+    },
+    {
+      "doc_id": "thai::scb",
+      "cid": "scb",
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/thai/scb.pdf",
+      "toc_entry_count": 0,
+      "toc_entries": [],
+      "metrics": [
+        {
+          "sid": "FN-CB-230a.1",
+          "topic": "Data Security",
+          "metric": "Number of data breaches",
+          "gold_pages": [
+            95,
+            95,
+            95
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            30,
+            128,
+            126,
+            2,
+            124
+          ],
+          "predicted_pages": [
+            30
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 30,
+              "score": 0.021995,
+              "excerpt": "scbx board of directors subsidiary board of directors technology committee audit committee technology strategy commit…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 128,
+              "score": 0.018168,
+              "excerpt": "gri standard disclosure location gri sector standard reference no. sustainability report website operational eco-effi…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 126,
+              "score": 0.011525,
+              "excerpt": "gri standard disclosure location gri sector standard reference no. sustainability report website gri 2: general discl…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 2,
+              "score": 0.011471,
+              "excerpt": "a real image with a reﬂection generated by ai technology. the future reﬂects the actions of today. advancing ai techn…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 124,
+              "score": 0.009468,
+              "excerpt": "scbx รายงานความยั่่\u0010 งยืืน 2567 124 ธนาคารไทยพ าณิิชย์์ กลุ่่�มเอสซีีบีีเอกซ์์ ประเภทข้้อมููล หน่่วย 2564 2565 2566 2…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-230a.2",
+          "topic": "Data Security",
+          "metric": "Description of approach to identifying and addressing data security risks",
+          "gold_pages": [
+            95
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            30,
+            128,
+            126,
+            130,
+            129
+          ],
+          "predicted_pages": [
+            30,
+            126,
+            128,
+            129
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 30,
+              "score": 0.032129,
+              "excerpt": "scbx board of directors subsidiary board of directors technology committee audit committee technology strategy commit…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 128,
+              "score": 0.027953,
+              "excerpt": "gri standard disclosure location gri sector standard reference no. sustainability report website operational eco-effi…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 126,
+              "score": 0.02675,
+              "excerpt": "gri standard disclosure location gri sector standard reference no. sustainability report website gri 2: general discl…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 129,
+              "score": 0.022414,
+              "excerpt": "gri standard disclosure location gri sector standard reference no. sustainability report website people and culture g…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 130,
+              "score": 0.019561,
+              "excerpt": "sagp2003 issue 1 effective date: 01/01/2025 sgs (thailand) limited’s report on sustainability activities in the scb x…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-240a.1",
+          "topic": "Financial Inclusion & Capacity Building",
+          "metric": "Number of loans outstanding that qualify for programmes designed to promote small business and community development",
+          "gold_pages": [],
+          "candidate_sections": [],
+          "candidate_pages": [
+            131,
+            127,
+            130,
+            125,
+            126
+          ],
+          "predicted_pages": [
+            125,
+            126,
+            127,
+            130,
+            131
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 131,
+              "score": 0.046786,
+              "excerpt": "sagp2003 issue 1 effective date: 01/01/2025 adherence to aa1000 accountability principles (2018) inclusivity scb x ha…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 127,
+              "score": 0.041083,
+              "excerpt": "gri standard disclosure location gri sector standard reference no. sustainability report website digital skill of the…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 125,
+              "score": 0.034621,
+              "excerpt": "gri content index statement of use scb x public company limited has reported the information cited in this gri conten…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 130,
+              "score": 0.034504,
+              "excerpt": "sagp2003 issue 1 effective date: 01/01/2025 sgs (thailand) limited’s report on sustainability activities in the scb x…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 126,
+              "score": 0.0315,
+              "excerpt": "gri standard disclosure location gri sector standard reference no. sustainability report website gri 2: general discl…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-410a.2",
+          "topic": "Incorporation of Environmental, Social, and Governance Factors in Credit Analysis",
+          "metric": "Description of approach to incorporation of environmental, social and governance (ESG) factors in credit analysis",
+          "gold_pages": [
+            77
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            131,
+            30,
+            129,
+            130,
+            126
+          ],
+          "predicted_pages": [
+            30,
+            126,
+            129,
+            130,
+            131
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 131,
+              "score": 0.038926,
+              "excerpt": "sagp2003 issue 1 effective date: 01/01/2025 adherence to aa1000 accountability principles (2018) inclusivity scb x ha…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 30,
+              "score": 0.036002,
+              "excerpt": "scbx board of directors subsidiary board of directors technology committee audit committee technology strategy commit…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 129,
+              "score": 0.035879,
+              "excerpt": "gri standard disclosure location gri sector standard reference no. sustainability report website people and culture g…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 126,
+              "score": 0.035023,
+              "excerpt": "gri standard disclosure location gri sector standard reference no. sustainability report website gri 2: general discl…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 130,
+              "score": 0.032624,
+              "excerpt": "sagp2003 issue 1 effective date: 01/01/2025 sgs (thailand) limited’s report on sustainability activities in the scb x…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-510a.2",
+          "topic": "Business Ethics",
+          "metric": "Description of whistleblower policies and procedures",
+          "gold_pages": [],
+          "candidate_sections": [],
+          "candidate_pages": [
+            128,
+            130,
+            30,
+            131,
+            129
+          ],
+          "predicted_pages": [
+            30,
+            128,
+            130,
+            131
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 128,
+              "score": 0.027831,
+              "excerpt": "gri standard disclosure location gri sector standard reference no. sustainability report website operational eco-effi…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 30,
+              "score": 0.0215,
+              "excerpt": "scbx board of directors subsidiary board of directors technology committee audit committee technology strategy commit…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 131,
+              "score": 0.021181,
+              "excerpt": "sagp2003 issue 1 effective date: 01/01/2025 adherence to aa1000 accountability principles (2018) inclusivity scb x ha…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 130,
+              "score": 0.020851,
+              "excerpt": "sagp2003 issue 1 effective date: 01/01/2025 sgs (thailand) limited’s report on sustainability activities in the scb x…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 129,
+              "score": 0.018966,
+              "excerpt": "gri standard disclosure location gri sector standard reference no. sustainability report website people and culture g…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      ],
+      "summary": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    {
+      "doc_id": "thai::scm",
+      "cid": "scm",
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/thai/scm.pdf",
+      "toc_entry_count": 4,
+      "toc_entries": [
+        {
+          "rank": 0,
+          "title": "สารจากประธานเจ้าหน้าที่บริหาร",
+          "section_number": "",
+          "page_label": "4",
+          "page_number": 4,
+          "pdf_page_start": 3,
+          "pdf_page_end": 4,
+          "level": 3
+        },
+        {
+          "rank": 1,
+          "title": "รางวัลแห่งความสำเร็จ",
+          "section_number": "",
+          "page_label": "6",
+          "page_number": 6,
+          "pdf_page_start": 5,
+          "pdf_page_end": 64,
+          "level": 3
+        },
+        {
+          "rank": 2,
+          "title": "เกี่ยวกับองค์กร 7 1.1. วิสัยทัศน์&พันธกิจ 8 1.2. โครงสร้างการประกอบธุรกิจ 9 1.3. ลักษณะของสินค้าและบริการเงินทุน 10 1…[truncated]",
+          "section_number": "1",
+          "page_label": "66",
+          "page_number": 66,
+          "pdf_page_start": 65,
+          "pdf_page_end": 108,
+          "level": 3
+        },
+        {
+          "rank": 3,
+          "title": "หน้า 6. มิติสิ่งแวดล้อม 70 6.1. การบริหารจัดการด้านพลังงาน 70 6.2. การบริหารจัดการน้ำ 73 6.3. การบริหารจัดการขยะ 74 6…[truncated]",
+          "section_number": "",
+          "page_label": "110",
+          "page_number": 110,
+          "pdf_page_start": 109,
+          "pdf_page_end": 110,
+          "level": 3
+        }
+      ],
+      "metrics": [
+        {
+          "sid": "CG-MR-310a.2",
+          "topic": "Labour Practices",
+          "metric": "Voluntary turnover rate for in-store and distribution centre employees",
+          "gold_pages": [
+            108,
+            108
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            6,
+            16,
+            105,
+            18,
+            26
+          ],
+          "predicted_pages": [],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 6,
+              "score": 0.014023,
+              "excerpt": "บริษัท ซัคเซสมอร์ บีอิ้งค์ จำกัด (มหาชน) รายงานความยั่งยืน 2567 | 6 รางวัล “thailand's smart awards 2018” สาขาบริหารง…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 16,
+              "score": 0.012381,
+              "excerpt": "บริษัท ซัคเซสมอร์ บีอิ้งค์ จำกัด (มหาชน) รายงานความยั่งยืน 2567 | 16 เครื่องหมายการค้า รูปภาพ รายการสินค้า ทะเบียน เล…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 105,
+              "score": 0.009619,
+              "excerpt": "บริษัท ซัคเซสมอร์ บีอิ้งค์ จำกัด (มหาชน) รายงานความยั่งยืน 2567 | 105 รายการ หน่วย 2564 2565 2566 2567 ร้อยละปริมาณขย…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 18,
+              "score": 0.00841,
+              "excerpt": "บริษัท ซัคเซสมอร์ บีอิ้งค์ จำกัด (มหาชน) รายงานความยั่งยืน 2567 | 18 ทั้งนี้ บริษัทฯ อยู่ระหว่างการดำเนินการยื่นคำขอจ…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 26,
+              "score": 0.00815,
+              "excerpt": "บริษัท ซัคเซสมอร์ บีอิ้งค์ จำกัด (มหาชน) รายงานความยั่งยืน 2567 | 26 ทั้งนี้ นโยบายแนวทางการบริหาร และเป้าหมายการจัดก…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-MR-330a.1",
+          "topic": "Workforce Diversity & Inclusion",
+          "metric": "Percentage of gender for executive management",
+          "gold_pages": [
+            86,
+            86,
+            107,
+            107
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            89,
+            92,
+            29,
+            31,
+            6
+          ],
+          "predicted_pages": [],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 89,
+              "score": 0.016638,
+              "excerpt": "บริษัท ซัคเซสมอร์ บีอิ้งค์ จำกัด (มหาชน) รายงานความยั่งยืน 2567 | 89 บริษัทฯ มุ่งพัฒนาพนักงานให้มีความรู้และความสามาร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 92,
+              "score": 0.011365,
+              "excerpt": "บริษัท ซัคเซสมอร์ บีอิ้งค์ จำกัด (มหาชน) รายงานความยั่งยืน 2567 | 92 ทั้งนี้จากการประเมินระดับความพึงพอใจของพนักงานที…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 29,
+              "score": 0.00962,
+              "excerpt": "บริษัท ซัคเซสมอร์ บีอิ้งค์ จำกัด (มหาชน) รายงานความยั่งยืน 2567 | 29 ทั้งนี้มีรายละเอียดประเด็นโอกาสและความเสี่ยงด้าน…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 31,
+              "score": 0.00846,
+              "excerpt": "บริษัท ซัคเซสมอร์ บีอิ้งค์ จำกัด (มหาชน) รายงานความยั่งยืน 2567 | 31 ปัจจัยความเสี่ยงด้านกำกับดูแล โอกาส ความเสี่ยง ค…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 6,
+              "score": 0.008323,
+              "excerpt": "บริษัท ซัคเซสมอร์ บีอิ้งค์ จำกัด (มหาชน) รายงานความยั่งยืน 2567 | 6 รางวัล “thailand's smart awards 2018” สาขาบริหารง…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-MR-410a.2",
+          "topic": "Product Sourcing, Packaging & Marketing",
+          "metric": "Discussion of processes to assess and manage risks or hazards associated with chemicals in products",
+          "gold_pages": [
+            77
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            106,
+            99,
+            89,
+            92,
+            6
+          ],
+          "predicted_pages": [],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 106,
+              "score": 0.014448,
+              "excerpt": "บริษัท ซัคเซสมอร์ บีอิ้งค์ จำกัด (มหาชน) รายงานความยั่งยืน 2567 | 106 รายการ หน่วย 2564 2565 2566 2567 การเดินทาง ทาง…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 99,
+              "score": 0.010975,
+              "excerpt": "บริษัท ซัคเซสมอร์ บีอิ้งค์ จำกัด (มหาชน) รายงานความยั่งยืน 2567 | 99 เมื่อวันที่ 13 กันยายน 2567 วิทยากรรับเชิญให้กับ…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 89,
+              "score": 0.010516,
+              "excerpt": "บริษัท ซัคเซสมอร์ บีอิ้งค์ จำกัด (มหาชน) รายงานความยั่งยืน 2567 | 89 บริษัทฯ มุ่งพัฒนาพนักงานให้มีความรู้และความสามาร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 92,
+              "score": 0.009559,
+              "excerpt": "บริษัท ซัคเซสมอร์ บีอิ้งค์ จำกัด (มหาชน) รายงานความยั่งยืน 2567 | 92 ทั้งนี้จากการประเมินระดับความพึงพอใจของพนักงานที…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 6,
+              "score": 0.009478,
+              "excerpt": "บริษัท ซัคเซสมอร์ บีอิ้งค์ จำกัด (มหาชน) รายงานความยั่งยืน 2567 | 6 รางวัล “thailand's smart awards 2018” สาขาบริหารง…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-MR-410a.3",
+          "topic": "Product Sourcing, Packaging & Marketing",
+          "metric": "Discussion of strategies to reduce the environmental impact of packaging",
+          "gold_pages": [
+            76
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            76,
+            26,
+            106,
+            99,
+            6
+          ],
+          "predicted_pages": [],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 76,
+              "score": 0.013027,
+              "excerpt": "บริษัท ซัคเซสมอร์ บีอิ้งค์ จำกัด (มหาชน) รายงานความยั่งยืน 2567 | 76 6.4. ประเด็นสาระสำคัญด้านสิ่งแวดล้อม : ผลิตภัณฑ์…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 26,
+              "score": 0.011486,
+              "excerpt": "บริษัท ซัคเซสมอร์ บีอิ้งค์ จำกัด (มหาชน) รายงานความยั่งยืน 2567 | 26 ทั้งนี้ นโยบายแนวทางการบริหาร และเป้าหมายการจัดก…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 106,
+              "score": 0.010655,
+              "excerpt": "บริษัท ซัคเซสมอร์ บีอิ้งค์ จำกัด (มหาชน) รายงานความยั่งยืน 2567 | 106 รายการ หน่วย 2564 2565 2566 2567 การเดินทาง ทาง…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 99,
+              "score": 0.009861,
+              "excerpt": "บริษัท ซัคเซสมอร์ บีอิ้งค์ จำกัด (มหาชน) รายงานความยั่งยืน 2567 | 99 เมื่อวันที่ 13 กันยายน 2567 วิทยากรรับเชิญให้กับ…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 6,
+              "score": 0.009714,
+              "excerpt": "บริษัท ซัคเซสมอร์ บีอิ้งค์ จำกัด (มหาชน) รายงานความยั่งยืน 2567 | 6 รางวัล “thailand's smart awards 2018” สาขาบริหารง…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      ],
+      "summary": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    {
+      "doc_id": "thai::tisco",
+      "cid": "tisco",
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/thai/tisco.pdf",
+      "toc_entry_count": 0,
+      "toc_entries": [],
+      "metrics": [
+        {
+          "sid": "FN-CB-000.B",
+          "topic": "Activity",
+          "metric": "Number of loans by small business",
+          "gold_pages": [
+            72,
+            72
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            4,
+            243,
+            5,
+            217,
+            240
+          ],
+          "predicted_pages": [
+            4,
+            243
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 4,
+              "score": 0.044638,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม มิติธรรมาภิบาล และเศรษฐกิจ ภาคผนวก สารจาก ประธานเจ…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 243,
+              "score": 0.03491,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 5,
+              "score": 0.020909,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม มิติธรรมาภิบาล และเศรษฐกิจ ภาคผนวก สารจาก ประธานเจ…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 217,
+              "score": 0.013516,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 240,
+              "score": 0.013434,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-230a.1",
+          "topic": "Data Security",
+          "metric": "Number of data breaches",
+          "gold_pages": [
+            58,
+            58,
+            58
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            243,
+            240,
+            238,
+            236,
+            217
+          ],
+          "predicted_pages": [],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 243,
+              "score": 0.018002,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 240,
+              "score": 0.012201,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 238,
+              "score": 0.009922,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 217,
+              "score": 0.009435,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 236,
+              "score": 0.009246,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-230a.2",
+          "topic": "Data Security",
+          "metric": "Description of approach to identifying and addressing data security risks",
+          "gold_pages": [
+            54
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            237,
+            238,
+            241,
+            240,
+            239
+          ],
+          "predicted_pages": [
+            237,
+            238,
+            239,
+            240,
+            241
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 241,
+              "score": 0.022401,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 238,
+              "score": 0.022011,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 237,
+              "score": 0.021459,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 240,
+              "score": 0.020855,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 239,
+              "score": 0.020776,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-240a.1",
+          "topic": "Financial Inclusion & Capacity Building",
+          "metric": "Amount of loans outstanding that qualify for programmes designed to promote small business and community development",
+          "gold_pages": [
+            72
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            240,
+            241,
+            4,
+            5,
+            243
+          ],
+          "predicted_pages": [
+            4,
+            5,
+            240,
+            241,
+            243
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 240,
+              "score": 0.056155,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 241,
+              "score": 0.043775,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 4,
+              "score": 0.043309,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม มิติธรรมาภิบาล และเศรษฐกิจ ภาคผนวก สารจาก ประธานเจ…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 5,
+              "score": 0.042036,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม มิติธรรมาภิบาล และเศรษฐกิจ ภาคผนวก สารจาก ประธานเจ…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 243,
+              "score": 0.039646,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-410b.1",
+          "topic": "Financed Emissions",
+          "metric": "Absolute gross financed emissions, disaggregated by Scope 3",
+          "gold_pages": [
+            127
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            5,
+            236,
+            238,
+            237,
+            241
+          ],
+          "predicted_pages": [],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 5,
+              "score": 0.018695,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม มิติธรรมาภิบาล และเศรษฐกิจ ภาคผนวก สารจาก ประธานเจ…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 236,
+              "score": 0.017545,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 238,
+              "score": 0.014804,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 237,
+              "score": 0.014514,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 241,
+              "score": 0.013936,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-410b.4",
+          "topic": "Financed Emissions",
+          "metric": "Description of the methodology used to calculate financed emissions",
+          "gold_pages": [],
+          "candidate_sections": [],
+          "candidate_pages": [
+            236,
+            5,
+            210,
+            241,
+            238
+          ],
+          "predicted_pages": [],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 5,
+              "score": 0.019912,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม มิติธรรมาภิบาล และเศรษฐกิจ ภาคผนวก สารจาก ประธานเจ…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 210,
+              "score": 0.019763,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 236,
+              "score": 0.01968,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 241,
+              "score": 0.019033,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 238,
+              "score": 0.01816,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        {
+          "sid": "FN-CB-510a.2",
+          "topic": "Business Ethics",
+          "metric": "Description of whistleblower policies and procedures",
+          "gold_pages": [
+            45
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            4,
+            5,
+            240,
+            241,
+            238
+          ],
+          "predicted_pages": [
+            4,
+            5,
+            240,
+            241
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 4,
+              "score": 0.028903,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม มิติธรรมาภิบาล และเศรษฐกิจ ภาคผนวก สารจาก ประธานเจ…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 5,
+              "score": 0.027585,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม มิติธรรมาภิบาล และเศรษฐกิจ ภาคผนวก สารจาก ประธานเจ…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 240,
+              "score": 0.020962,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 241,
+              "score": 0.020804,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 238,
+              "score": 0.018043,
+              "excerpt": "ธนาคารกสิกรไทย กับการพัฒนา อยางยั่งยืน มิติสิ่งแวดลอม มิติสังคม ภาคผนวก สารจาก ประธานเจาหนาที่บริหาร สารจาก คณะกร…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 4,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      ],
+      "summary": {
+        "precision": 0.14285714285714285,
+        "recall": 0.14285714285714285,
+        "f1": 0.14285714285714285
+      }
+    }
+  ]
+}

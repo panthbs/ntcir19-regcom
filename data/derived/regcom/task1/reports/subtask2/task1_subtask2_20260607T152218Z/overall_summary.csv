@@ -1,0 +1,2 @@
+run_id,split,language_scope,languages,records,documents,macro_precision,macro_recall,macro_f1,weighted_f1,accuracy,missing_page_text_records,failed_predictions,page_text_sources
+task1_subtask2_20260607T152218Z,test,english,"[""english""]",231,4,0.29473304473304474,0.3100612461315385,0.29099774764902697,0.3010511906636925,0.2987012987012987,0,0,"{""manifest_excerpt"": 231}"

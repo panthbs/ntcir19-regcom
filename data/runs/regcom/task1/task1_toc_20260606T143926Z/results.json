@@ -1,0 +1,280 @@
+{
+  "config": {
+    "run_id": "task1_toc_20260606T143926Z",
+    "created_at": "2026-06-06T14:39:26.372248+00:00",
+    "split": "train",
+    "language": "english",
+    "cids": [
+      "esg-2022"
+    ],
+    "limit_docs": 1,
+    "max_sections": 1,
+    "max_pages_per_section": 2,
+    "max_verified_pages": 1,
+    "verifier": "openai_vision",
+    "verifier_method": "azure_openai_vision",
+    "requested_model": "",
+    "model": "gpt-5.4",
+    "page_dpi": 120,
+    "verifier_provider": "azure_openai",
+    "verifier_endpoint_alias": "GPT_54_ENDPOINT",
+    "verifier_api_key_alias": "GPT_54_KEY",
+    "verifier_deployment": "gpt-5.4",
+    "vlm_env_propagated": true,
+    "resolved_vlm_env": {
+      "provider": "azure_openai",
+      "endpoint_source": "GPT_54_ENDPOINT",
+      "api_key_source": "GPT_54_KEY",
+      "deployment_source": "GPT_54_DEPLOYMENT",
+      "endpoint_required": true,
+      "vlm_ready": true
+    }
+  },
+  "summary": {
+    "run_id": "task1_toc_20260606T143926Z",
+    "split": "train",
+    "language": "english",
+    "documents": 1,
+    "metrics": 4,
+    "macro": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "documents": [
+    {
+      "doc_id": "english::esg-2022",
+      "cid": "esg-2022",
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/english/esg-2022.pdf",
+      "toc_entry_count": 5,
+      "toc_entries": [
+        {
+          "rank": 1,
+          "title": "Greenergy > ESG Report 2022",
+          "page_number": 2,
+          "pdf_page_start": 18,
+          "pdf_page_end": 18,
+          "level": 2
+        },
+        {
+          "rank": 19,
+          "title": "Greenergy > ESG Report 2022",
+          "page_number": 3,
+          "pdf_page_start": 19,
+          "pdf_page_end": 23,
+          "level": 2
+        },
+        {
+          "rank": 21,
+          "title": "> Our ESG approach, page",
+          "page_number": 8,
+          "pdf_page_start": 24,
+          "pdf_page_end": 52,
+          "level": 4
+        },
+        {
+          "rank": 30,
+          "title": "in our operations achieved since",
+          "page_number": 2020,
+          "pdf_page_start": 53,
+          "pdf_page_end": 53,
+          "level": 2
+        },
+        {
+          "rank": 41,
+          "title": "greenhouse gas saving from the fuel we have blended since",
+          "page_number": 2018,
+          "pdf_page_start": 53,
+          "pdf_page_end": 53,
+          "level": 4
+        }
+      ],
+      "metrics": [
+        {
+          "sid": "EM-MD-110a.1",
+          "topic": "Greenhouse Gas Emissions",
+          "metric": "Gross global Scope 1 emissions, percentage methane, percentage covered under emissions-limiting regulations",
+          "gold_pages": [
+            16,
+            16,
+            19,
+            20
+          ],
+          "candidate_sections": [
+            {
+              "rank": 41,
+              "title": "greenhouse gas saving from the fuel we have blended since",
+              "page_number": 2018,
+              "pdf_page_start": 53,
+              "pdf_page_end": 53,
+              "level": 4,
+              "score": 0.110439
+            }
+          ],
+          "candidate_pages": [
+            53
+          ],
+          "predicted_pages": [],
+          "locator_source": "toc",
+          "verifier": "openai_vision",
+          "verifier_method": "azure_openai_vision",
+          "verifier_details": [
+            {
+              "page": 53,
+              "score": 0.98,
+              "decision": false,
+              "reason": "Page lists accreditations and awards, not Scope 1 emissions, methane share, or emissions-regulation coverage.",
+              "excerpt": "accreditations data sheets 53 award, ranking or certification company/entity awarding organisation country of certifi…[truncated]"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "EM-MD-110a.2",
+          "topic": "Greenhouse Gas Emissions",
+          "metric": "Discussion of long- and short-term strategy or plan to manage Scope 1 emissions, emissions reduction targets, and an analysis of performance against those targets",
+          "gold_pages": [
+            16,
+            19
+          ],
+          "candidate_sections": [
+            {
+              "rank": 41,
+              "title": "greenhouse gas saving from the fuel we have blended since",
+              "page_number": 2018,
+              "pdf_page_start": 53,
+              "pdf_page_end": 53,
+              "level": 4,
+              "score": 0.078806
+            }
+          ],
+          "candidate_pages": [
+            53
+          ],
+          "predicted_pages": [],
+          "locator_source": "toc",
+          "verifier": "openai_vision",
+          "verifier_method": "azure_openai_vision",
+          "verifier_details": [
+            {
+              "page": 53,
+              "score": 0.98,
+              "decision": false,
+              "reason": "Page lists accreditations and awards; it does not discuss Scope 1 emissions strategy, reduction targets, or performance against targets.",
+              "excerpt": "accreditations data sheets 53 award, ranking or certification company/entity awarding organisation country of certifi…[truncated]"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "EM-MD-540a.1",
+          "topic": "Operational Safety, Emergency Preparedness & Response",
+          "metric": "(1) Number of reportable pipeline\nincidents, (2) percentage significant",
+          "gold_pages": [
+            16
+          ],
+          "candidate_sections": [
+            {
+              "rank": 30,
+              "title": "in our operations achieved since",
+              "page_number": 2020,
+              "pdf_page_start": 53,
+              "pdf_page_end": 53,
+              "level": 2,
+              "score": 0.047561
+            }
+          ],
+          "candidate_pages": [
+            53
+          ],
+          "predicted_pages": [],
+          "locator_source": "toc",
+          "verifier": "openai_vision",
+          "verifier_method": "azure_openai_vision",
+          "verifier_details": [
+            {
+              "page": 53,
+              "score": 0.95,
+              "decision": false,
+              "reason": "Page lists safety/environmental accreditations and awards, but does not disclose number of reportable pipeline incidents or percentage significant.",
+              "excerpt": "accreditations data sheets 53 award, ranking or certification company/entity awarding organisation country of certifi…[truncated]"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "EM-MD-540a.4",
+          "topic": "Operational Safety, Emergency Preparedness & Response",
+          "metric": "Discussion of management systems used to integrate a culture of safety and emergency preparedness throughout the value chain and throughout project lifecycles",
+          "gold_pages": [
+            13
+          ],
+          "candidate_sections": [
+            {
+              "rank": 30,
+              "title": "in our operations achieved since",
+              "page_number": 2020,
+              "pdf_page_start": 53,
+              "pdf_page_end": 53,
+              "level": 2,
+              "score": 0.031515
+            }
+          ],
+          "candidate_pages": [
+            53
+          ],
+          "predicted_pages": [
+            53
+          ],
+          "locator_source": "toc",
+          "verifier": "openai_vision",
+          "verifier_method": "azure_openai_vision",
+          "verifier_details": [
+            {
+              "page": 53,
+              "score": 0.72,
+              "decision": true,
+              "reason": "Lists integrated management system certifications including OHSAS 18001/ISO 45001 and safety awards, indicating formal safety management systems, though with limited detail on emergency preparedness or value-chain/project-lifecycle integration.",
+              "excerpt": "accreditations data sheets 53 award, ranking or certification company/entity awarding organisation country of certifi…[truncated]"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      ],
+      "summary": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    }
+  ]
+}

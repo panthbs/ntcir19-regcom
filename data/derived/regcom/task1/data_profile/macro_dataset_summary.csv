@@ -1,0 +1,13 @@
+split,language,documents,unique_cids,subtask1_groups,groups_with_gold_pages,subtask2_records,positive_page_records
+test,chinese,15,15,127,85,189,105
+test,english,9,9,74,61,201,119
+test,french,9,9,61,50,192,112
+test,japanese,9,9,57,44,130,69
+test,korean,9,9,59,51,149,89
+test,thai,11,11,67,43,121,64
+train,chinese,15,15,127,87,189,105
+train,english,9,9,60,52,193,109
+train,french,9,9,57,49,174,114
+train,japanese,9,9,54,38,122,68
+train,korean,9,9,62,46,143,76
+train,thai,11,11,65,42,121,55

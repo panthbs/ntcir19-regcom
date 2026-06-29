@@ -1,0 +1,503 @@
+{
+  "run_id": "task1_subtask2_20260621T185517Z",
+  "split": "test",
+  "language": "all",
+  "languages": [
+    "english",
+    "chinese",
+    "french",
+    "japanese",
+    "korean",
+    "thai"
+  ],
+  "records": 982,
+  "documents": 62,
+  "macro": {
+    "precision": 0.619102021455238,
+    "recall": 0.6251975264911936,
+    "f1": 0.6180114698111993
+  },
+  "weighted_f1": 0.6784418547975289,
+  "accuracy": 0.6741344195519349,
+  "page_text_sources": {
+    "fitz": 980,
+    "azure_di_empty": 2
+  },
+  "verifier_input_modes": {
+    "text_plus_image": 982
+  },
+  "missing_page_text_records": 2,
+  "missing_page_image_records": 0,
+  "failed_predictions": 2,
+  "per_language": {
+    "english": {
+      "records": 201,
+      "documents": 9,
+      "macro": {
+        "precision": 0.5601570683993033,
+        "recall": 0.5550807047659919,
+        "f1": 0.5068829381269112
+      },
+      "weighted_f1": 0.5375650737731366,
+      "accuracy": 0.5572139303482587,
+      "per_label": {
+        "no": {
+          "precision": 0.6194690265486725,
+          "recall": 0.8536585365853658,
+          "f1": 0.717948717948718,
+          "support": 82
+        },
+        "yes but not complete": {
+          "precision": 0.2962962962962963,
+          "recall": 0.5161290322580645,
+          "f1": 0.3764705882352941,
+          "support": 31
+        },
+        "yes": {
+          "precision": 0.7647058823529411,
+          "recall": 0.29545454545454547,
+          "f1": 0.4262295081967213,
+          "support": 88
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "no",
+          "yes but not complete",
+          "yes"
+        ],
+        "matrix": [
+          [
+            70,
+            9,
+            3
+          ],
+          [
+            10,
+            16,
+            5
+          ],
+          [
+            33,
+            29,
+            26
+          ]
+        ]
+      },
+      "label_distribution": {
+        "yes": 88,
+        "yes but not complete": 31,
+        "no": 82
+      },
+      "prediction_distribution": {
+        "yes but not complete": 54,
+        "no": 113,
+        "yes": 34
+      },
+      "page_text_sources": {
+        "fitz": 199,
+        "azure_di_empty": 2
+      },
+      "verifier_input_modes": {
+        "text_plus_image": 201
+      },
+      "missing_page_text_records": 2,
+      "missing_page_image_records": 0,
+      "failed_predictions": 2
+    },
+    "chinese": {
+      "records": 189,
+      "documents": 15,
+      "macro": {
+        "precision": 0.6088706701501571,
+        "recall": 0.6113786338505439,
+        "f1": 0.6075562133844342
+      },
+      "weighted_f1": 0.7573159817536096,
+      "accuracy": 0.746031746031746,
+      "per_label": {
+        "no": {
+          "precision": 0.8481012658227848,
+          "recall": 0.7976190476190477,
+          "f1": 0.8220858895705522,
+          "support": 84
+        },
+        "yes but not complete": {
+          "precision": 0.17391304347826086,
+          "recall": 0.25,
+          "f1": 0.20512820512820512,
+          "support": 16
+        },
+        "yes": {
+          "precision": 0.8045977011494253,
+          "recall": 0.7865168539325843,
+          "f1": 0.7954545454545454,
+          "support": 89
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "no",
+          "yes but not complete",
+          "yes"
+        ],
+        "matrix": [
+          [
+            67,
+            9,
+            8
+          ],
+          [
+            3,
+            4,
+            9
+          ],
+          [
+            9,
+            10,
+            70
+          ]
+        ]
+      },
+      "label_distribution": {
+        "yes": 89,
+        "yes but not complete": 16,
+        "no": 84
+      },
+      "prediction_distribution": {
+        "yes": 87,
+        "no": 79,
+        "yes but not complete": 23
+      },
+      "page_text_sources": {
+        "fitz": 189
+      },
+      "verifier_input_modes": {
+        "text_plus_image": 189
+      },
+      "missing_page_text_records": 0,
+      "missing_page_image_records": 0,
+      "failed_predictions": 0
+    },
+    "french": {
+      "records": 192,
+      "documents": 9,
+      "macro": {
+        "precision": 0.623547559564729,
+        "recall": 0.6572056668295065,
+        "f1": 0.6235287346398457
+      },
+      "weighted_f1": 0.687607467121356,
+      "accuracy": 0.671875,
+      "per_label": {
+        "no": {
+          "precision": 0.7368421052631579,
+          "recall": 0.7,
+          "f1": 0.717948717948718,
+          "support": 80
+        },
+        "yes but not complete": {
+          "precision": 0.32558139534883723,
+          "recall": 0.6086956521739131,
+          "f1": 0.42424242424242425,
+          "support": 23
+        },
+        "yes": {
+          "precision": 0.8082191780821918,
+          "recall": 0.6629213483146067,
+          "f1": 0.7283950617283951,
+          "support": 89
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "no",
+          "yes but not complete",
+          "yes"
+        ],
+        "matrix": [
+          [
+            56,
+            12,
+            12
+          ],
+          [
+            7,
+            14,
+            2
+          ],
+          [
+            13,
+            17,
+            59
+          ]
+        ]
+      },
+      "label_distribution": {
+        "yes": 89,
+        "yes but not complete": 23,
+        "no": 80
+      },
+      "prediction_distribution": {
+        "yes": 73,
+        "no": 76,
+        "yes but not complete": 43
+      },
+      "page_text_sources": {
+        "fitz": 192
+      },
+      "verifier_input_modes": {
+        "text_plus_image": 192
+      },
+      "missing_page_text_records": 0,
+      "missing_page_image_records": 0,
+      "failed_predictions": 0
+    },
+    "japanese": {
+      "records": 130,
+      "documents": 9,
+      "macro": {
+        "precision": 0.6574386345640635,
+        "recall": 0.6552115640230395,
+        "f1": 0.6534058790276992
+      },
+      "weighted_f1": 0.6967175066312997,
+      "accuracy": 0.7,
+      "per_label": {
+        "no": {
+          "precision": 0.8524590163934426,
+          "recall": 0.8524590163934426,
+          "f1": 0.8524590163934426,
+          "support": 61
+        },
+        "yes but not complete": {
+          "precision": 0.5384615384615384,
+          "recall": 0.4375,
+          "f1": 0.4827586206896552,
+          "support": 32
+        },
+        "yes": {
+          "precision": 0.5813953488372093,
+          "recall": 0.6756756756756757,
+          "f1": 0.625,
+          "support": 37
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "no",
+          "yes but not complete",
+          "yes"
+        ],
+        "matrix": [
+          [
+            52,
+            6,
+            3
+          ],
+          [
+            3,
+            14,
+            15
+          ],
+          [
+            6,
+            6,
+            25
+          ]
+        ]
+      },
+      "label_distribution": {
+        "yes but not complete": 32,
+        "yes": 37,
+        "no": 61
+      },
+      "prediction_distribution": {
+        "no": 61,
+        "yes but not complete": 26,
+        "yes": 43
+      },
+      "page_text_sources": {
+        "fitz": 130
+      },
+      "verifier_input_modes": {
+        "text_plus_image": 130
+      },
+      "missing_page_text_records": 0,
+      "missing_page_image_records": 0,
+      "failed_predictions": 0
+    },
+    "korean": {
+      "records": 149,
+      "documents": 9,
+      "macro": {
+        "precision": 0.6744425385934819,
+        "recall": 0.6736842105263158,
+        "f1": 0.6711077593430534
+      },
+      "weighted_f1": 0.7017573162460647,
+      "accuracy": 0.7114093959731543,
+      "per_label": {
+        "no": {
+          "precision": 0.8484848484848485,
+          "recall": 0.9333333333333333,
+          "f1": 0.8888888888888888,
+          "support": 60
+        },
+        "yes but not complete": {
+          "precision": 0.5333333333333333,
+          "recall": 0.42105263157894735,
+          "f1": 0.47058823529411764,
+          "support": 38
+        },
+        "yes": {
+          "precision": 0.6415094339622641,
+          "recall": 0.6666666666666666,
+          "f1": 0.6538461538461539,
+          "support": 51
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "no",
+          "yes but not complete",
+          "yes"
+        ],
+        "matrix": [
+          [
+            56,
+            2,
+            2
+          ],
+          [
+            5,
+            16,
+            17
+          ],
+          [
+            5,
+            12,
+            34
+          ]
+        ]
+      },
+      "label_distribution": {
+        "yes": 51,
+        "no": 60,
+        "yes but not complete": 38
+      },
+      "prediction_distribution": {
+        "yes": 53,
+        "yes but not complete": 30,
+        "no": 66
+      },
+      "page_text_sources": {
+        "fitz": 149
+      },
+      "verifier_input_modes": {
+        "text_plus_image": 149
+      },
+      "missing_page_text_records": 0,
+      "missing_page_image_records": 0,
+      "failed_predictions": 0
+    },
+    "thai": {
+      "records": 121,
+      "documents": 11,
+      "macro": {
+        "precision": 0.597089947089947,
+        "recall": 0.6030242272347536,
+        "f1": 0.5962227275633122
+      },
+      "weighted_f1": 0.696665299785186,
+      "accuracy": 0.6859504132231405,
+      "per_label": {
+        "no": {
+          "precision": 0.7857142857142857,
+          "recall": 0.7719298245614035,
+          "f1": 0.7787610619469026,
+          "support": 57
+        },
+        "yes but not complete": {
+          "precision": 0.25,
+          "recall": 0.35714285714285715,
+          "f1": 0.29411764705882354,
+          "support": 14
+        },
+        "yes": {
+          "precision": 0.7555555555555555,
+          "recall": 0.68,
+          "f1": 0.7157894736842105,
+          "support": 50
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "no",
+          "yes but not complete",
+          "yes"
+        ],
+        "matrix": [
+          [
+            44,
+            6,
+            7
+          ],
+          [
+            5,
+            5,
+            4
+          ],
+          [
+            7,
+            9,
+            34
+          ]
+        ]
+      },
+      "label_distribution": {
+        "yes": 50,
+        "yes but not complete": 14,
+        "no": 57
+      },
+      "prediction_distribution": {
+        "yes but not complete": 20,
+        "yes": 45,
+        "no": 56
+      },
+      "page_text_sources": {
+        "fitz": 121
+      },
+      "verifier_input_modes": {
+        "text_plus_image": 121
+      },
+      "missing_page_text_records": 0,
+      "missing_page_image_records": 0,
+      "failed_predictions": 0
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "no",
+      "yes but not complete",
+      "yes"
+    ],
+    "matrix": [
+      [
+        345,
+        44,
+        35
+      ],
+      [
+        33,
+        69,
+        52
+      ],
+      [
+        73,
+        83,
+        248
+      ]
+    ]
+  }
+}

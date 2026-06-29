@@ -1,0 +1,9 @@
+\begin{tabular}{llrrrrrr}
+\toprule
+Verifier input & Evidence source & Records & $P$ & $R$ & Macro-$\mathrm{F}_1$ & Acc. & Missing \\
+\midrule
+Text-only & PyMuPDF text, Azure DI fallback & 982 & 57.1 & 56.1 & 55.4 & 62.4 & txt 2 \\
+Image-only & Rendered full page & 982 & 60.4 & 60.2 & 60.0 & 66.9 & txt 0 \\
+Text + image & Page text and rendered full page & 982 & 61.9 & 62.5 & 61.8 & 67.4 & txt 2 \\
+\bottomrule
+\end{tabular}

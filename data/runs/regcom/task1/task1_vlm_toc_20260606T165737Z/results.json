@@ -1,0 +1,1452 @@
+{
+  "config": {
+    "run_id": "task1_vlm_toc_20260606T165737Z",
+    "created_at": "2026-06-06T16:57:37.260098+00:00",
+    "split": "train",
+    "language": "english",
+    "cids": [
+      "esg-2022"
+    ],
+    "limit_docs": 1,
+    "pipeline_family": "vlm_guided_toc_retrieval",
+    "method_label": "vlm__vlm__numeric_prefix__vlm_toc_section_reasoning__azure_openai_vision__listwise_evidence_v2_line_protocol",
+    "locator_method": "vlm",
+    "extractor_method": "vlm",
+    "hierarchy_method": "numeric_prefix",
+    "toc_locator_method": "vlm",
+    "toc_extractor_method": "vlm",
+    "toc_hierarchy_method": "numeric_prefix",
+    "section_reasoner_method": "vlm_toc_section_reasoning",
+    "candidate_expansion_method": "toc_section_text_overlap_neighbor_window",
+    "fallback_method": "full_document_lexical_search",
+    "max_sections": 1,
+    "max_pages_per_section": 2,
+    "max_verified_pages": 1,
+    "max_toc_search_pages": 20,
+    "document_loader_method": "fitz",
+    "section_reasoner": "vlm",
+    "page_reranker": "text_overlap",
+    "neighbor_page_range": 3,
+    "verifier": "openai_vision",
+    "verifier_mode": "listwise_evidence",
+    "verifier_compare_top_k": 8,
+    "verifier_prompt_version": "v2_line_protocol",
+    "verifier_method": "azure_openai_vision__listwise_evidence_v2_line_protocol",
+    "requested_model": "",
+    "model": "gpt-5.4",
+    "page_dpi": 150,
+    "vlm_provider": "azure_openai",
+    "vlm_endpoint_alias": "GPT_54_ENDPOINT",
+    "vlm_api_key_alias": "GPT_54_KEY",
+    "vlm_deployment": "gpt-5.4",
+    "verifier_provider": "azure_openai",
+    "verifier_endpoint_alias": "GPT_54_ENDPOINT",
+    "verifier_api_key_alias": "GPT_54_KEY",
+    "verifier_deployment": "gpt-5.4",
+    "resolved_vlm_env": {
+      "provider": "azure_openai",
+      "endpoint_source": "GPT_54_ENDPOINT",
+      "api_key_source": "GPT_54_KEY",
+      "deployment_source": "GPT_54_DEPLOYMENT",
+      "endpoint_required": true,
+      "vlm_ready": true
+    }
+  },
+  "summary": {
+    "run_id": "task1_vlm_toc_20260606T165737Z",
+    "split": "train",
+    "language": "english",
+    "documents": 1,
+    "metrics": 4,
+    "macro": {
+      "precision": 0.75,
+      "recall": 0.4583333333333333,
+      "f1": 0.5416666666666666
+    }
+  },
+  "documents": [
+    {
+      "doc_id": "english::esg-2022",
+      "cid": "esg-2022",
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/english/esg-2022.pdf",
+      "toc_entry_count": 28,
+      "toc_entries": [
+        {
+          "rank": 1,
+          "title": "Who we are",
+          "section_number": "",
+          "page_label": "4",
+          "page_number": 4,
+          "pdf_page_start": 3,
+          "pdf_page_end": 3,
+          "level": 2
+        },
+        {
+          "rank": 2,
+          "title": "What we do",
+          "section_number": "",
+          "page_label": "5",
+          "page_number": 5,
+          "pdf_page_start": 4,
+          "pdf_page_end": 4,
+          "level": 2
+        },
+        {
+          "rank": 3,
+          "title": "Chairman's message",
+          "section_number": "",
+          "page_label": "6",
+          "page_number": 6,
+          "pdf_page_start": 5,
+          "pdf_page_end": 5,
+          "level": 2
+        },
+        {
+          "rank": 4,
+          "title": "CEO's message",
+          "section_number": "",
+          "page_label": "7",
+          "page_number": 7,
+          "pdf_page_start": 6,
+          "pdf_page_end": 6,
+          "level": 2
+        },
+        {
+          "rank": 5,
+          "title": "Our ESG approach",
+          "section_number": "",
+          "page_label": "8",
+          "page_number": 8,
+          "pdf_page_start": 7,
+          "pdf_page_end": 8,
+          "level": 2
+        },
+        {
+          "rank": 6,
+          "title": "Our ESG framework",
+          "section_number": "",
+          "page_label": "10",
+          "page_number": 10,
+          "pdf_page_start": 9,
+          "pdf_page_end": 10,
+          "level": 2
+        },
+        {
+          "rank": 7,
+          "title": "Responsible business",
+          "section_number": "",
+          "page_label": "12",
+          "page_number": 12,
+          "pdf_page_start": 11,
+          "pdf_page_end": 11,
+          "level": 1
+        },
+        {
+          "rank": 8,
+          "title": "Process safety",
+          "section_number": "",
+          "page_label": "13",
+          "page_number": 13,
+          "pdf_page_start": 12,
+          "pdf_page_end": 13,
+          "level": 2
+        },
+        {
+          "rank": 9,
+          "title": "Ethical business conduct",
+          "section_number": "",
+          "page_label": "15",
+          "page_number": 15,
+          "pdf_page_start": 14,
+          "pdf_page_end": 14,
+          "level": 2
+        },
+        {
+          "rank": 10,
+          "title": "Climate",
+          "section_number": "",
+          "page_label": "16",
+          "page_number": 16,
+          "pdf_page_start": 15,
+          "pdf_page_end": 15,
+          "level": 1
+        },
+        {
+          "rank": 11,
+          "title": "Developing the pathway to net zero",
+          "section_number": "",
+          "page_label": "17",
+          "page_number": 17,
+          "pdf_page_start": 16,
+          "pdf_page_end": 16,
+          "level": 2
+        },
+        {
+          "rank": 12,
+          "title": "Carbon emissions",
+          "section_number": "",
+          "page_label": "18",
+          "page_number": 18,
+          "pdf_page_start": 17,
+          "pdf_page_end": 20,
+          "level": 2
+        },
+        {
+          "rank": 13,
+          "title": "TCFD",
+          "section_number": "",
+          "page_label": "22",
+          "page_number": 22,
+          "pdf_page_start": 21,
+          "pdf_page_end": 29,
+          "level": 2
+        },
+        {
+          "rank": 14,
+          "title": "Circular",
+          "section_number": "",
+          "page_label": "31",
+          "page_number": 31,
+          "pdf_page_start": 30,
+          "pdf_page_end": 30,
+          "level": 1
+        },
+        {
+          "rank": 15,
+          "title": "Creating advanced biofuels from waste",
+          "section_number": "",
+          "page_label": "32",
+          "page_number": 32,
+          "pdf_page_start": 31,
+          "pdf_page_end": 32,
+          "level": 2
+        },
+        {
+          "rank": 16,
+          "title": "Biofuels sustainability",
+          "section_number": "",
+          "page_label": "34",
+          "page_number": 34,
+          "pdf_page_start": 33,
+          "pdf_page_end": 33,
+          "level": 2
+        },
+        {
+          "rank": 17,
+          "title": "Reducing wastes",
+          "section_number": "",
+          "page_label": "35",
+          "page_number": 35,
+          "pdf_page_start": 34,
+          "pdf_page_end": 34,
+          "level": 2
+        },
+        {
+          "rank": 18,
+          "title": "Towards circularity",
+          "section_number": "",
+          "page_label": "36",
+          "page_number": 36,
+          "pdf_page_start": 35,
+          "pdf_page_end": 35,
+          "level": 2
+        },
+        {
+          "rank": 19,
+          "title": "Colleagues",
+          "section_number": "",
+          "page_label": "37",
+          "page_number": 37,
+          "pdf_page_start": 36,
+          "pdf_page_end": 36,
+          "level": 1
+        },
+        {
+          "rank": 20,
+          "title": "Wellbeing",
+          "section_number": "",
+          "page_label": "38",
+          "page_number": 38,
+          "pdf_page_start": 37,
+          "pdf_page_end": 37,
+          "level": 2
+        },
+        {
+          "rank": 21,
+          "title": "Diversity, Equity and Inclusion",
+          "section_number": "",
+          "page_label": "38",
+          "page_number": 38,
+          "pdf_page_start": 37,
+          "pdf_page_end": 37,
+          "level": 2
+        },
+        {
+          "rank": 22,
+          "title": "Engagement",
+          "section_number": "",
+          "page_label": "39",
+          "page_number": 39,
+          "pdf_page_start": 38,
+          "pdf_page_end": 38,
+          "level": 2
+        },
+        {
+          "rank": 23,
+          "title": "Learning and development",
+          "section_number": "",
+          "page_label": "40",
+          "page_number": 40,
+          "pdf_page_start": 39,
+          "pdf_page_end": 39,
+          "level": 2
+        },
+        {
+          "rank": 24,
+          "title": "Collaboration",
+          "section_number": "",
+          "page_label": "41",
+          "page_number": 41,
+          "pdf_page_start": 40,
+          "pdf_page_end": 40,
+          "level": 1
+        },
+        {
+          "rank": 25,
+          "title": "Community initiatives",
+          "section_number": "",
+          "page_label": "42",
+          "page_number": 42,
+          "pdf_page_start": 41,
+          "pdf_page_end": 42,
+          "level": 2
+        },
+        {
+          "rank": 26,
+          "title": "Charity",
+          "section_number": "",
+          "page_label": "44",
+          "page_number": 44,
+          "pdf_page_start": 43,
+          "pdf_page_end": 43,
+          "level": 2
+        },
+        {
+          "rank": 27,
+          "title": "ESG governance",
+          "section_number": "",
+          "page_label": "45",
+          "page_number": 45,
+          "pdf_page_start": 44,
+          "pdf_page_end": 45,
+          "level": 1
+        },
+        {
+          "rank": 28,
+          "title": "Data and accreditations",
+          "section_number": "",
+          "page_label": "47",
+          "page_number": 47,
+          "pdf_page_start": 46,
+          "pdf_page_end": 53,
+          "level": 1
+        }
+      ],
+      "toc_first_page": 2,
+      "toc_last_page": 2,
+      "metrics": [
+        {
+          "sid": "EM-MD-110a.1",
+          "topic": "Greenhouse Gas Emissions",
+          "metric": "Gross global Scope 1 emissions, percentage methane, percentage covered under emissions-limiting regulations",
+          "gold_pages": [
+            16,
+            16,
+            19,
+            20
+          ],
+          "candidate_sections": [
+            {
+              "rank": 12,
+              "title": "Carbon emissions",
+              "section_number": "",
+              "page_label": "18",
+              "page_number": 18,
+              "pdf_page_start": 17,
+              "pdf_page_end": 20,
+              "level": 2,
+              "score": 0.98,
+              "selection_reason": "Most likely section to contain direct GHG disclosure, including Scope 1 emissions and potentially methane share and regulatory coverage. It is a narrow operational subsection under Climate, and is more disclosure-bearing than broader sections like Climate or TCFD."
+            }
+          ],
+          "candidate_pages": [
+            16,
+            17,
+            18,
+            20,
+            21,
+            19,
+            22,
+            15,
+            14
+          ],
+          "predicted_pages": [
+            19
+          ],
+          "locator_source": "toc",
+          "section_reasoner": "vlm",
+          "section_reasoner_method": "vlm_toc_section_reasoning",
+          "section_reasoner_details": {
+            "method": "vlm",
+            "selected_count": 1,
+            "selected_ranks": [
+              12
+            ],
+            "overall_reason": "Selected the most specific emissions-focused section. Broad framing sections such as Climate, TCFD, and ESG approach are less likely to contain the concrete metric table or narrative disclosure requested.",
+            "available_entry_count": 28,
+            "truncated_entry_count": 0,
+            "prompt_version": "v2_specific_disclosure"
+          },
+          "candidate_page_details": [
+            {
+              "page": 16,
+              "score": 0.137524,
+              "metric_score": 0.042099,
+              "section_score": 0.048638,
+              "section_rank": 12,
+              "section_title": "Carbon emissions",
+              "candidate_source": "neighbor_window",
+              "seed_page": 17,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 17,
+              "score": 0.146272,
+              "metric_score": 0.052752,
+              "section_score": 0.055931,
+              "section_rank": 12,
+              "section_title": "Carbon emissions",
+              "candidate_source": "neighbor_window",
+              "seed_page": 19,
+              "distance_from_seed": 2,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.025
+            },
+            {
+              "page": 18,
+              "score": 0.131435,
+              "metric_score": 0.035805,
+              "section_score": 0.040647,
+              "section_rank": 12,
+              "section_title": "Carbon emissions",
+              "candidate_source": "neighbor_window",
+              "seed_page": 17,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 20,
+              "score": 0.13111,
+              "metric_score": 0.03576,
+              "section_score": 0.039466,
+              "section_rank": 12,
+              "section_title": "Carbon emissions",
+              "candidate_source": "neighbor_window",
+              "seed_page": 19,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 21,
+              "score": 0.140388,
+              "metric_score": 0.046702,
+              "section_score": 0.048127,
+              "section_rank": 12,
+              "section_title": "Carbon emissions",
+              "candidate_source": "neighbor_window",
+              "seed_page": 19,
+              "distance_from_seed": 2,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.025
+            },
+            {
+              "page": 19,
+              "score": 0.1316,
+              "metric_score": 0.035785,
+              "section_score": 0.041358,
+              "section_rank": 12,
+              "section_title": "Carbon emissions",
+              "candidate_source": "neighbor_window",
+              "seed_page": 17,
+              "distance_from_seed": 2,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.025
+            },
+            {
+              "page": 22,
+              "score": 0.140243,
+              "metric_score": 0.044874,
+              "section_score": 0.052299,
+              "section_rank": 12,
+              "section_title": "Carbon emissions",
+              "candidate_source": "neighbor_window",
+              "seed_page": 19,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 15,
+              "score": 0.123983,
+              "metric_score": 0.028443,
+              "section_score": 0.02998,
+              "section_rank": 12,
+              "section_title": "Carbon emissions",
+              "candidate_source": "neighbor_window",
+              "seed_page": 17,
+              "distance_from_seed": 2,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.025
+            },
+            {
+              "page": 14,
+              "score": 0.124622,
+              "metric_score": 0.029456,
+              "section_score": 0.0299,
+              "section_rank": 12,
+              "section_title": "Carbon emissions",
+              "candidate_source": "neighbor_window",
+              "seed_page": 17,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            }
+          ],
+          "verifier": "openai_vision",
+          "verifier_mode": "listwise_evidence",
+          "verifier_method": "azure_openai_vision__listwise_evidence_v2_line_protocol",
+          "verifier_details": [
+            {
+              "page": 19,
+              "score": 0.973,
+              "decision": true,
+              "reason": "contains direct year-specific Scope 1 emissions disclosure",
+              "evidence_score": 0.98,
+              "framing_penalty": 0.02,
+              "is_evidence_bearing": true,
+              "evidence_signals": "2022 2021 emissions table Scope 1 total 69318 tonnes CO2e",
+              "excerpt": "greenergy > esg report 2022 19 carbon emissions continued 2022 2021 tonnes co2e emissions for the company and subsidi…[truncated]",
+              "verification_mode": "listwise_evidence"
+            },
+            {
+              "page": 20,
+              "score": 0.217,
+              "decision": false,
+              "reason": "operational footprint discussion but not direct gross Scope 1 metric disclosure",
+              "evidence_score": 0.42,
+              "framing_penalty": 0.58,
+              "is_evidence_bearing": false,
+              "evidence_signals": "13.74 percent reduction and narrative",
+              "excerpt": "environment (e) greenergy > esg report 2022 20 managing our operational footprint regular maintenance schedules and c…[truncated]",
+              "verification_mode": "listwise_evidence"
+            },
+            {
+              "page": 21,
+              "score": 0.136,
+              "decision": false,
+              "reason": "case study on fleet trial not companywide Scope 1 disclosure",
+              "evidence_score": 0.36,
+              "framing_penalty": 0.64,
+              "is_evidence_bearing": false,
+              "evidence_signals": "13 percent improvement 274 tonnes",
+              "excerpt": "greenergy > esg report 2022 21 environment (e) case study reducing our own emissions across the year, we saw an annua…[truncated]",
+              "verification_mode": "listwise_evidence"
+            },
+            {
+              "page": 16,
+              "score": 0.109,
+              "decision": false,
+              "reason": "climate intro page not the specific SASB metric",
+              "evidence_score": 0.34,
+              "framing_penalty": 0.66,
+              "is_evidence_bearing": false,
+              "evidence_signals": "targets and headline figures",
+              "excerpt": "environment (e) greenergy > esg report 2022 16 climate greenergy recognises the significant global challenge that cli…[truncated]",
+              "verification_mode": "listwise_evidence"
+            },
+            {
+              "page": 18,
+              "score": 0.055,
+              "decision": false,
+              "reason": "section introduction with no actual Scope 1 result table",
+              "evidence_score": 0.3,
+              "framing_penalty": 0.7,
+              "is_evidence_bearing": false,
+              "evidence_signals": "method narrative and targets timeline",
+              "excerpt": "environment (e) greenergy > esg report 2022 18 carbon emissions operational emissions the operation of our biodiesel …[truncated]",
+              "verification_mode": "listwise_evidence"
+            },
+            {
+              "page": 17,
+              "score": 0.028,
+              "decision": false,
+              "reason": "pathway overview without gross Scope 1 disclosure total",
+              "evidence_score": 0.28,
+              "framing_penalty": 0.72,
+              "is_evidence_bearing": false,
+              "evidence_signals": "treemap and roadmap",
+              "excerpt": "greenergy > esg report 2022 17 developing the pathway to net zero our climate ambitions ensure we utilise our experti…[truncated]",
+              "verification_mode": "listwise_evidence"
+            },
+            {
+              "page": 14,
+              "score": 0.0,
+              "decision": false,
+              "reason": "not_compared_outside_top_k",
+              "evidence_score": 0.0,
+              "framing_penalty": 0.0,
+              "is_evidence_bearing": false,
+              "evidence_signals": "",
+              "excerpt": "ethical business conduct greenergy > esg report 2022 14 key definitions reportable event: an incident with a high pot…[truncated]",
+              "verification_mode": "listwise_evidence"
+            },
+            {
+              "page": 15,
+              "score": 0.0,
+              "decision": false,
+              "reason": "unrelated section",
+              "evidence_score": 0.0,
+              "framing_penalty": 1.0,
+              "is_evidence_bearing": false,
+              "evidence_signals": "ethical business conduct",
+              "excerpt": "ethical business conduct 15 responsible business we strive to conduct our business respectfully, ethically, and hones…[truncated]",
+              "verification_mode": "listwise_evidence"
+            },
+            {
+              "page": 22,
+              "score": 0.0,
+              "decision": false,
+              "reason": "governance and framework page only",
+              "evidence_score": 0.08,
+              "framing_penalty": 0.92,
+              "is_evidence_bearing": false,
+              "evidence_signals": "TCFD framework narrative",
+              "excerpt": "environment (e) greenergy > esg report 2022 > tcfd 22 tcfd framework the taskforce on climate-related financial discl…[truncated]",
+              "verification_mode": "listwise_evidence"
+            }
+          ],
+          "scores": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 2,
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1": 0.5
+          }
+        },
+        {
+          "sid": "EM-MD-110a.2",
+          "topic": "Greenhouse Gas Emissions",
+          "metric": "Discussion of long- and short-term strategy or plan to manage Scope 1 emissions, emissions reduction targets, and an analysis of performance against those targets",
+          "gold_pages": [
+            16,
+            19
+          ],
+          "candidate_sections": [
+            {
+              "rank": 12,
+              "title": "Carbon emissions",
+              "section_number": "",
+              "page_label": "18",
+              "page_number": 18,
+              "pdf_page_start": 17,
+              "pdf_page_end": 20,
+              "level": 2,
+              "score": 0.97,
+              "selection_reason": "Most likely to contain direct Scope 1 emissions disclosure, emissions reduction targets, and performance against targets. It is a narrow operational section specifically about emissions, which is preferable to broader climate or strategy framing sections."
+            }
+          ],
+          "candidate_pages": [
+            16,
+            18,
+            17,
+            19,
+            20,
+            15,
+            21,
+            14
+          ],
+          "predicted_pages": [
+            16
+          ],
+          "locator_source": "toc",
+          "section_reasoner": "vlm",
+          "section_reasoner_method": "vlm_toc_section_reasoning",
+          "section_reasoner_details": {
+            "method": "vlm",
+            "selected_count": 1,
+            "selected_ranks": [
+              12
+            ],
+            "overall_reason": "Selected the most disclosure-bearing section directly focused on emissions. Broader sections like Climate, Developing the pathway to net zero, and TCFD may discuss strategy, but Carbon emissions is the strongest candidate for concrete Scope 1 targets and performance analysis.",
+            "available_entry_count": 28,
+            "truncated_entry_count": 0,
+            "prompt_version": "v2_specific_disclosure"
+          },
+          "candidate_page_details": [
+            {
+              "page": 16,
+              "score": 0.154735,
+              "metric_score": 0.062393,
+              "section_score": 0.068718,
+              "section_rank": 12,
+              "section_title": "Carbon emissions",
+              "candidate_source": "neighbor_window",
+              "seed_page": 17,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 18,
+              "score": 0.148425,
+              "metric_score": 0.055815,
+              "section_score": 0.06058,
+              "section_rank": 12,
+              "section_title": "Carbon emissions",
+              "candidate_source": "neighbor_window",
+              "seed_page": 17,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 17,
+              "score": 0.142534,
+              "metric_score": 0.049741,
+              "section_score": 0.052807,
+              "section_rank": 12,
+              "section_title": "Carbon emissions",
+              "candidate_source": "neighbor_window",
+              "seed_page": 18,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 19,
+              "score": 0.137242,
+              "metric_score": 0.043357,
+              "section_score": 0.04824,
+              "section_rank": 12,
+              "section_title": "Carbon emissions",
+              "candidate_source": "neighbor_window",
+              "seed_page": 18,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 20,
+              "score": 0.142416,
+              "metric_score": 0.049322,
+              "section_score": 0.053428,
+              "section_rank": 12,
+              "section_title": "Carbon emissions",
+              "candidate_source": "neighbor_window",
+              "seed_page": 18,
+              "distance_from_seed": 2,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.025
+            },
+            {
+              "page": 15,
+              "score": 0.133169,
+              "metric_score": 0.039941,
+              "section_score": 0.040829,
+              "section_rank": 12,
+              "section_title": "Carbon emissions",
+              "candidate_source": "neighbor_window",
+              "seed_page": 17,
+              "distance_from_seed": 2,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.025
+            },
+            {
+              "page": 21,
+              "score": 0.138458,
+              "metric_score": 0.045686,
+              "section_score": 0.047049,
+              "section_rank": 12,
+              "section_title": "Carbon emissions",
+              "candidate_source": "neighbor_window",
+              "seed_page": 18,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 14,
+              "score": 0.135932,
+              "metric_score": 0.043163,
+              "section_score": 0.043503,
+              "section_rank": 12,
+              "section_title": "Carbon emissions",
+              "candidate_source": "neighbor_window",
+              "seed_page": 17,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            }
+          ],
+          "verifier": "openai_vision",
+          "verifier_mode": "listwise_evidence",
+          "verifier_method": "azure_openai_vision__listwise_evidence_v2_line_protocol",
+          "verifier_details": [
+            {
+              "page": 16,
+              "score": 0.8975,
+              "decision": true,
+              "reason": "contains concrete targets and performance progress for operational emissions",
+              "evidence_score": 0.95,
+              "framing_penalty": 0.15,
+              "is_evidence_bearing": true,
+              "evidence_signals": "net zero 2050 carbon neutral 2035 50 percent reduction by 2030 13.7 percent reduction since 2020",
+              "excerpt": "environment (e) greenergy > esg report 2022 16 climate greenergy recognises the significant global challenge that cli…[truncated]",
+              "verification_mode": "listwise_evidence"
+            },
+            {
+              "page": 20,
+              "score": 0.76,
+              "decision": false,
+              "reason": "good narrative on actions and progress against operational reduction target",
+              "evidence_score": 0.83,
+              "framing_penalty": 0.2,
+              "is_evidence_bearing": true,
+              "evidence_signals": "13.74 percent reduction from 2020 baseline first milestone of 50 percent by 2030 actions undertaken",
+              "excerpt": "environment (e) greenergy > esg report 2022 20 managing our operational footprint regular maintenance schedules and c…[truncated]",
+              "verification_mode": "listwise_evidence"
+            },
+            {
+              "page": 18,
+              "score": 0.635,
+              "decision": false,
+              "reason": "introduces strategy and milestones but limited direct performance against targets",
+              "evidence_score": 0.74,
+              "framing_penalty": 0.3,
+              "is_evidence_bearing": true,
+              "evidence_signals": "net zero pathway timeline 2030 2035 2050 operational emissions narrative",
+              "excerpt": "environment (e) greenergy > esg report 2022 18 carbon emissions operational emissions the operation of our biodiesel …[truncated]",
+              "verification_mode": "listwise_evidence"
+            },
+            {
+              "page": 19,
+              "score": 0.557,
+              "decision": false,
+              "reason": "strong emissions data table but lacks discussion of strategy or target progress",
+              "evidence_score": 0.62,
+              "framing_penalty": 0.18,
+              "is_evidence_bearing": true,
+              "evidence_signals": "2022 2021 scope 1 table tonnes co2e totals intensity figures",
+              "excerpt": "greenergy > esg report 2022 19 carbon emissions continued 2022 2021 tonnes co2e emissions for the company and subsidi…[truncated]",
+              "verification_mode": "listwise_evidence"
+            },
+            {
+              "page": 17,
+              "score": 0.433,
+              "decision": false,
+              "reason": "strategy context with activity split but not clear target performance",
+              "evidence_score": 0.58,
+              "framing_penalty": 0.42,
+              "is_evidence_bearing": true,
+              "evidence_signals": "scope 1 and 2 emissions by activity roadmap narrative milestones",
+              "excerpt": "greenergy > esg report 2022 17 developing the pathway to net zero our climate ambitions ensure we utilise our experti…[truncated]",
+              "verification_mode": "listwise_evidence"
+            },
+            {
+              "page": 21,
+              "score": 0.4275,
+              "decision": false,
+              "reason": "case study evidence but narrower than company level target disclosure",
+              "evidence_score": 0.55,
+              "framing_penalty": 0.35,
+              "is_evidence_bearing": true,
+              "evidence_signals": "13 percent improvement 274 tonnes co2e saved case study",
+              "excerpt": "greenergy > esg report 2022 21 environment (e) case study reducing our own emissions across the year, we saw an annua…[truncated]",
+              "verification_mode": "listwise_evidence"
+            },
+            {
+              "page": 14,
+              "score": 0.0,
+              "decision": false,
+              "reason": "unrelated safety page",
+              "evidence_score": 0.0,
+              "framing_penalty": 1.0,
+              "is_evidence_bearing": false,
+              "evidence_signals": "safety record incident rates",
+              "excerpt": "ethical business conduct greenergy > esg report 2022 14 key definitions reportable event: an incident with a high pot…[truncated]",
+              "verification_mode": "listwise_evidence"
+            },
+            {
+              "page": 15,
+              "score": 0.0,
+              "decision": false,
+              "reason": "unrelated governance page",
+              "evidence_score": 0.0,
+              "framing_penalty": 1.0,
+              "is_evidence_bearing": false,
+              "evidence_signals": "ethical business conduct",
+              "excerpt": "ethical business conduct 15 responsible business we strive to conduct our business respectfully, ethically, and hones…[truncated]",
+              "verification_mode": "listwise_evidence"
+            }
+          ],
+          "scores": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666
+          }
+        },
+        {
+          "sid": "EM-MD-540a.1",
+          "topic": "Operational Safety, Emergency Preparedness & Response",
+          "metric": "(1) Number of reportable pipeline\nincidents, (2) percentage significant",
+          "gold_pages": [
+            16
+          ],
+          "candidate_sections": [
+            {
+              "rank": 8,
+              "title": "Process safety",
+              "section_number": "",
+              "page_label": "13",
+              "page_number": 13,
+              "pdf_page_start": 12,
+              "pdf_page_end": 13,
+              "level": 2,
+              "score": 0.88,
+              "selection_reason": "'Process safety' is the most disclosure-bearing section for reportable pipeline incidents and significant incidents. It is a narrow operational safety section and is more likely than generic ESG or governance sections to contain incident counts, severity/significance breakdowns, and emergency response-related operational disclosures."
+            }
+          ],
+          "candidate_pages": [
+            12,
+            13,
+            14,
+            10,
+            11,
+            15,
+            16,
+            9
+          ],
+          "predicted_pages": [
+            14
+          ],
+          "locator_source": "toc",
+          "section_reasoner": "vlm",
+          "section_reasoner_method": "vlm_toc_section_reasoning",
+          "section_reasoner_details": {
+            "method": "vlm",
+            "selected_count": 1,
+            "selected_ranks": [
+              8
+            ],
+            "overall_reason": "Selected the narrowest operational safety section most likely to contain direct incident metrics. Other sections are generic, unrelated, or framing-oriented and less likely to disclose the specific pipeline incident numbers requested.",
+            "available_entry_count": 28,
+            "truncated_entry_count": 0,
+            "prompt_version": "v2_specific_disclosure"
+          },
+          "candidate_page_details": [
+            {
+              "page": 12,
+              "score": 0.129698,
+              "metric_score": 0.044112,
+              "section_score": 0.052101,
+              "section_rank": 8,
+              "section_title": "Process safety",
+              "candidate_source": "neighbor_window",
+              "seed_page": 13,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 13,
+              "score": 0.126398,
+              "metric_score": 0.04099,
+              "section_score": 0.047019,
+              "section_rank": 8,
+              "section_title": "Process safety",
+              "candidate_source": "neighbor_window",
+              "seed_page": 12,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 14,
+              "score": 0.124574,
+              "metric_score": 0.039111,
+              "section_score": 0.044607,
+              "section_rank": 8,
+              "section_title": "Process safety",
+              "candidate_source": "neighbor_window",
+              "seed_page": 13,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 10,
+              "score": 0.134403,
+              "metric_score": 0.051076,
+              "section_score": 0.052815,
+              "section_rank": 8,
+              "section_title": "Process safety",
+              "candidate_source": "neighbor_window",
+              "seed_page": 12,
+              "distance_from_seed": 2,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.025
+            },
+            {
+              "page": 11,
+              "score": 0.117686,
+              "metric_score": 0.0325,
+              "section_score": 0.034244,
+              "section_rank": 8,
+              "section_title": "Process safety",
+              "candidate_source": "neighbor_window",
+              "seed_page": 12,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 15,
+              "score": 0.119801,
+              "metric_score": 0.033773,
+              "section_score": 0.039394,
+              "section_rank": 8,
+              "section_title": "Process safety",
+              "candidate_source": "neighbor_window",
+              "seed_page": 13,
+              "distance_from_seed": 2,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.025
+            },
+            {
+              "page": 16,
+              "score": 0.125926,
+              "metric_score": 0.0418,
+              "section_score": 0.043023,
+              "section_rank": 8,
+              "section_title": "Process safety",
+              "candidate_source": "neighbor_window",
+              "seed_page": 13,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 9,
+              "score": 0.124393,
+              "metric_score": 0.039717,
+              "section_score": 0.042308,
+              "section_rank": 8,
+              "section_title": "Process safety",
+              "candidate_source": "neighbor_window",
+              "seed_page": 12,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            }
+          ],
+          "verifier": "openai_vision",
+          "verifier_mode": "listwise_evidence",
+          "verifier_method": "azure_openai_vision__listwise_evidence_v2_line_protocol",
+          "verifier_details": [
+            {
+              "page": 14,
+              "score": 0.922,
+              "decision": true,
+              "reason": "actual disclosure of reportable events injuries and rates",
+              "evidence_score": 0.95,
+              "framing_penalty": 0.08,
+              "is_evidence_bearing": true,
+              "evidence_signals": "2022 safety record incident rates counts hours worked",
+              "excerpt": "ethical business conduct greenergy > esg report 2022 14 key definitions reportable event: an incident with a high pot…[truncated]",
+              "verification_mode": "listwise_evidence"
+            },
+            {
+              "page": 13,
+              "score": 0.217,
+              "decision": false,
+              "reason": "operational narrative but not reportable incident outcome",
+              "evidence_score": 0.42,
+              "framing_penalty": 0.58,
+              "is_evidence_bearing": false,
+              "evidence_signals": "process description audits 102 emergency plans",
+              "excerpt": "13 approach process integrity determines how we perform our roles every day, and includes: health, personal and proce…[truncated]",
+              "verification_mode": "listwise_evidence"
+            },
+            {
+              "page": 9,
+              "score": 0.0,
+              "decision": false,
+              "reason": "materiality style overview page",
+              "evidence_score": 0.02,
+              "framing_penalty": 0.98,
+              "is_evidence_bearing": false,
+              "evidence_signals": "ESG areas of focus",
+              "excerpt": "9 greenergy’s appoach to esg continued esg areas of focus we recognise that every issue assessed has the potential to…[truncated]",
+              "verification_mode": "listwise_evidence"
+            },
+            {
+              "page": 10,
+              "score": 0.0,
+              "decision": false,
+              "reason": "high level framework page",
+              "evidence_score": 0.03,
+              "framing_penalty": 0.98,
+              "is_evidence_bearing": false,
+              "evidence_signals": "ESG framework overview",
+              "excerpt": "climate circular colleagues collaboration responsible business greenergy > esg report 2022 10 our esg strategy recogn…[truncated]",
+              "verification_mode": "listwise_evidence"
+            },
+            {
+              "page": 11,
+              "score": 0.0,
+              "decision": false,
+              "reason": "section navigation not disclosure",
+              "evidence_score": 0.04,
+              "framing_penalty": 0.97,
+              "is_evidence_bearing": false,
+              "evidence_signals": "framework explained cross references",
+              "excerpt": "11 our esg framework explained colleagues enabling our people to thrive circular solving global waste challenges clim…[truncated]",
+              "verification_mode": "listwise_evidence"
+            },
+            {
+              "page": 12,
+              "score": 0.0,
+              "decision": false,
+              "reason": "responsible business opener without metric data",
+              "evidence_score": 0.18,
+              "framing_penalty": 0.86,
+              "is_evidence_bearing": false,
+              "evidence_signals": "section intro policy summary",
+              "excerpt": "12 greenergy > sub-section greenergy > esg report 2022 12 responsible business supporting un sdg 8 – decent work and …[truncated]",
+              "verification_mode": "listwise_evidence"
+            },
+            {
+              "page": 15,
+              "score": 0.0,
+              "decision": false,
+              "reason": "unrelated governance content",
+              "evidence_score": 0.02,
+              "framing_penalty": 0.98,
+              "is_evidence_bearing": false,
+              "evidence_signals": "ethics policy narrative",
+              "excerpt": "ethical business conduct 15 responsible business we strive to conduct our business respectfully, ethically, and hones…[truncated]",
+              "verification_mode": "listwise_evidence"
+            },
+            {
+              "page": 16,
+              "score": 0.0,
+              "decision": false,
+              "reason": "wrong topic",
+              "evidence_score": 0.01,
+              "framing_penalty": 0.99,
+              "is_evidence_bearing": false,
+              "evidence_signals": "climate targets emissions figures",
+              "excerpt": "environment (e) greenergy > esg report 2022 16 climate greenergy recognises the significant global challenge that cli…[truncated]",
+              "verification_mode": "listwise_evidence"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "EM-MD-540a.4",
+          "topic": "Operational Safety, Emergency Preparedness & Response",
+          "metric": "Discussion of management systems used to integrate a culture of safety and emergency preparedness throughout the value chain and throughout project lifecycles",
+          "gold_pages": [
+            13
+          ],
+          "candidate_sections": [
+            {
+              "rank": 8,
+              "title": "Process safety",
+              "section_number": "",
+              "page_label": "13",
+              "page_number": 13,
+              "pdf_page_start": 12,
+              "pdf_page_end": 13,
+              "level": 2,
+              "score": 0.93,
+              "selection_reason": "'Process safety' is the most directly relevant operational disclosure section for management systems that embed safety culture and emergency preparedness across operations and project lifecycles. It is narrower and more disclosure-bearing than broad ESG or governance sections."
+            }
+          ],
+          "candidate_pages": [
+            12,
+            13,
+            14,
+            11,
+            10,
+            9,
+            15,
+            16
+          ],
+          "predicted_pages": [
+            13
+          ],
+          "locator_source": "toc",
+          "section_reasoner": "vlm",
+          "section_reasoner_method": "vlm_toc_section_reasoning",
+          "section_reasoner_details": {
+            "method": "vlm",
+            "selected_count": 1,
+            "selected_ranks": [
+              8
+            ],
+            "overall_reason": "The metric targets concrete discussion of safety and emergency preparedness management systems, so the most likely section is the specific operational subsection 'Process safety.' Broad sections such as 'Our ESG approach,' 'Responsible business,' or 'ESG governance' are more likely to be framing rather than direct disclosure.",
+            "available_entry_count": 28,
+            "truncated_entry_count": 0,
+            "prompt_version": "v2_specific_disclosure"
+          },
+          "candidate_page_details": [
+            {
+              "page": 12,
+              "score": 0.160618,
+              "metric_score": 0.07314,
+              "section_score": 0.080308,
+              "section_rank": 8,
+              "section_title": "Process safety",
+              "candidate_source": "neighbor_window",
+              "seed_page": 13,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 13,
+              "score": 0.157119,
+              "metric_score": 0.07004,
+              "section_score": 0.074372,
+              "section_rank": 8,
+              "section_title": "Process safety",
+              "candidate_source": "neighbor_window",
+              "seed_page": 12,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 14,
+              "score": 0.145229,
+              "metric_score": 0.056711,
+              "section_score": 0.061465,
+              "section_rank": 8,
+              "section_title": "Process safety",
+              "candidate_source": "neighbor_window",
+              "seed_page": 13,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 11,
+              "score": 0.140306,
+              "metric_score": 0.052459,
+              "section_score": 0.05283,
+              "section_rank": 8,
+              "section_title": "Process safety",
+              "candidate_source": "neighbor_window",
+              "seed_page": 12,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 10,
+              "score": 0.14819,
+              "metric_score": 0.0615,
+              "section_score": 0.060861,
+              "section_rank": 8,
+              "section_title": "Process safety",
+              "candidate_source": "neighbor_window",
+              "seed_page": 12,
+              "distance_from_seed": 2,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.025
+            },
+            {
+              "page": 9,
+              "score": 0.153915,
+              "metric_score": 0.066984,
+              "section_score": 0.069503,
+              "section_rank": 8,
+              "section_title": "Process safety",
+              "candidate_source": "neighbor_window",
+              "seed_page": 12,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 15,
+              "score": 0.13848,
+              "metric_score": 0.049302,
+              "section_score": 0.053735,
+              "section_rank": 8,
+              "section_title": "Process safety",
+              "candidate_source": "neighbor_window",
+              "seed_page": 13,
+              "distance_from_seed": 2,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.025
+            },
+            {
+              "page": 16,
+              "score": 0.141523,
+              "metric_score": 0.053793,
+              "section_score": 0.054229,
+              "section_rank": 8,
+              "section_title": "Process safety",
+              "candidate_source": "neighbor_window",
+              "seed_page": 13,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            }
+          ],
+          "verifier": "openai_vision",
+          "verifier_mode": "listwise_evidence",
+          "verifier_method": "azure_openai_vision__listwise_evidence_v2_line_protocol",
+          "verifier_details": [
+            {
+              "page": 13,
+              "score": 0.9055,
+              "decision": true,
+              "reason": "contains detailed management systems and emergency preparedness disclosure",
+              "evidence_score": 0.93,
+              "framing_penalty": 0.07,
+              "is_evidence_bearing": true,
+              "evidence_signals": "process integrity standards audits reporting emergency plans crisis management 102 audits",
+              "excerpt": "13 approach process integrity determines how we perform our roles every day, and includes: health, personal and proce…[truncated]",
+              "verification_mode": "listwise_evidence"
+            },
+            {
+              "page": 14,
+              "score": 0.6085,
+              "decision": false,
+              "reason": "strong safety outcomes page but focused on performance metrics not systems",
+              "evidence_score": 0.71,
+              "framing_penalty": 0.29,
+              "is_evidence_bearing": true,
+              "evidence_signals": "2022 safety record incident rates hours worked",
+              "excerpt": "ethical business conduct greenergy > esg report 2022 14 key definitions reportable event: an incident with a high pot…[truncated]",
+              "verification_mode": "listwise_evidence"
+            },
+            {
+              "page": 12,
+              "score": 0.433,
+              "decision": false,
+              "reason": "high-level introduction with some system description",
+              "evidence_score": 0.58,
+              "framing_penalty": 0.42,
+              "is_evidence_bearing": true,
+              "evidence_signals": "PI policy security policy principles narrative",
+              "excerpt": "12 greenergy > sub-section greenergy > esg report 2022 12 responsible business supporting un sdg 8 – decent work and …[truncated]",
+              "verification_mode": "listwise_evidence"
+            },
+            {
+              "page": 9,
+              "score": 0.0,
+              "decision": false,
+              "reason": "materiality and focus overview",
+              "evidence_score": 0.12,
+              "framing_penalty": 0.88,
+              "is_evidence_bearing": false,
+              "evidence_signals": "ESG areas of focus summary",
+              "excerpt": "9 greenergy’s appoach to esg continued esg areas of focus we recognise that every issue assessed has the potential to…[truncated]",
+              "verification_mode": "listwise_evidence"
+            },
+            {
+              "page": 10,
+              "score": 0.0,
+              "decision": false,
+              "reason": "section framing only",
+              "evidence_score": 0.05,
+              "framing_penalty": 0.95,
+              "is_evidence_bearing": false,
+              "evidence_signals": "ESG strategy framework graphic",
+              "excerpt": "climate circular colleagues collaboration responsible business greenergy > esg report 2022 10 our esg strategy recogn…[truncated]",
+              "verification_mode": "listwise_evidence"
+            },
+            {
+              "page": 11,
+              "score": 0.0,
+              "decision": false,
+              "reason": "framework overview page",
+              "evidence_score": 0.08,
+              "framing_penalty": 0.92,
+              "is_evidence_bearing": false,
+              "evidence_signals": "ESG framework explained references",
+              "excerpt": "11 our esg framework explained colleagues enabling our people to thrive circular solving global waste challenges clim…[truncated]",
+              "verification_mode": "listwise_evidence"
+            },
+            {
+              "page": 15,
+              "score": 0.0,
+              "decision": false,
+              "reason": "different topic not process safety",
+              "evidence_score": 0.1,
+              "framing_penalty": 0.9,
+              "is_evidence_bearing": false,
+              "evidence_signals": "ethical conduct policies training",
+              "excerpt": "ethical business conduct 15 responsible business we strive to conduct our business respectfully, ethically, and hones…[truncated]",
+              "verification_mode": "listwise_evidence"
+            },
+            {
+              "page": 16,
+              "score": 0.0,
+              "decision": false,
+              "reason": "unrelated climate disclosure",
+              "evidence_score": 0.02,
+              "framing_penalty": 0.98,
+              "is_evidence_bearing": false,
+              "evidence_signals": "climate targets emissions figures",
+              "excerpt": "environment (e) greenergy > esg report 2022 16 climate greenergy recognises the significant global challenge that cli…[truncated]",
+              "verification_mode": "listwise_evidence"
+            }
+          ],
+          "scores": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        }
+      ],
+      "summary": {
+        "precision": 0.75,
+        "recall": 0.4583333333333333,
+        "f1": 0.5416666666666666
+      }
+    }
+  ]
+}

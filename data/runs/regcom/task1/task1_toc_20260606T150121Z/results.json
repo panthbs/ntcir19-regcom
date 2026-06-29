@@ -1,0 +1,907 @@
+{
+  "config": {
+    "run_id": "task1_toc_20260606T150121Z",
+    "created_at": "2026-06-06T15:01:21.555064+00:00",
+    "split": "train",
+    "language": "english",
+    "cids": [
+      "esg-2022",
+      "esg-report-2022-final_ada",
+      "kering_sustainability_progress_report_2020_2023_7d06687606"
+    ],
+    "limit_docs": 1,
+    "max_sections": 1,
+    "max_pages_per_section": 2,
+    "max_verified_pages": 1,
+    "verifier": "heuristic",
+    "verifier_method": "heuristic",
+    "requested_model": "",
+    "model": "",
+    "page_dpi": 150,
+    "verifier_provider": "local",
+    "verifier_endpoint_alias": "",
+    "verifier_api_key_alias": "",
+    "verifier_deployment": "",
+    "vlm_env_propagated": false,
+    "resolved_vlm_env": {
+      "provider": "local",
+      "endpoint_source": "",
+      "api_key_source": "",
+      "deployment_source": "",
+      "endpoint_required": false,
+      "vlm_ready": false
+    }
+  },
+  "summary": {
+    "run_id": "task1_toc_20260606T150121Z",
+    "split": "train",
+    "language": "english",
+    "documents": 3,
+    "metrics": 14,
+    "macro": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "documents": [
+    {
+      "doc_id": "english::esg-2022",
+      "cid": "esg-2022",
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/english/esg-2022.pdf",
+      "toc_entry_count": 5,
+      "toc_entries": [
+        {
+          "rank": 1,
+          "title": "Greenergy > ESG Report 2022",
+          "page_number": 2,
+          "pdf_page_start": 18,
+          "pdf_page_end": 18,
+          "level": 2
+        },
+        {
+          "rank": 19,
+          "title": "Greenergy > ESG Report 2022",
+          "page_number": 3,
+          "pdf_page_start": 19,
+          "pdf_page_end": 23,
+          "level": 2
+        },
+        {
+          "rank": 21,
+          "title": "> Our ESG approach, page",
+          "page_number": 8,
+          "pdf_page_start": 24,
+          "pdf_page_end": 52,
+          "level": 4
+        },
+        {
+          "rank": 30,
+          "title": "in our operations achieved since",
+          "page_number": 2020,
+          "pdf_page_start": 53,
+          "pdf_page_end": 53,
+          "level": 2
+        },
+        {
+          "rank": 41,
+          "title": "greenhouse gas saving from the fuel we have blended since",
+          "page_number": 2018,
+          "pdf_page_start": 53,
+          "pdf_page_end": 53,
+          "level": 4
+        }
+      ],
+      "metrics": [
+        {
+          "sid": "EM-MD-110a.1",
+          "topic": "Greenhouse Gas Emissions",
+          "metric": "Gross global Scope 1 emissions, percentage methane, percentage covered under emissions-limiting regulations",
+          "gold_pages": [
+            16,
+            16,
+            19,
+            20
+          ],
+          "candidate_sections": [
+            {
+              "rank": 41,
+              "title": "greenhouse gas saving from the fuel we have blended since",
+              "page_number": 2018,
+              "pdf_page_start": 53,
+              "pdf_page_end": 53,
+              "level": 4,
+              "score": 0.110439
+            }
+          ],
+          "candidate_pages": [
+            53
+          ],
+          "predicted_pages": [
+            53
+          ],
+          "locator_source": "toc",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 53,
+              "score": 0.043251,
+              "excerpt": "accreditations data sheets 53 award, ranking or certification company/entity awarding organisation country of certifi…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "EM-MD-110a.2",
+          "topic": "Greenhouse Gas Emissions",
+          "metric": "Discussion of long- and short-term strategy or plan to manage Scope 1 emissions, emissions reduction targets, and an analysis of performance against those targets",
+          "gold_pages": [
+            16,
+            19
+          ],
+          "candidate_sections": [
+            {
+              "rank": 41,
+              "title": "greenhouse gas saving from the fuel we have blended since",
+              "page_number": 2018,
+              "pdf_page_start": 53,
+              "pdf_page_end": 53,
+              "level": 4,
+              "score": 0.078806
+            }
+          ],
+          "candidate_pages": [
+            53
+          ],
+          "predicted_pages": [
+            53
+          ],
+          "locator_source": "toc",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 53,
+              "score": 0.050799,
+              "excerpt": "accreditations data sheets 53 award, ranking or certification company/entity awarding organisation country of certifi…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "EM-MD-540a.1",
+          "topic": "Operational Safety, Emergency Preparedness & Response",
+          "metric": "(1) Number of reportable pipeline\nincidents, (2) percentage significant",
+          "gold_pages": [
+            16
+          ],
+          "candidate_sections": [
+            {
+              "rank": 30,
+              "title": "in our operations achieved since",
+              "page_number": 2020,
+              "pdf_page_start": 53,
+              "pdf_page_end": 53,
+              "level": 2,
+              "score": 0.047561
+            }
+          ],
+          "candidate_pages": [
+            53
+          ],
+          "predicted_pages": [
+            53
+          ],
+          "locator_source": "toc",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 53,
+              "score": 0.046958,
+              "excerpt": "accreditations data sheets 53 award, ranking or certification company/entity awarding organisation country of certifi…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "EM-MD-540a.4",
+          "topic": "Operational Safety, Emergency Preparedness & Response",
+          "metric": "Discussion of management systems used to integrate a culture of safety and emergency preparedness throughout the value chain and throughout project lifecycles",
+          "gold_pages": [
+            13
+          ],
+          "candidate_sections": [
+            {
+              "rank": 30,
+              "title": "in our operations achieved since",
+              "page_number": 2020,
+              "pdf_page_start": 53,
+              "pdf_page_end": 53,
+              "level": 2,
+              "score": 0.031515
+            }
+          ],
+          "candidate_pages": [
+            53
+          ],
+          "predicted_pages": [
+            53
+          ],
+          "locator_source": "toc",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 53,
+              "score": 0.066626,
+              "excerpt": "accreditations data sheets 53 award, ranking or certification company/entity awarding organisation country of certifi…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      ],
+      "summary": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    {
+      "doc_id": "english::esg-report-2022-final-ada",
+      "cid": "esg-report-2022-final_ada",
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/english/esg-report-2022-final_ada.pdf",
+      "toc_entry_count": 6,
+      "toc_entries": [
+        {
+          "rank": 0,
+          "title": "INTRODUCTION 3 Message from the CEO 4 About this report 5 About U.S. Bancorp 6 Our commitment to ESG 10 Oversight & g…[truncated]",
+          "page_number": 15,
+          "pdf_page_start": 14,
+          "pdf_page_end": 27,
+          "level": 1
+        },
+        {
+          "rank": 1,
+          "title": "COMPANY: LEAD WITH CORE VALUES 19 Governance, risk discipline & information security 20 Ethical & responsible banking…[truncated]",
+          "page_number": 29,
+          "pdf_page_start": 28,
+          "pdf_page_end": 49,
+          "level": 1
+        },
+        {
+          "rank": 2,
+          "title": "CLIENTS & PARTNERS: ENABLE A SUSTAINABLE FUTURE 38 The environment 39 Sustainable finance 41 Client support for ESG &…[truncated]",
+          "page_number": 51,
+          "pdf_page_start": 50,
+          "pdf_page_end": 64,
+          "level": 1
+        },
+        {
+          "rank": 3,
+          "title": "COMMUNITIES: INCREASE EQUITY, ACCESS & ECONOMIC EMPOWERMENT 54 Community commitment 55 Community Reinvestment Act 56 …[truncated]",
+          "page_number": 66,
+          "pdf_page_start": 65,
+          "pdf_page_end": 76,
+          "level": 1
+        },
+        {
+          "rank": 4,
+          "title": "APPENDIX 69 Forward-looking statements 70 Employee data 71 UNSDG alignment 75 Mapping to SASB 76 Mapping to GRI",
+          "page_number": 78,
+          "pdf_page_start": 77,
+          "pdf_page_end": 77,
+          "level": 1
+        },
+        {
+          "rank": 8,
+          "title": "IN THIS SECTION Message from the CEO 4 About this report 5 About U.S. Bancorp 6 Our commitment to ESG 10 Oversight & …[truncated]",
+          "page_number": 15,
+          "pdf_page_start": 14,
+          "pdf_page_end": 81,
+          "level": 4
+        }
+      ],
+      "metrics": [
+        {
+          "sid": "FN-CB-230a.1",
+          "topic": "Data Security",
+          "metric": "(1) Number of data breaches,\n(2) percentage that are personal data\nbreaches, (3) number of account holders\naffected",
+          "gold_pages": [
+            76
+          ],
+          "candidate_sections": [
+            {
+              "rank": 1,
+              "title": "COMPANY: LEAD WITH CORE VALUES 19 Governance, risk discipline & information security 20 Ethical & responsible banking…[truncated]",
+              "page_number": 29,
+              "pdf_page_start": 28,
+              "pdf_page_end": 49,
+              "level": 1,
+              "score": 0.044913
+            }
+          ],
+          "candidate_pages": [
+            28,
+            29
+          ],
+          "predicted_pages": [
+            29
+          ],
+          "locator_source": "toc",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 29,
+              "score": 0.073394,
+              "excerpt": "talent, diversity & culture we believe in the power of an inclusive culture where every person can bring their whole …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 28,
+              "score": 0.067731,
+              "excerpt": "ethics ambassador program our ethics ambassador program provides an opportunity to connect our program directly to ou…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-230a.2",
+          "topic": "Data Security",
+          "metric": "Description of approach to identifying and\naddressing data security risks",
+          "gold_pages": [
+            22,
+            25
+          ],
+          "candidate_sections": [
+            {
+              "rank": 1,
+              "title": "COMPANY: LEAD WITH CORE VALUES 19 Governance, risk discipline & information security 20 Ethical & responsible banking…[truncated]",
+              "page_number": 29,
+              "pdf_page_start": 28,
+              "pdf_page_end": 49,
+              "level": 1,
+              "score": 0.067549
+            }
+          ],
+          "candidate_pages": [
+            28,
+            29
+          ],
+          "predicted_pages": [
+            28
+          ],
+          "locator_source": "toc",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 28,
+              "score": 0.06835,
+              "excerpt": "ethics ambassador program our ethics ambassador program provides an opportunity to connect our program directly to ou…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 29,
+              "score": 0.064955,
+              "excerpt": "talent, diversity & culture we believe in the power of an inclusive culture where every person can bring their whole …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-240a.1",
+          "topic": "Financial\nInclusion &\nCapacity\nBuilding",
+          "metric": "(1) Number and (2) amount of loans\noutstanding that qualify for programmes\ndesigned to promote small business and\ncommunity development",
+          "gold_pages": [
+            64,
+            65
+          ],
+          "candidate_sections": [
+            {
+              "rank": 2,
+              "title": "CLIENTS & PARTNERS: ENABLE A SUSTAINABLE FUTURE 38 The environment 39 Sustainable finance 41 Client support for ESG &…[truncated]",
+              "page_number": 51,
+              "pdf_page_start": 50,
+              "pdf_page_end": 64,
+              "level": 1,
+              "score": 0.09218
+            }
+          ],
+          "candidate_pages": [
+            50,
+            51
+          ],
+          "predicted_pages": [
+            51
+          ],
+          "locator_source": "toc",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 51,
+              "score": 0.103885,
+              "excerpt": "supplier diversity we believe that a diverse base of suppliers is essential to enabling a sustainable future. our pro…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 50,
+              "score": 0.10249,
+              "excerpt": "financial inclusion & well-being cards that help build credit our u.s. bank secured credit cards are designed to help…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-240a.4",
+          "topic": "Financial\nInclusion &\nCapacity\nBuilding",
+          "metric": "Number of participants in financial literacy\ninitiatives for unbanked, underbanked, or\nunderserved customers",
+          "gold_pages": [
+            64,
+            64,
+            65
+          ],
+          "candidate_sections": [
+            {
+              "rank": 2,
+              "title": "CLIENTS & PARTNERS: ENABLE A SUSTAINABLE FUTURE 38 The environment 39 Sustainable finance 41 Client support for ESG &…[truncated]",
+              "page_number": 51,
+              "pdf_page_start": 50,
+              "pdf_page_end": 64,
+              "level": 1,
+              "score": 0.103128
+            }
+          ],
+          "candidate_pages": [
+            50,
+            51
+          ],
+          "predicted_pages": [
+            51
+          ],
+          "locator_source": "toc",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 51,
+              "score": 0.089292,
+              "excerpt": "supplier diversity we believe that a diverse base of suppliers is essential to enabling a sustainable future. our pro…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 50,
+              "score": 0.085375,
+              "excerpt": "financial inclusion & well-being cards that help build credit our u.s. bank secured credit cards are designed to help…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-410a.2",
+          "topic": "Incorporation\nof\nEnvironmental,\nSocial, and\nGovernance\nFactors in\nCredit Analysis",
+          "metric": "Description of approach to incorporation\nof environmental, social and governance\n(ESG) factors in credit analysis",
+          "gold_pages": [
+            21,
+            21,
+            41
+          ],
+          "candidate_sections": [
+            {
+              "rank": 8,
+              "title": "IN THIS SECTION Message from the CEO 4 About this report 5 About U.S. Bancorp 6 Our commitment to ESG 10 Oversight & …[truncated]",
+              "page_number": 15,
+              "pdf_page_start": 14,
+              "pdf_page_end": 81,
+              "level": 4,
+              "score": 0.108885
+            }
+          ],
+          "candidate_pages": [
+            14,
+            15
+          ],
+          "predicted_pages": [
+            14
+          ],
+          "locator_source": "toc",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 14,
+              "score": 0.120171,
+              "excerpt": "oversight & governance board of directors oversight of esg topics oversight public responsibility committee governanc…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 15,
+              "score": 0.080071,
+              "excerpt": "stakeholder engagement we know we don’t have all the answers, which is why we must seek to learn from those with know…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      ],
+      "summary": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    {
+      "doc_id": "english::kering-sustainability-progress-report-2020-2023-7d06687606",
+      "cid": "kering_sustainability_progress_report_2020_2023_7d06687606",
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/english/kering_sustainability_progress_report_2020_2023_7d06687606.pdf",
+      "toc_entry_count": 5,
+      "toc_entries": [
+        {
+          "rank": 3,
+          "title": "The Group was ranked 2nd in the “Luxury Goods & Cosmetics” sector in 2021 and",
+          "page_number": 2022,
+          "pdf_page_start": 32,
+          "pdf_page_end": 32,
+          "level": 3
+        },
+        {
+          "rank": 11,
+          "title": "Included in the FTSE4Good Index Series for the 8th consecutive year in",
+          "page_number": 2022,
+          "pdf_page_start": 32,
+          "pdf_page_end": 32,
+          "level": 4
+        },
+        {
+          "rank": 12,
+          "title": "Kering was included in the Climate A List in 2021 and",
+          "page_number": 2022,
+          "pdf_page_start": 32,
+          "pdf_page_end": 32,
+          "level": 4
+        },
+        {
+          "rank": 14,
+          "title": "Constituent of the Bloomberg Gender Equality Index since",
+          "page_number": 2018,
+          "pdf_page_start": 32,
+          "pdf_page_end": 32,
+          "level": 4
+        },
+        {
+          "rank": 15,
+          "title": "Kering received a rating of AAA (on a scale of AAA-CCC) in the MSCI ESG Ratings assessment for 2021 and",
+          "page_number": 2022,
+          "pdf_page_start": 32,
+          "pdf_page_end": 32,
+          "level": 4
+        }
+      ],
+      "metrics": [
+        {
+          "sid": "CG-AA-250a.1",
+          "topic": "Raw Materials\nSourcing",
+          "metric": "(1) List of priority raw materials; for each priority raw material: (2) environmental or social factor(s) most likely to threaten sourcing, (3) discussion on business risks or opportunities associated with environmental or social factors and (4) management strategy for addressing business risks and opportunities",
+          "gold_pages": [
+            8,
+            10
+          ],
+          "candidate_sections": [
+            {
+              "rank": 12,
+              "title": "Kering was included in the Climate A List in 2021 and",
+              "page_number": 2022,
+              "pdf_page_start": 32,
+              "pdf_page_end": 32,
+              "level": 4,
+              "score": 0.039932
+            }
+          ],
+          "candidate_pages": [
+            32
+          ],
+          "predicted_pages": [
+            32
+          ],
+          "locator_source": "toc",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 32,
+              "score": 0.07875,
+              "excerpt": "32 our methodology our sustainability progress is in part underlined by the criteria outlined in the kering standards…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-AA-430a.2",
+          "topic": "Environmental Impacts in the Supply Chain",
+          "metric": "Percentage of (1) Tier 1 supplier facilities and (2) supplier facilities beyond Tier 1 that have completed the Sustainable Apparel Coalition’s Higg Facility Environmental Module (Higg FEM) assessment or an equivalent environmental data assessment",
+          "gold_pages": [
+            7,
+            7,
+            8,
+            9,
+            28
+          ],
+          "candidate_sections": [
+            {
+              "rank": 15,
+              "title": "Kering received a rating of AAA (on a scale of AAA-CCC) in the MSCI ESG Ratings assessment for 2021 and",
+              "page_number": 2022,
+              "pdf_page_start": 32,
+              "pdf_page_end": 32,
+              "level": 4,
+              "score": 0.053498
+            }
+          ],
+          "candidate_pages": [
+            32
+          ],
+          "predicted_pages": [
+            32
+          ],
+          "locator_source": "toc",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 32,
+              "score": 0.083132,
+              "excerpt": "32 our methodology our sustainability progress is in part underlined by the criteria outlined in the kering standards…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-AA-430b.1",
+          "topic": "Labour Conditions in the Supply Chain",
+          "metric": "Percentage of (1) Tier 1 supplier facilities and (2) supplier facilities beyond Tier 1 that have been audited to a labour code of conduct, (3) percentage of total audits conducted by a third-party auditor",
+          "gold_pages": [
+            19
+          ],
+          "candidate_sections": [
+            {
+              "rank": 14,
+              "title": "Constituent of the Bloomberg Gender Equality Index since",
+              "page_number": 2018,
+              "pdf_page_start": 32,
+              "pdf_page_end": 32,
+              "level": 4,
+              "score": 0.025419
+            }
+          ],
+          "candidate_pages": [
+            32
+          ],
+          "predicted_pages": [
+            32
+          ],
+          "locator_source": "toc",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 32,
+              "score": 0.063958,
+              "excerpt": "32 our methodology our sustainability progress is in part underlined by the criteria outlined in the kering standards…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-AA-440a.3",
+          "topic": "Raw Materials Sourcing",
+          "metric": "(1) List of priority raw materials; for each priority raw material: (2) environmental or social factor(s) most likely to threaten sourcing, (3) discussion on business risks or opportunities associated with environmental or social factors and (4) management strategy for addressing business risks and opportunities",
+          "gold_pages": [
+            7
+          ],
+          "candidate_sections": [
+            {
+              "rank": 12,
+              "title": "Kering was included in the Climate A List in 2021 and",
+              "page_number": 2022,
+              "pdf_page_start": 32,
+              "pdf_page_end": 32,
+              "level": 4,
+              "score": 0.039932
+            }
+          ],
+          "candidate_pages": [
+            32
+          ],
+          "predicted_pages": [
+            32
+          ],
+          "locator_source": "toc",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 32,
+              "score": 0.07875,
+              "excerpt": "32 our methodology our sustainability progress is in part underlined by the criteria outlined in the kering standards…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-AA-440a.4",
+          "topic": "Raw Materials Sourcing",
+          "metric": "(1) Amount of priority raw materials purchased, by material, and (2) amount of each priority raw material that is certified to a third-party environmental or social standard, by standard",
+          "gold_pages": [
+            7
+          ],
+          "candidate_sections": [
+            {
+              "rank": 15,
+              "title": "Kering received a rating of AAA (on a scale of AAA-CCC) in the MSCI ESG Ratings assessment for 2021 and",
+              "page_number": 2022,
+              "pdf_page_start": 32,
+              "pdf_page_end": 32,
+              "level": 4,
+              "score": 0.023822
+            }
+          ],
+          "candidate_pages": [
+            32
+          ],
+          "predicted_pages": [
+            32
+          ],
+          "locator_source": "toc",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 32,
+              "score": 0.070408,
+              "excerpt": "32 our methodology our sustainability progress is in part underlined by the criteria outlined in the kering standards…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      ],
+      "summary": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    }
+  ]
+}

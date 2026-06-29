@@ -1,0 +1,142 @@
+{
+  "description": "Supplementary Subtask 1 significance, unfiltered aggregates, and cost proxies for the RegCOM paper.",
+  "excluded_doc_ids": [
+    "thai::tisco"
+  ],
+  "subtask1_filtered": {
+    "paired_metrics": 438,
+    "documents": 61,
+    "reference_macro_f1": 0.14766978328622166,
+    "guided_macro_f1": 0.31001864700494836,
+    "improved": 152,
+    "tied": 233,
+    "worse": 53,
+    "mean_delta_f1": 0.16234886371872673
+  },
+  "subtask1_unfiltered": {
+    "paired_metrics": 445,
+    "documents": 62,
+    "reference_macro_f1": 0.1475940788300339,
+    "guided_macro_f1": 0.30514194918689297,
+    "improved": 152,
+    "tied": 239,
+    "worse": 54,
+    "mean_delta_f1": 0.1575478703568591
+  },
+  "subtask1_significance": {
+    "n_pairs": 438,
+    "n_nonzero": 205,
+    "wilcoxon_statistic": 6271.0,
+    "wilcoxon_z": -5.165285944255328,
+    "wilcoxon_p_value": 2.400716278748011e-07,
+    "sign_test_p_value": 2.8662622741686746e-12,
+    "mean_delta_f1_points": 16.234886371872673,
+    "bootstrap_ci95_points": [
+      11.034781935466867,
+      21.48154531288093
+    ],
+    "bootstrap_iterations": 10000,
+    "bootstrap_seed": 20260624
+  },
+  "subtask2_filtered": {
+    "records": 967,
+    "documents": 61,
+    "macro_f1": 0.5594015281110017,
+    "weighted_f1": 0.6193807027129844,
+    "accuracy": 0.6287487073422957
+  },
+  "subtask2_unfiltered": {
+    "records": 982,
+    "documents": 62,
+    "macro_f1": 0.5544690421481041,
+    "weighted_f1": 0.6140759272117052,
+    "accuracy": 0.6242362525458248
+  },
+  "subtask2_modes": {
+    "text_only": {
+      "run_id": "task1_subtask2_20260621T171747Z",
+      "records": 967,
+      "precision": 57.49838487165676,
+      "recall": 56.610587608554084,
+      "macro_f1": 55.94015281110018,
+      "accuracy": 62.874870734229575,
+      "macro_f1_ci95_points": [
+        52.63906211400881,
+        59.18379653729793
+      ],
+      "accuracy_ci95_points": [
+        59.87590486039297,
+        65.97724922440537
+      ]
+    },
+    "image_only": {
+      "run_id": "task1_subtask2_20260621T182658Z",
+      "records": 967,
+      "precision": 60.8213222977183,
+      "recall": 60.730718773371905,
+      "macro_f1": 60.51297839888434,
+      "accuracy": 67.42502585315408,
+      "macro_f1_ci95_points": [
+        57.1963168733868,
+        63.73074024019145
+      ],
+      "accuracy_ci95_points": [
+        64.42605997931747,
+        70.32057911065151
+      ]
+    },
+    "text_plus_image": {
+      "run_id": "task1_subtask2_20260621T185517Z",
+      "records": 967,
+      "precision": 62.42056105561971,
+      "recall": 63.115544982005204,
+      "macro_f1": 62.36106941385415,
+      "accuracy": 67.94208893485005,
+      "macro_f1_ci95_points": [
+        59.21523266674661,
+        65.50174832991121
+      ],
+      "accuracy_ci95_points": [
+        65.04653567735264,
+        70.83764219234746
+      ]
+    }
+  },
+  "subtask2_baselines": {
+    "records": 967,
+    "majority_class": "no",
+    "majority": {
+      "precision": 14.408824543260945,
+      "recall": 33.33333333333333,
+      "macro_f1": 20.120336943441632,
+      "accuracy": 43.22647362978284
+    },
+    "random_uniform": {
+      "precision": 33.32612630805055,
+      "recall": 33.328086365369295,
+      "macro_f1": 31.894798296247025,
+      "accuracy": 33.33001034126201,
+      "draws": 10000
+    }
+  },
+  "cost_proxies": {
+    "subtask1_documents_processed": 62,
+    "subtask1_vlm_backed_stages": 2,
+    "subtask1_vlm_stage_roles": [
+      "vlm_toc_section_reasoning",
+      "azure_openai_vision__listwise_evidence"
+    ],
+    "subtask1_run_dates": [
+      "2026-06-11"
+    ],
+    "subtask2_documents_processed": 62,
+    "subtask2_records_processed": 982,
+    "subtask2_vlm_backed_stages": 1,
+    "subtask2_run_date": "2026-06-21",
+    "model": "gpt-5.4",
+    "page_render_dpi": 150,
+    "toc_search_pages_per_doc_max": 20,
+    "verifier_compare_top_k_pages": 12,
+    "max_verified_pages": 5
+  }
+}

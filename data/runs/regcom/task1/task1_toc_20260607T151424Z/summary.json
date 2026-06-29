@@ -1,0 +1,12 @@
+{
+  "run_id": "task1_toc_20260607T151424Z",
+  "split": "test",
+  "language": "korean",
+  "documents": 9,
+  "metrics": 59,
+  "macro": {
+    "precision": 0.08305084745762713,
+    "recall": 0.08615819209039548,
+    "f1": 0.08145009416195857
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-05-30T11:41:09.548452+00:00",
+  "analysis": "RegCOM Task 1 E1 data profile",
+  "manifest_dir": "data/derived/regcom/task1/manifests",
+  "inputs": {
+    "documents_train": "data/derived/regcom/task1/manifests/documents_train.jsonl",
+    "documents_test": "data/derived/regcom/task1/manifests/documents_test.jsonl",
+    "subtask1_train": "data/derived/regcom/task1/manifests/subtask1_train_all.jsonl",
+    "subtask1_test": "data/derived/regcom/task1/manifests/subtask1_test_all.jsonl",
+    "subtask2_train": "data/derived/regcom/task1/manifests/subtask2_train_all.jsonl",
+    "subtask2_test": "data/derived/regcom/task1/manifests/subtask2_test_all.jsonl",
+    "manifest_summary": "data/derived/regcom/task1/manifests/task1_manifest_summary.json",
+    "release_summary": "data/derived/regcom/task1/manifests/task1_release_summary.csv",
+    "release_inventory": "data/derived/regcom/task1/manifests/task1_release_inventory.json"
+  },
+  "outputs": {
+    "macro_summary_csv": "data/derived/regcom/task1/data_profile/macro_dataset_summary.csv",
+    "label_distribution_csv": "data/derived/regcom/task1/data_profile/label_distribution_by_language_split.csv",
+    "gold_page_profile_csv": "data/derived/regcom/task1/data_profile/gold_page_profile_by_language_split.csv",
+    "sasb_coverage_csv": "data/derived/regcom/task1/data_profile/sasb_coverage_by_language.csv",
+    "company_concentration_csv": "data/derived/regcom/task1/data_profile/company_concentration_by_language_split.csv",
+    "evidence_characteristics_csv": "data/derived/regcom/task1/data_profile/evidence_characteristics_by_language_split.csv",
+    "anomaly_profile_csv": "data/derived/regcom/task1/data_profile/anomaly_profile_by_language_split.csv",
+    "paper_takeaways_md": "data/derived/regcom/task1/data_profile/paper_takeaways.md"
+  }
+}

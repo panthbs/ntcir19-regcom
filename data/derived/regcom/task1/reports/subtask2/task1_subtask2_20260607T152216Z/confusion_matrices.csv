@@ -1,0 +1,19 @@
+scope,language,true_label,predicted_label,count
+overall,all,no,no,26
+overall,all,no,yes but not complete,30
+overall,all,no,yes,26
+overall,all,yes but not complete,no,6
+overall,all,yes but not complete,yes but not complete,13
+overall,all,yes but not complete,yes,12
+overall,all,yes,no,36
+overall,all,yes,yes but not complete,26
+overall,all,yes,yes,26
+language,english,no,no,26
+language,english,no,yes but not complete,30
+language,english,no,yes,26
+language,english,yes but not complete,no,6
+language,english,yes but not complete,yes but not complete,13
+language,english,yes but not complete,yes,12
+language,english,yes,no,36
+language,english,yes,yes but not complete,26
+language,english,yes,yes,26

@@ -1,0 +1,2 @@
+run_id,split,language_scope,languages,records,documents,macro_precision,macro_recall,macro_f1,weighted_f1,accuracy,missing_page_text_records,failed_predictions,page_text_sources
+task1_subtask2_20260607T145520Z,test,all,"[""english"", ""chinese"", ""french"", ""japanese"", ""korean"", ""thai""]",6,6,0.3333333333333333,0.13333333333333333,0.19047619047619047,0.4761904761904761,0.3333333333333333,0,0,"{""manifest_excerpt"": 3, ""fitz"": 3}"

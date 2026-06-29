@@ -1,0 +1,31 @@
+granularity,key_fields,train_unique,test_unique,overlap_count,overlap_rate_train,overlap_rate_test,jaccard,full_train_coverage,full_test_coverage,language
+document_identity_doc_id,doc_id,15,15,15,1.0,1.0,1.0,True,True,chinese
+document_identity_doc_id,doc_id,9,9,9,1.0,1.0,1.0,True,True,english
+document_identity_doc_id,doc_id,9,9,9,1.0,1.0,1.0,True,True,french
+document_identity_doc_id,doc_id,9,9,9,1.0,1.0,1.0,True,True,japanese
+document_identity_doc_id,doc_id,9,9,9,1.0,1.0,1.0,True,True,korean
+document_identity_doc_id,doc_id,11,11,11,1.0,1.0,1.0,True,True,thai
+document_identity_cid,cid,15,15,15,1.0,1.0,1.0,True,True,chinese
+document_identity_cid,cid,9,9,9,1.0,1.0,1.0,True,True,english
+document_identity_cid,cid,9,9,9,1.0,1.0,1.0,True,True,french
+document_identity_cid,cid,9,9,9,1.0,1.0,1.0,True,True,japanese
+document_identity_cid,cid,9,9,9,1.0,1.0,1.0,True,True,korean
+document_identity_cid,cid,11,11,11,1.0,1.0,1.0,True,True,thai
+document_identity_pdf_path,pdf_path,15,15,15,1.0,1.0,1.0,True,True,chinese
+document_identity_pdf_path,pdf_path,9,9,9,1.0,1.0,1.0,True,True,english
+document_identity_pdf_path,pdf_path,9,9,9,1.0,1.0,1.0,True,True,french
+document_identity_pdf_path,pdf_path,9,9,9,1.0,1.0,1.0,True,True,japanese
+document_identity_pdf_path,pdf_path,9,9,9,1.0,1.0,1.0,True,True,korean
+document_identity_pdf_path,pdf_path,11,11,11,1.0,1.0,1.0,True,True,thai
+query_overlap_cid_sid_within_language,"cid, sid",127,127,94,0.7401574803149606,0.7401574803149606,0.5875,False,False,chinese
+query_overlap_cid_sid_within_language,"cid, sid",60,74,51,0.85,0.6891891891891891,0.6144578313253012,False,False,english
+query_overlap_cid_sid_within_language,"cid, sid",57,61,52,0.9122807017543859,0.8524590163934426,0.7878787878787878,False,False,french
+query_overlap_cid_sid_within_language,"cid, sid",54,57,43,0.7962962962962963,0.7543859649122807,0.6323529411764706,False,False,japanese
+query_overlap_cid_sid_within_language,"cid, sid",62,59,58,0.9354838709677419,0.9830508474576272,0.9206349206349206,False,False,korean
+query_overlap_cid_sid_within_language,"cid, sid",65,67,50,0.7692307692307693,0.746268656716418,0.6097560975609756,False,False,thai
+page_overlap_cid_sid_page_within_language,"cid, sid, page",188,186,0,0.0,0.0,0.0,False,False,chinese
+page_overlap_cid_sid_page_within_language,"cid, sid, page",184,187,0,0.0,0.0,0.0,False,False,english
+page_overlap_cid_sid_page_within_language,"cid, sid, page",168,186,0,0.0,0.0,0.0,False,False,french
+page_overlap_cid_sid_page_within_language,"cid, sid, page",108,110,1,0.009259259259259259,0.00909090909090909,0.004608294930875576,False,False,japanese
+page_overlap_cid_sid_page_within_language,"cid, sid, page",142,149,0,0.0,0.0,0.0,False,False,korean
+page_overlap_cid_sid_page_within_language,"cid, sid, page",87,89,0,0.0,0.0,0.0,False,False,thai

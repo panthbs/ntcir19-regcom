@@ -1,0 +1,559 @@
+{
+  "config": {
+    "run_id": "task1_toc_20260611T140108Z",
+    "created_at": "2026-06-11T14:01:08.602339+00:00",
+    "split": "test",
+    "language": "english",
+    "manifest_path": null,
+    "cids": [
+      "esg-2022"
+    ],
+    "limit_docs": 1,
+    "max_sections": 3,
+    "max_pages_per_section": 12,
+    "max_verified_pages": 5,
+    "verifier": "heuristic",
+    "verifier_method": "heuristic",
+    "requested_model": "",
+    "model": "",
+    "page_dpi": 150,
+    "verifier_provider": "local",
+    "verifier_endpoint_alias": "",
+    "verifier_api_key_alias": "",
+    "verifier_deployment": "",
+    "vlm_env_propagated": false,
+    "resolved_vlm_env": {
+      "provider": "local",
+      "endpoint_source": "",
+      "api_key_source": "",
+      "deployment_source": "",
+      "endpoint_required": false,
+      "vlm_ready": false
+    }
+  },
+  "summary": {
+    "run_id": "task1_toc_20260611T140108Z",
+    "split": "test",
+    "language": "english",
+    "documents": 1,
+    "metrics": 4,
+    "macro": {
+      "precision": 0.125,
+      "recall": 0.25,
+      "f1": 0.16666666666666666
+    }
+  },
+  "documents": [
+    {
+      "doc_id": "english::esg-2022",
+      "cid": "esg-2022",
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/english/esg-2022.pdf",
+      "toc_entry_count": 5,
+      "toc_error": null,
+      "toc_entries": [
+        {
+          "rank": 1,
+          "title": "Greenergy > ESG Report 2022",
+          "section_number": "",
+          "page_label": "2",
+          "page_number": 2,
+          "pdf_page_start": 18,
+          "pdf_page_end": 18,
+          "level": 2
+        },
+        {
+          "rank": 19,
+          "title": "Greenergy > ESG Report 2022",
+          "section_number": "",
+          "page_label": "3",
+          "page_number": 3,
+          "pdf_page_start": 19,
+          "pdf_page_end": 23,
+          "level": 2
+        },
+        {
+          "rank": 21,
+          "title": "> Our ESG approach, page",
+          "section_number": "",
+          "page_label": "8",
+          "page_number": 8,
+          "pdf_page_start": 24,
+          "pdf_page_end": 52,
+          "level": 4
+        },
+        {
+          "rank": 30,
+          "title": "in our operations achieved since",
+          "section_number": "",
+          "page_label": "2020",
+          "page_number": 2020,
+          "pdf_page_start": 53,
+          "pdf_page_end": 53,
+          "level": 2
+        },
+        {
+          "rank": 41,
+          "title": "greenhouse gas saving from the fuel we have blended since",
+          "section_number": "",
+          "page_label": "2018",
+          "page_number": 2018,
+          "pdf_page_start": 53,
+          "pdf_page_end": 53,
+          "level": 4
+        }
+      ],
+      "metrics": [
+        {
+          "sid": "EM-MD-110a.1",
+          "topic": "Greenhouse Gas Emissions",
+          "metric": "Gross global Scope 1 emissions, percentage methane, percentage covered under emissions-limiting regulations",
+          "gold_pages": [
+            18
+          ],
+          "candidate_sections": [
+            {
+              "rank": 41,
+              "title": "greenhouse gas saving from the fuel we have blended since",
+              "section_number": "",
+              "page_label": "2018",
+              "page_number": 2018,
+              "pdf_page_start": 53,
+              "pdf_page_end": 53,
+              "level": 4,
+              "score": 0.110439
+            },
+            {
+              "rank": 30,
+              "title": "in our operations achieved since",
+              "section_number": "",
+              "page_label": "2020",
+              "page_number": 2020,
+              "pdf_page_start": 53,
+              "pdf_page_end": 53,
+              "level": 2,
+              "score": 0.03578
+            },
+            {
+              "rank": 1,
+              "title": "Greenergy > ESG Report 2022",
+              "section_number": "",
+              "page_label": "2",
+              "page_number": 2,
+              "pdf_page_start": 18,
+              "pdf_page_end": 18,
+              "level": 2,
+              "score": 0.024762
+            }
+          ],
+          "candidate_pages": [
+            18,
+            53
+          ],
+          "predicted_pages": [
+            18,
+            53
+          ],
+          "locator_source": "toc",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 53,
+              "score": 0.086741,
+              "excerpt": "accreditations data sheets 53 award, ranking or certification company/entity awarding organisation country of certifi…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 18,
+              "score": 0.073234,
+              "excerpt": "environment (e) greenergy > esg report 2022 18 carbon emissions operational emissions the operation of our biodiesel …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 0,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6666666666666666
+          }
+        },
+        {
+          "sid": "EM-MD-110a.2",
+          "topic": "Greenhouse Gas Emissions",
+          "metric": "Discussion of long- and short-term strategy or plan to manage Scope 1 emissions, emissions reduction targets, and an analysis of performance against those targets",
+          "gold_pages": [
+            7,
+            21
+          ],
+          "candidate_sections": [
+            {
+              "rank": 41,
+              "title": "greenhouse gas saving from the fuel we have blended since",
+              "section_number": "",
+              "page_label": "2018",
+              "page_number": 2018,
+              "pdf_page_start": 53,
+              "pdf_page_end": 53,
+              "level": 4,
+              "score": 0.078806
+            },
+            {
+              "rank": 30,
+              "title": "in our operations achieved since",
+              "section_number": "",
+              "page_label": "2020",
+              "page_number": 2020,
+              "pdf_page_start": 53,
+              "pdf_page_end": 53,
+              "level": 2,
+              "score": 0.030132
+            },
+            {
+              "rank": 1,
+              "title": "Greenergy > ESG Report 2022",
+              "section_number": "",
+              "page_label": "2",
+              "page_number": 2,
+              "pdf_page_start": 18,
+              "pdf_page_end": 18,
+              "level": 2,
+              "score": 0.017568
+            }
+          ],
+          "candidate_pages": [
+            18,
+            53
+          ],
+          "predicted_pages": [
+            18,
+            53
+          ],
+          "locator_source": "toc",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 18,
+              "score": 0.093587,
+              "excerpt": "environment (e) greenergy > esg report 2022 18 carbon emissions operational emissions the operation of our biodiesel …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 53,
+              "score": 0.090339,
+              "excerpt": "accreditations data sheets 53 award, ranking or certification company/entity awarding organisation country of certifi…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "EM-MD-540a.1",
+          "topic": "Operational Safety, Emergency Preparedness & Response",
+          "metric": "(1) Number of reportable pipeline\nincidents, (2) percentage significant",
+          "gold_pages": [
+            14
+          ],
+          "candidate_sections": [
+            {
+              "rank": 30,
+              "title": "in our operations achieved since",
+              "section_number": "",
+              "page_label": "2020",
+              "page_number": 2020,
+              "pdf_page_start": 53,
+              "pdf_page_end": 53,
+              "level": 2,
+              "score": 0.047561
+            },
+            {
+              "rank": 1,
+              "title": "Greenergy > ESG Report 2022",
+              "section_number": "",
+              "page_label": "2",
+              "page_number": 2,
+              "pdf_page_start": 18,
+              "pdf_page_end": 18,
+              "level": 2,
+              "score": 0.02686
+            },
+            {
+              "rank": 19,
+              "title": "Greenergy > ESG Report 2022",
+              "section_number": "",
+              "page_label": "3",
+              "page_number": 3,
+              "pdf_page_start": 19,
+              "pdf_page_end": 23,
+              "level": 2,
+              "score": 0.02686
+            }
+          ],
+          "candidate_pages": [
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            53
+          ],
+          "predicted_pages": [
+            18,
+            21,
+            22,
+            23,
+            53
+          ],
+          "locator_source": "toc",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 53,
+              "score": 0.084073,
+              "excerpt": "accreditations data sheets 53 award, ranking or certification company/entity awarding organisation country of certifi…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 21,
+              "score": 0.073624,
+              "excerpt": "greenergy > esg report 2022 21 environment (e) case study reducing our own emissions across the year, we saw an annua…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 22,
+              "score": 0.069322,
+              "excerpt": "environment (e) greenergy > esg report 2022 > tcfd 22 tcfd framework the taskforce on climate-related financial discl…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 18,
+              "score": 0.058736,
+              "excerpt": "environment (e) greenergy > esg report 2022 18 carbon emissions operational emissions the operation of our biodiesel …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 23,
+              "score": 0.058535,
+              "excerpt": "greenergy > esg report 2022 23 governance board oversight the board has oversight of climate-related issues with supp…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 20,
+              "score": 0.049717,
+              "excerpt": "environment (e) greenergy > esg report 2022 20 managing our operational footprint regular maintenance schedules and c…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 19,
+              "score": 0.046128,
+              "excerpt": "greenergy > esg report 2022 19 carbon emissions continued 2022 2021 tonnes co2e emissions for the company and subsidi…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "EM-MD-540a.4",
+          "topic": "Operational Safety, Emergency Preparedness & Response",
+          "metric": "Discussion of management systems used to integrate a culture of safety and emergency preparedness throughout the value chain and throughout project lifecycles",
+          "gold_pages": [],
+          "candidate_sections": [
+            {
+              "rank": 30,
+              "title": "in our operations achieved since",
+              "section_number": "",
+              "page_label": "2020",
+              "page_number": 2020,
+              "pdf_page_start": 53,
+              "pdf_page_end": 53,
+              "level": 2,
+              "score": 0.031515
+            },
+            {
+              "rank": 21,
+              "title": "> Our ESG approach, page",
+              "section_number": "",
+              "page_label": "8",
+              "page_number": 8,
+              "pdf_page_start": 24,
+              "pdf_page_end": 52,
+              "level": 4,
+              "score": 0.016149
+            },
+            {
+              "rank": 41,
+              "title": "greenhouse gas saving from the fuel we have blended since",
+              "section_number": "",
+              "page_label": "2018",
+              "page_number": 2018,
+              "pdf_page_start": 53,
+              "pdf_page_end": 53,
+              "level": 4,
+              "score": 0.013757
+            }
+          ],
+          "candidate_pages": [
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            53
+          ],
+          "predicted_pages": [
+            27,
+            31,
+            32,
+            34,
+            35
+          ],
+          "locator_source": "toc",
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 31,
+              "score": 0.129307,
+              "excerpt": "greenergy > circular 31 we understand our continued role in utilising the valuable resources and materials contained …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 35,
+              "score": 0.093388,
+              "excerpt": "35 our role our forecourts play an important role in our communities, providing convenience items, and in some irish …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 27,
+              "score": 0.092007,
+              "excerpt": "27 technology risks short medium long cost to invest in infrastructure to align with the direction of energy transiti…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 34,
+              "score": 0.091169,
+              "excerpt": "0 60 100 80 40 percentage % 20 18 20 19 21 22 government mandates greenergy target greenergy actual greenergy > esg r…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 32,
+              "score": 0.090655,
+              "excerpt": "greenergy > esg report 2022 32 creating advanced biofuels from waste we seek to reduce the emissions from the fuel we…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 26,
+              "score": 0.085828,
+              "excerpt": "greenergy > esg report 2022 > tcfd 26 policy risks short medium long increased pricing of ghg emissions applied to di…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 28,
+              "score": 0.081717,
+              "excerpt": "greenergy > esg report 2022 > tcfd 28 physical risks short medium long damage to terminals, plants, and other owned e…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 25,
+              "score": 0.080073,
+              "excerpt": "greenergy > esg report 2022 25 key for risk and opportunity tables high or very high impact moderate impact low or mi…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 53,
+              "score": 0.075509,
+              "excerpt": "accreditations data sheets 53 award, ranking or certification company/entity awarding organisation country of certifi…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 33,
+              "score": 0.072604,
+              "excerpt": "33 since 2018, 93% of our total biodiesel sold has come from wastes. biodiesel we purchase waste oils as feedstock fo…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 30,
+              "score": 0.0705,
+              "excerpt": "greenergy > esg report 2022 > tcfd 30 the science-based targets initiative (sbti) is currently developing a new metho…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 29,
+              "score": 0.067879,
+              "excerpt": "29 risk management climate change and climate-related regulatory and compliance risks are part of the group’s princip…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 24,
+              "score": 0.067213,
+              "excerpt": "environment (e) greenergy > esg report 2022 > tcfd 24 strategy as a leading supplier of waste-based renewables, we ar…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      ],
+      "summary": {
+        "precision": 0.125,
+        "recall": 0.25,
+        "f1": 0.16666666666666666
+      }
+    }
+  ]
+}

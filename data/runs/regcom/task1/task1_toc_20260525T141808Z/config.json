@@ -1,0 +1,16 @@
+{
+  "run_id": "task1_toc_20260525T141808Z",
+  "created_at": "2026-05-25T14:18:08.036391+00:00",
+  "split": "train",
+  "language": "english",
+  "cids": [
+    "06-21_gb-_lvmh_rse2022"
+  ],
+  "limit_docs": 1,
+  "max_sections": 3,
+  "max_pages_per_section": 12,
+  "max_verified_pages": 5,
+  "verifier": "heuristic",
+  "model": "gpt-4.1-mini",
+  "page_dpi": 150
+}

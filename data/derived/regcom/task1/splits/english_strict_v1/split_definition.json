@@ -1,0 +1,19 @@
+{
+  "version": "english_strict_v1",
+  "language": "english",
+  "test_cids": [
+    "06-21_gb-_lvmh_rse2022",
+    "2022-baytex-esg-report-final",
+    "burberry_2020-21_esg",
+    "esg-report-2022"
+  ],
+  "train_cids": [
+    "cannickel-esg-report2023-print",
+    "esg-2022",
+    "esg-report-2022-final_ada",
+    "esgreport2022",
+    "kering_sustainability_progress_report_2020_2023_7d06687606"
+  ],
+  "test_doc_count": 4,
+  "train_doc_count": 5
+}

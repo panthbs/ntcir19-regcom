@@ -1,0 +1,31 @@
+{
+  "run_id": "task1_toc_20260606T143926Z",
+  "created_at": "2026-06-06T14:39:26.372248+00:00",
+  "split": "train",
+  "language": "english",
+  "cids": [
+    "esg-2022"
+  ],
+  "limit_docs": 1,
+  "max_sections": 1,
+  "max_pages_per_section": 2,
+  "max_verified_pages": 1,
+  "verifier": "openai_vision",
+  "verifier_method": "azure_openai_vision",
+  "requested_model": "",
+  "model": "gpt-5.4",
+  "page_dpi": 120,
+  "verifier_provider": "azure_openai",
+  "verifier_endpoint_alias": "GPT_54_ENDPOINT",
+  "verifier_api_key_alias": "GPT_54_KEY",
+  "verifier_deployment": "gpt-5.4",
+  "vlm_env_propagated": true,
+  "resolved_vlm_env": {
+    "provider": "azure_openai",
+    "endpoint_source": "GPT_54_ENDPOINT",
+    "api_key_source": "GPT_54_KEY",
+    "deployment_source": "GPT_54_DEPLOYMENT",
+    "endpoint_required": true,
+    "vlm_ready": true
+  }
+}

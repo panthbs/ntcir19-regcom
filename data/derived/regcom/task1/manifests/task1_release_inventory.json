@@ -1,0 +1,239 @@
+{
+  "schema_version": "regcom.task1.release_inventory.v1",
+  "generated_at": "2026-05-25T14:01:12.573851+00:00",
+  "raw_release_dir": "data/raw/regcom/ntcir19/task1",
+  "training_sets": [
+    {
+      "resource_type": "training_json",
+      "split": "training",
+      "language": "chinese",
+      "path": "data/raw/regcom/ntcir19/task1/Training Set/chinese_knowledge_base.json",
+      "row_count": 189,
+      "unique_cid_count": 15,
+      "unique_file_stem_count": 90,
+      "label_counts": {
+        "no": 84,
+        "yes": 92,
+        "yes but not complete": 13
+      }
+    },
+    {
+      "resource_type": "training_json",
+      "split": "training",
+      "language": "english",
+      "path": "data/raw/regcom/ntcir19/task1/Training Set/english_knowledge_base.json",
+      "row_count": 193,
+      "unique_cid_count": 9,
+      "unique_file_stem_count": 109,
+      "label_counts": {
+        "no": 84,
+        "yes": 75,
+        "yes but not complete": 34
+      }
+    },
+    {
+      "resource_type": "training_json",
+      "split": "training",
+      "language": "french",
+      "path": "data/raw/regcom/ntcir19/task1/Training Set/french_knowledge_base.json",
+      "row_count": 174,
+      "unique_cid_count": 9,
+      "unique_file_stem_count": 100,
+      "label_counts": {
+        "no": 60,
+        "yes": 93,
+        "yes but not complete": 21
+      }
+    },
+    {
+      "resource_type": "training_json",
+      "split": "training",
+      "language": "japanese",
+      "path": "data/raw/regcom/ntcir19/task1/Training Set/japanese_knowledge_base.json",
+      "row_count": 122,
+      "unique_cid_count": 9,
+      "unique_file_stem_count": 92,
+      "label_counts": {
+        "no": 54,
+        "yes": 38,
+        "yes but not complete": 30
+      }
+    },
+    {
+      "resource_type": "training_json",
+      "split": "training",
+      "language": "korean",
+      "path": "data/raw/regcom/ntcir19/task1/Training Set/korean_knowledge_base.json",
+      "row_count": 143,
+      "unique_cid_count": 9,
+      "unique_file_stem_count": 86,
+      "label_counts": {
+        "no": 67,
+        "yes": 43,
+        "yes but not complete": 33
+      }
+    },
+    {
+      "resource_type": "training_json",
+      "split": "training",
+      "language": "thai",
+      "path": "data/raw/regcom/ntcir19/task1/Training Set/thai_knowledge_base.json",
+      "row_count": 121,
+      "unique_cid_count": 11,
+      "unique_file_stem_count": 78,
+      "label_counts": {
+        "no": 66,
+        "yes": 46,
+        "yes but not complete": 9
+      }
+    }
+  ],
+  "test_sets": [
+    {
+      "resource_type": "test_json",
+      "split": "test",
+      "language": "chinese",
+      "path": "data/raw/regcom/ntcir19/task1/Test Set/chinese_test.json",
+      "row_count": 189,
+      "unique_cid_count": 15,
+      "unique_file_stem_count": 82,
+      "label_counts": {
+        "no": 84,
+        "yes": 89,
+        "yes but not complete": 16
+      }
+    },
+    {
+      "resource_type": "test_json",
+      "split": "test",
+      "language": "english",
+      "path": "data/raw/regcom/ntcir19/task1/Test Set/english_test.json",
+      "row_count": 201,
+      "unique_cid_count": 9,
+      "unique_file_stem_count": 111,
+      "label_counts": {
+        "no": 82,
+        "yes": 88,
+        "yes but not complete": 31
+      }
+    },
+    {
+      "resource_type": "test_json",
+      "split": "test",
+      "language": "french",
+      "path": "data/raw/regcom/ntcir19/task1/Test Set/french_test.json",
+      "row_count": 192,
+      "unique_cid_count": 9,
+      "unique_file_stem_count": 106,
+      "label_counts": {
+        "no": 80,
+        "yes": 89,
+        "yes but not complete": 23
+      }
+    },
+    {
+      "resource_type": "test_json",
+      "split": "test",
+      "language": "japanese",
+      "path": "data/raw/regcom/ntcir19/task1/Test Set/japanese_test.json",
+      "row_count": 130,
+      "unique_cid_count": 9,
+      "unique_file_stem_count": 87,
+      "label_counts": {
+        "no": 61,
+        "yes": 37,
+        "yes but not complete": 32
+      }
+    },
+    {
+      "resource_type": "test_json",
+      "split": "test",
+      "language": "korean",
+      "path": "data/raw/regcom/ntcir19/task1/Test Set/korean_test.json",
+      "row_count": 149,
+      "unique_cid_count": 9,
+      "unique_file_stem_count": 90,
+      "label_counts": {
+        "no": 60,
+        "yes": 51,
+        "yes but not complete": 38
+      }
+    },
+    {
+      "resource_type": "test_json",
+      "split": "test",
+      "language": "thai",
+      "path": "data/raw/regcom/ntcir19/task1/Test Set/thai_test.json",
+      "row_count": 121,
+      "unique_cid_count": 11,
+      "unique_file_stem_count": 73,
+      "label_counts": {
+        "no": 57,
+        "yes": 50,
+        "yes but not complete": 14
+      }
+    }
+  ],
+  "pdf_inventory": [
+    {
+      "resource_type": "pdf_corpus",
+      "split": "pdf",
+      "language": "chinese",
+      "path": "data/raw/regcom/ntcir19/task1/PDF/chinese",
+      "row_count": 15,
+      "unique_cid_count": 15,
+      "unique_file_stem_count": 15,
+      "label_counts": {}
+    },
+    {
+      "resource_type": "pdf_corpus",
+      "split": "pdf",
+      "language": "english",
+      "path": "data/raw/regcom/ntcir19/task1/PDF/english",
+      "row_count": 9,
+      "unique_cid_count": 9,
+      "unique_file_stem_count": 9,
+      "label_counts": {}
+    },
+    {
+      "resource_type": "pdf_corpus",
+      "split": "pdf",
+      "language": "french",
+      "path": "data/raw/regcom/ntcir19/task1/PDF/french",
+      "row_count": 9,
+      "unique_cid_count": 9,
+      "unique_file_stem_count": 9,
+      "label_counts": {}
+    },
+    {
+      "resource_type": "pdf_corpus",
+      "split": "pdf",
+      "language": "japanese",
+      "path": "data/raw/regcom/ntcir19/task1/PDF/japanese",
+      "row_count": 10,
+      "unique_cid_count": 10,
+      "unique_file_stem_count": 10,
+      "label_counts": {}
+    },
+    {
+      "resource_type": "pdf_corpus",
+      "split": "pdf",
+      "language": "korean",
+      "path": "data/raw/regcom/ntcir19/task1/PDF/korean",
+      "row_count": 9,
+      "unique_cid_count": 9,
+      "unique_file_stem_count": 9,
+      "label_counts": {}
+    },
+    {
+      "resource_type": "pdf_corpus",
+      "split": "pdf",
+      "language": "thai",
+      "path": "data/raw/regcom/ntcir19/task1/PDF/thai",
+      "row_count": 16,
+      "unique_cid_count": 16,
+      "unique_file_stem_count": 16,
+      "label_counts": {}
+    }
+  ]
+}

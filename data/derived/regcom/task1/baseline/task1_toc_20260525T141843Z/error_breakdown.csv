@@ -1,0 +1,5 @@
+scope,scope_value,error_stage,metric_count,metric_rate
+overall,all,candidate_miss,5,0.625
+overall,all,partial_final_hit,3,0.375
+locator_source,full_document_fallback,candidate_miss,5,0.625
+locator_source,full_document_fallback,partial_final_hit,3,0.375

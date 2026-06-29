@@ -1,0 +1,1750 @@
+{
+  "config": {
+    "run_id": "task1_vlm_toc_20260606T153332Z",
+    "created_at": "2026-06-06T15:33:32.122094+00:00",
+    "split": "train",
+    "language": "english",
+    "cids": [
+      "esg-2022",
+      "esg-report-2022-final_ada",
+      "kering_sustainability_progress_report_2020_2023_7d06687606"
+    ],
+    "limit_docs": 1,
+    "pipeline_family": "vlm_guided_toc_retrieval",
+    "method_label": "vlm_toc_grounding__vlm_section_reasoning__heuristic_verifier",
+    "locator_method": "vlm",
+    "extractor_method": "vlm",
+    "hierarchy_method": "numeric_prefix",
+    "toc_locator_method": "vlm",
+    "toc_extractor_method": "vlm",
+    "toc_hierarchy_method": "numeric_prefix",
+    "section_reasoner_method": "vlm_toc_section_reasoning",
+    "candidate_expansion_method": "toc_section_text_overlap_rerank",
+    "fallback_method": "full_document_lexical_search",
+    "max_sections": 1,
+    "max_pages_per_section": 2,
+    "max_verified_pages": 1,
+    "max_toc_search_pages": 20,
+    "document_loader_method": "fitz",
+    "section_reasoner": "vlm",
+    "page_reranker": "text_overlap",
+    "verifier": "heuristic",
+    "verifier_method": "heuristic",
+    "requested_model": "",
+    "model": "gpt-5.4",
+    "page_dpi": 150,
+    "vlm_provider": "azure_openai",
+    "vlm_endpoint_alias": "GPT_54_ENDPOINT",
+    "vlm_api_key_alias": "GPT_54_KEY",
+    "vlm_deployment": "gpt-5.4",
+    "verifier_provider": "local",
+    "verifier_endpoint_alias": "",
+    "verifier_api_key_alias": "",
+    "verifier_deployment": "",
+    "resolved_vlm_env": {
+      "provider": "azure_openai",
+      "endpoint_source": "GPT_54_ENDPOINT",
+      "api_key_source": "GPT_54_KEY",
+      "deployment_source": "GPT_54_DEPLOYMENT",
+      "endpoint_required": true,
+      "vlm_ready": true
+    }
+  },
+  "summary": {
+    "run_id": "task1_vlm_toc_20260606T153332Z",
+    "split": "train",
+    "language": "english",
+    "documents": 3,
+    "metrics": 14,
+    "macro": {
+      "precision": 0.07142857142857142,
+      "recall": 0.03571428571428571,
+      "f1": 0.047619047619047616
+    }
+  },
+  "documents": [
+    {
+      "doc_id": "english::esg-2022",
+      "cid": "esg-2022",
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/english/esg-2022.pdf",
+      "toc_entry_count": 28,
+      "toc_entries": [
+        {
+          "rank": 1,
+          "title": "Who we are",
+          "section_number": "",
+          "page_label": "4",
+          "page_number": 4,
+          "pdf_page_start": 3,
+          "pdf_page_end": 3,
+          "level": 2
+        },
+        {
+          "rank": 2,
+          "title": "What we do",
+          "section_number": "",
+          "page_label": "5",
+          "page_number": 5,
+          "pdf_page_start": 4,
+          "pdf_page_end": 4,
+          "level": 2
+        },
+        {
+          "rank": 3,
+          "title": "Chairman’s message",
+          "section_number": "",
+          "page_label": "6",
+          "page_number": 6,
+          "pdf_page_start": 5,
+          "pdf_page_end": 5,
+          "level": 2
+        },
+        {
+          "rank": 4,
+          "title": "CEO’s message",
+          "section_number": "",
+          "page_label": "7",
+          "page_number": 7,
+          "pdf_page_start": 6,
+          "pdf_page_end": 6,
+          "level": 2
+        },
+        {
+          "rank": 5,
+          "title": "Our ESG approach",
+          "section_number": "",
+          "page_label": "8",
+          "page_number": 8,
+          "pdf_page_start": 7,
+          "pdf_page_end": 8,
+          "level": 2
+        },
+        {
+          "rank": 6,
+          "title": "Our ESG framework",
+          "section_number": "",
+          "page_label": "10",
+          "page_number": 10,
+          "pdf_page_start": 9,
+          "pdf_page_end": 10,
+          "level": 2
+        },
+        {
+          "rank": 7,
+          "title": "Responsible business",
+          "section_number": "",
+          "page_label": "12",
+          "page_number": 12,
+          "pdf_page_start": 11,
+          "pdf_page_end": 11,
+          "level": 1
+        },
+        {
+          "rank": 8,
+          "title": "Process safety",
+          "section_number": "",
+          "page_label": "13",
+          "page_number": 13,
+          "pdf_page_start": 12,
+          "pdf_page_end": 13,
+          "level": 2
+        },
+        {
+          "rank": 9,
+          "title": "Ethical business conduct",
+          "section_number": "",
+          "page_label": "15",
+          "page_number": 15,
+          "pdf_page_start": 14,
+          "pdf_page_end": 14,
+          "level": 2
+        },
+        {
+          "rank": 10,
+          "title": "Climate",
+          "section_number": "",
+          "page_label": "16",
+          "page_number": 16,
+          "pdf_page_start": 15,
+          "pdf_page_end": 15,
+          "level": 1
+        },
+        {
+          "rank": 11,
+          "title": "Developing the pathway to net zero",
+          "section_number": "",
+          "page_label": "17",
+          "page_number": 17,
+          "pdf_page_start": 16,
+          "pdf_page_end": 16,
+          "level": 2
+        },
+        {
+          "rank": 12,
+          "title": "Carbon emissions",
+          "section_number": "",
+          "page_label": "18",
+          "page_number": 18,
+          "pdf_page_start": 17,
+          "pdf_page_end": 20,
+          "level": 2
+        },
+        {
+          "rank": 13,
+          "title": "TCFD",
+          "section_number": "",
+          "page_label": "22",
+          "page_number": 22,
+          "pdf_page_start": 21,
+          "pdf_page_end": 29,
+          "level": 2
+        },
+        {
+          "rank": 14,
+          "title": "Circular",
+          "section_number": "",
+          "page_label": "31",
+          "page_number": 31,
+          "pdf_page_start": 30,
+          "pdf_page_end": 30,
+          "level": 1
+        },
+        {
+          "rank": 15,
+          "title": "Creating advanced biofuels from waste",
+          "section_number": "",
+          "page_label": "32",
+          "page_number": 32,
+          "pdf_page_start": 31,
+          "pdf_page_end": 32,
+          "level": 2
+        },
+        {
+          "rank": 16,
+          "title": "Biofuels sustainability",
+          "section_number": "",
+          "page_label": "34",
+          "page_number": 34,
+          "pdf_page_start": 33,
+          "pdf_page_end": 33,
+          "level": 2
+        },
+        {
+          "rank": 17,
+          "title": "Reducing wastes",
+          "section_number": "",
+          "page_label": "35",
+          "page_number": 35,
+          "pdf_page_start": 34,
+          "pdf_page_end": 34,
+          "level": 2
+        },
+        {
+          "rank": 18,
+          "title": "Towards circularity",
+          "section_number": "",
+          "page_label": "36",
+          "page_number": 36,
+          "pdf_page_start": 35,
+          "pdf_page_end": 35,
+          "level": 2
+        },
+        {
+          "rank": 19,
+          "title": "Colleagues",
+          "section_number": "",
+          "page_label": "37",
+          "page_number": 37,
+          "pdf_page_start": 36,
+          "pdf_page_end": 36,
+          "level": 1
+        },
+        {
+          "rank": 20,
+          "title": "Wellbeing",
+          "section_number": "",
+          "page_label": "38",
+          "page_number": 38,
+          "pdf_page_start": 37,
+          "pdf_page_end": 37,
+          "level": 2
+        },
+        {
+          "rank": 21,
+          "title": "Diversity, Equity and Inclusion",
+          "section_number": "",
+          "page_label": "38",
+          "page_number": 38,
+          "pdf_page_start": 37,
+          "pdf_page_end": 37,
+          "level": 2
+        },
+        {
+          "rank": 22,
+          "title": "Engagement",
+          "section_number": "",
+          "page_label": "39",
+          "page_number": 39,
+          "pdf_page_start": 38,
+          "pdf_page_end": 38,
+          "level": 2
+        },
+        {
+          "rank": 23,
+          "title": "Learning and development",
+          "section_number": "",
+          "page_label": "40",
+          "page_number": 40,
+          "pdf_page_start": 39,
+          "pdf_page_end": 39,
+          "level": 2
+        },
+        {
+          "rank": 24,
+          "title": "Collaboration",
+          "section_number": "",
+          "page_label": "41",
+          "page_number": 41,
+          "pdf_page_start": 40,
+          "pdf_page_end": 40,
+          "level": 1
+        },
+        {
+          "rank": 25,
+          "title": "Community initiatives",
+          "section_number": "",
+          "page_label": "42",
+          "page_number": 42,
+          "pdf_page_start": 41,
+          "pdf_page_end": 42,
+          "level": 2
+        },
+        {
+          "rank": 26,
+          "title": "Charity",
+          "section_number": "",
+          "page_label": "44",
+          "page_number": 44,
+          "pdf_page_start": 43,
+          "pdf_page_end": 43,
+          "level": 2
+        },
+        {
+          "rank": 27,
+          "title": "ESG governance",
+          "section_number": "",
+          "page_label": "45",
+          "page_number": 45,
+          "pdf_page_start": 44,
+          "pdf_page_end": 45,
+          "level": 1
+        },
+        {
+          "rank": 28,
+          "title": "Data and accreditations",
+          "section_number": "",
+          "page_label": "47",
+          "page_number": 47,
+          "pdf_page_start": 46,
+          "pdf_page_end": 53,
+          "level": 1
+        }
+      ],
+      "toc_first_page": 2,
+      "toc_last_page": 2,
+      "metrics": [
+        {
+          "sid": "EM-MD-110a.1",
+          "topic": "Greenhouse Gas Emissions",
+          "metric": "Gross global Scope 1 emissions, percentage methane, percentage covered under emissions-limiting regulations",
+          "gold_pages": [
+            16,
+            16,
+            19,
+            20
+          ],
+          "candidate_sections": [
+            {
+              "rank": 12,
+              "title": "Carbon emissions",
+              "section_number": "",
+              "page_label": "18",
+              "page_number": 18,
+              "pdf_page_start": 17,
+              "pdf_page_end": 20,
+              "level": 2,
+              "score": 0.98,
+              "selection_reason": "Most likely section to contain direct GHG disclosure, including Scope 1 emissions and potentially methane share and regulatory coverage. It is a narrow operational subsection under Climate, and is more disclosure-bearing than broader sections like Climate or TCFD."
+            }
+          ],
+          "candidate_pages": [
+            17,
+            19
+          ],
+          "predicted_pages": [
+            17
+          ],
+          "locator_source": "toc",
+          "section_reasoner": "vlm",
+          "section_reasoner_method": "vlm_toc_section_reasoning",
+          "section_reasoner_details": {
+            "method": "vlm",
+            "selected_count": 1,
+            "selected_ranks": [
+              12
+            ],
+            "overall_reason": "Selected the most specific emissions-focused section. Broad framing sections such as Climate, TCFD, and ESG approach are less likely to contain the concrete metric table or narrative disclosure requested.",
+            "available_entry_count": 28,
+            "truncated_entry_count": 0,
+            "prompt_version": "v2_specific_disclosure"
+          },
+          "candidate_page_details": [
+            {
+              "page": 17,
+              "score": 0.146272,
+              "metric_score": 0.052752,
+              "section_score": 0.055931,
+              "section_rank": 12,
+              "section_title": "Carbon emissions"
+            },
+            {
+              "page": 19,
+              "score": 0.1316,
+              "metric_score": 0.035785,
+              "section_score": 0.041358,
+              "section_rank": 12,
+              "section_title": "Carbon emissions"
+            }
+          ],
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 17,
+              "score": 0.055931,
+              "excerpt": "greenergy > esg report 2022 17 developing the pathway to net zero our climate ambitions ensure we utilise our experti…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 19,
+              "score": 0.041358,
+              "excerpt": "greenergy > esg report 2022 19 carbon emissions continued 2022 2021 tonnes co2e emissions for the company and subsidi…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "EM-MD-110a.2",
+          "topic": "Greenhouse Gas Emissions",
+          "metric": "Discussion of long- and short-term strategy or plan to manage Scope 1 emissions, emissions reduction targets, and an analysis of performance against those targets",
+          "gold_pages": [
+            16,
+            19
+          ],
+          "candidate_sections": [
+            {
+              "rank": 12,
+              "title": "Carbon emissions",
+              "section_number": "",
+              "page_label": "18",
+              "page_number": 18,
+              "pdf_page_start": 17,
+              "pdf_page_end": 20,
+              "level": 2,
+              "score": 0.97,
+              "selection_reason": "Most likely to contain direct Scope 1 emissions disclosure, emissions reduction targets, and performance against targets. It is a narrow operational section specifically about emissions, which is preferable to broader climate or strategy framing sections."
+            }
+          ],
+          "candidate_pages": [
+            18,
+            17
+          ],
+          "predicted_pages": [
+            18
+          ],
+          "locator_source": "toc",
+          "section_reasoner": "vlm",
+          "section_reasoner_method": "vlm_toc_section_reasoning",
+          "section_reasoner_details": {
+            "method": "vlm",
+            "selected_count": 1,
+            "selected_ranks": [
+              12
+            ],
+            "overall_reason": "Selected the most disclosure-bearing section directly focused on emissions. Broader sections like Climate, Developing the pathway to net zero, and TCFD may discuss strategy, but Carbon emissions is the strongest candidate for concrete Scope 1 targets and performance analysis.",
+            "available_entry_count": 28,
+            "truncated_entry_count": 0,
+            "prompt_version": "v2_specific_disclosure"
+          },
+          "candidate_page_details": [
+            {
+              "page": 18,
+              "score": 0.148425,
+              "metric_score": 0.055815,
+              "section_score": 0.06058,
+              "section_rank": 12,
+              "section_title": "Carbon emissions"
+            },
+            {
+              "page": 17,
+              "score": 0.142534,
+              "metric_score": 0.049741,
+              "section_score": 0.052807,
+              "section_rank": 12,
+              "section_title": "Carbon emissions"
+            }
+          ],
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 18,
+              "score": 0.06058,
+              "excerpt": "environment (e) greenergy > esg report 2022 18 carbon emissions operational emissions the operation of our biodiesel …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 17,
+              "score": 0.052807,
+              "excerpt": "greenergy > esg report 2022 17 developing the pathway to net zero our climate ambitions ensure we utilise our experti…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "EM-MD-540a.1",
+          "topic": "Operational Safety, Emergency Preparedness & Response",
+          "metric": "(1) Number of reportable pipeline\nincidents, (2) percentage significant",
+          "gold_pages": [
+            16
+          ],
+          "candidate_sections": [
+            {
+              "rank": 8,
+              "title": "Process safety",
+              "section_number": "",
+              "page_label": "13",
+              "page_number": 13,
+              "pdf_page_start": 12,
+              "pdf_page_end": 13,
+              "level": 2,
+              "score": 0.88,
+              "selection_reason": "'Process safety' is the most disclosure-bearing section for reportable pipeline incidents and significant incidents. It is a narrow operational safety section and is more likely than generic ESG or governance sections to contain incident counts, severity/significance breakdowns, and emergency response-related operational disclosures."
+            }
+          ],
+          "candidate_pages": [
+            12,
+            13
+          ],
+          "predicted_pages": [
+            12
+          ],
+          "locator_source": "toc",
+          "section_reasoner": "vlm",
+          "section_reasoner_method": "vlm_toc_section_reasoning",
+          "section_reasoner_details": {
+            "method": "vlm",
+            "selected_count": 1,
+            "selected_ranks": [
+              8
+            ],
+            "overall_reason": "Selected the narrowest operational safety section most likely to contain direct incident metrics. Other sections are generic, unrelated, or framing-oriented and less likely to disclose the specific pipeline incident numbers requested.",
+            "available_entry_count": 28,
+            "truncated_entry_count": 0,
+            "prompt_version": "v2_specific_disclosure"
+          },
+          "candidate_page_details": [
+            {
+              "page": 12,
+              "score": 0.129698,
+              "metric_score": 0.044112,
+              "section_score": 0.052101,
+              "section_rank": 8,
+              "section_title": "Process safety"
+            },
+            {
+              "page": 13,
+              "score": 0.126398,
+              "metric_score": 0.04099,
+              "section_score": 0.047019,
+              "section_rank": 8,
+              "section_title": "Process safety"
+            }
+          ],
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 12,
+              "score": 0.052101,
+              "excerpt": "12 greenergy > sub-section greenergy > esg report 2022 12 responsible business supporting un sdg 8 – decent work and …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 13,
+              "score": 0.047019,
+              "excerpt": "13 approach process integrity determines how we perform our roles every day, and includes: health, personal and proce…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "EM-MD-540a.4",
+          "topic": "Operational Safety, Emergency Preparedness & Response",
+          "metric": "Discussion of management systems used to integrate a culture of safety and emergency preparedness throughout the value chain and throughout project lifecycles",
+          "gold_pages": [
+            13
+          ],
+          "candidate_sections": [
+            {
+              "rank": 8,
+              "title": "Process safety",
+              "section_number": "",
+              "page_label": "13",
+              "page_number": 13,
+              "pdf_page_start": 12,
+              "pdf_page_end": 13,
+              "level": 2,
+              "score": 0.93,
+              "selection_reason": "'Process safety' is the most directly relevant operational disclosure section for management systems that embed safety culture and emergency preparedness across operations and project lifecycles. It is narrower and more disclosure-bearing than broad ESG or governance sections."
+            }
+          ],
+          "candidate_pages": [
+            12,
+            13
+          ],
+          "predicted_pages": [
+            12
+          ],
+          "locator_source": "toc",
+          "section_reasoner": "vlm",
+          "section_reasoner_method": "vlm_toc_section_reasoning",
+          "section_reasoner_details": {
+            "method": "vlm",
+            "selected_count": 1,
+            "selected_ranks": [
+              8
+            ],
+            "overall_reason": "The metric targets concrete discussion of safety and emergency preparedness management systems, so the most likely section is the specific operational subsection 'Process safety.' Broad sections such as 'Our ESG approach,' 'Responsible business,' or 'ESG governance' are more likely to be framing rather than direct disclosure.",
+            "available_entry_count": 28,
+            "truncated_entry_count": 0,
+            "prompt_version": "v2_specific_disclosure"
+          },
+          "candidate_page_details": [
+            {
+              "page": 12,
+              "score": 0.160618,
+              "metric_score": 0.07314,
+              "section_score": 0.080308,
+              "section_rank": 8,
+              "section_title": "Process safety"
+            },
+            {
+              "page": 13,
+              "score": 0.157119,
+              "metric_score": 0.07004,
+              "section_score": 0.074372,
+              "section_rank": 8,
+              "section_title": "Process safety"
+            }
+          ],
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 12,
+              "score": 0.080308,
+              "excerpt": "12 greenergy > sub-section greenergy > esg report 2022 12 responsible business supporting un sdg 8 – decent work and …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 13,
+              "score": 0.074372,
+              "excerpt": "13 approach process integrity determines how we perform our roles every day, and includes: health, personal and proce…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      ],
+      "summary": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    {
+      "doc_id": "english::esg-report-2022-final-ada",
+      "cid": "esg-report-2022-final_ada",
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/english/esg-report-2022-final_ada.pdf",
+      "toc_entry_count": 38,
+      "toc_entries": [
+        {
+          "rank": 0,
+          "title": "INTRODUCTION",
+          "section_number": "",
+          "page_label": "3",
+          "page_number": 3,
+          "pdf_page_start": 2,
+          "pdf_page_end": 2,
+          "level": 1
+        },
+        {
+          "rank": 1,
+          "title": "Message from the CEO",
+          "section_number": "",
+          "page_label": "4",
+          "page_number": 4,
+          "pdf_page_start": 3,
+          "pdf_page_end": 3,
+          "level": 2
+        },
+        {
+          "rank": 2,
+          "title": "About this report",
+          "section_number": "",
+          "page_label": "5",
+          "page_number": 5,
+          "pdf_page_start": 4,
+          "pdf_page_end": 4,
+          "level": 2
+        },
+        {
+          "rank": 3,
+          "title": "About U.S. Bancorp",
+          "section_number": "",
+          "page_label": "6",
+          "page_number": 6,
+          "pdf_page_start": 5,
+          "pdf_page_end": 8,
+          "level": 2
+        },
+        {
+          "rank": 4,
+          "title": "Our commitment to ESG",
+          "section_number": "",
+          "page_label": "10",
+          "page_number": 10,
+          "pdf_page_start": 9,
+          "pdf_page_end": 10,
+          "level": 2
+        },
+        {
+          "rank": 5,
+          "title": "Oversight & governance",
+          "section_number": "",
+          "page_label": "12",
+          "page_number": 12,
+          "pdf_page_start": 11,
+          "pdf_page_end": 13,
+          "level": 2
+        },
+        {
+          "rank": 6,
+          "title": "Stakeholder engagement",
+          "section_number": "",
+          "page_label": "15",
+          "page_number": 15,
+          "pdf_page_start": 14,
+          "pdf_page_end": 17,
+          "level": 2
+        },
+        {
+          "rank": 7,
+          "title": "COMPANY: LEAD WITH CORE VALUES",
+          "section_number": "",
+          "page_label": "19",
+          "page_number": 19,
+          "pdf_page_start": 18,
+          "pdf_page_end": 18,
+          "level": 1
+        },
+        {
+          "rank": 8,
+          "title": "Governance, risk discipline & information security",
+          "section_number": "",
+          "page_label": "20",
+          "page_number": 20,
+          "pdf_page_start": 19,
+          "pdf_page_end": 24,
+          "level": 2
+        },
+        {
+          "rank": 9,
+          "title": "Ethical & responsible banking",
+          "section_number": "",
+          "page_label": "26",
+          "page_number": 26,
+          "pdf_page_start": 25,
+          "pdf_page_end": 27,
+          "level": 2
+        },
+        {
+          "rank": 10,
+          "title": "Talent, diversity & culture",
+          "section_number": "",
+          "page_label": "29",
+          "page_number": 29,
+          "pdf_page_start": 28,
+          "pdf_page_end": 36,
+          "level": 2
+        },
+        {
+          "rank": 11,
+          "title": "CLIENTS & PARTNERS: ENABLE A SUSTAINABLE FUTURE",
+          "section_number": "",
+          "page_label": "38",
+          "page_number": 38,
+          "pdf_page_start": 37,
+          "pdf_page_end": 37,
+          "level": 1
+        },
+        {
+          "rank": 12,
+          "title": "The environment",
+          "section_number": "",
+          "page_label": "39",
+          "page_number": 39,
+          "pdf_page_start": 38,
+          "pdf_page_end": 39,
+          "level": 2
+        },
+        {
+          "rank": 13,
+          "title": "Sustainable finance",
+          "section_number": "",
+          "page_label": "41",
+          "page_number": 41,
+          "pdf_page_start": 40,
+          "pdf_page_end": 40,
+          "level": 2
+        },
+        {
+          "rank": 14,
+          "title": "Client support for ESG & sustainable financing",
+          "section_number": "",
+          "page_label": "42",
+          "page_number": 42,
+          "pdf_page_start": 41,
+          "pdf_page_end": 41,
+          "level": 2
+        },
+        {
+          "rank": 15,
+          "title": "Affordable housing",
+          "section_number": "",
+          "page_label": "43",
+          "page_number": 43,
+          "pdf_page_start": 42,
+          "pdf_page_end": 42,
+          "level": 2
+        },
+        {
+          "rank": 16,
+          "title": "Diverse & LMI communities",
+          "section_number": "",
+          "page_label": "44",
+          "page_number": 44,
+          "pdf_page_start": 43,
+          "pdf_page_end": 45,
+          "level": 2
+        },
+        {
+          "rank": 17,
+          "title": "U.S. Bancorp Impact Finance",
+          "section_number": "",
+          "page_label": "47",
+          "page_number": 47,
+          "pdf_page_start": 46,
+          "pdf_page_end": 46,
+          "level": 2
+        },
+        {
+          "rank": 18,
+          "title": "Financial inclusion & well-being",
+          "section_number": "",
+          "page_label": "48",
+          "page_number": 48,
+          "pdf_page_start": 47,
+          "pdf_page_end": 49,
+          "level": 2
+        },
+        {
+          "rank": 19,
+          "title": "Supplier diversity",
+          "section_number": "",
+          "page_label": "51",
+          "page_number": 51,
+          "pdf_page_start": 50,
+          "pdf_page_end": 52,
+          "level": 2
+        },
+        {
+          "rank": 20,
+          "title": "COMMUNITIES: INCREASE EQUITY, ACCESS & ECONOMIC EMPOWERMENT",
+          "section_number": "",
+          "page_label": "54",
+          "page_number": 54,
+          "pdf_page_start": 53,
+          "pdf_page_end": 53,
+          "level": 1
+        },
+        {
+          "rank": 21,
+          "title": "Community commitment",
+          "section_number": "",
+          "page_label": "55",
+          "page_number": 55,
+          "pdf_page_start": 54,
+          "pdf_page_end": 54,
+          "level": 2
+        },
+        {
+          "rank": 22,
+          "title": "Community Reinvestment Act",
+          "section_number": "",
+          "page_label": "56",
+          "page_number": 56,
+          "pdf_page_start": 55,
+          "pdf_page_end": 56,
+          "level": 2
+        },
+        {
+          "rank": 23,
+          "title": "U.S. Bank Access Commitment™",
+          "section_number": "",
+          "page_label": "58",
+          "page_number": 58,
+          "pdf_page_start": 57,
+          "pdf_page_end": 60,
+          "level": 2
+        },
+        {
+          "rank": 24,
+          "title": "Financial education & well-being",
+          "section_number": "",
+          "page_label": "62",
+          "page_number": 62,
+          "pdf_page_start": 61,
+          "pdf_page_end": 64,
+          "level": 2
+        },
+        {
+          "rank": 25,
+          "title": "U.S. Bank Foundation & Community Affairs",
+          "section_number": "",
+          "page_label": "66",
+          "page_number": 66,
+          "pdf_page_start": 65,
+          "pdf_page_end": 67,
+          "level": 2
+        },
+        {
+          "rank": 26,
+          "title": "APPENDIX",
+          "section_number": "",
+          "page_label": "69",
+          "page_number": 69,
+          "pdf_page_start": 68,
+          "pdf_page_end": 68,
+          "level": 1
+        },
+        {
+          "rank": 27,
+          "title": "Forward-looking statements",
+          "section_number": "",
+          "page_label": "70",
+          "page_number": 70,
+          "pdf_page_start": 69,
+          "pdf_page_end": 69,
+          "level": 2
+        },
+        {
+          "rank": 28,
+          "title": "Employee data",
+          "section_number": "",
+          "page_label": "71",
+          "page_number": 71,
+          "pdf_page_start": 70,
+          "pdf_page_end": 73,
+          "level": 2
+        },
+        {
+          "rank": 29,
+          "title": "UNSDG alignment",
+          "section_number": "",
+          "page_label": "75",
+          "page_number": 75,
+          "pdf_page_start": 74,
+          "pdf_page_end": 74,
+          "level": 2
+        },
+        {
+          "rank": 30,
+          "title": "Mapping to SASB",
+          "section_number": "",
+          "page_label": "76",
+          "page_number": 76,
+          "pdf_page_start": 75,
+          "pdf_page_end": 76,
+          "level": 2
+        },
+        {
+          "rank": 31,
+          "title": "Mapping to GRI",
+          "section_number": "",
+          "page_label": "78",
+          "page_number": 78,
+          "pdf_page_start": 77,
+          "pdf_page_end": 77,
+          "level": 2
+        },
+        {
+          "rank": 33,
+          "title": "Message from the CEO",
+          "section_number": "",
+          "page_label": "4",
+          "page_number": 4,
+          "pdf_page_start": 3,
+          "pdf_page_end": 3,
+          "level": 2
+        },
+        {
+          "rank": 34,
+          "title": "About this report",
+          "section_number": "",
+          "page_label": "5",
+          "page_number": 5,
+          "pdf_page_start": 4,
+          "pdf_page_end": 4,
+          "level": 2
+        },
+        {
+          "rank": 35,
+          "title": "About U.S. Bancorp",
+          "section_number": "",
+          "page_label": "6",
+          "page_number": 6,
+          "pdf_page_start": 5,
+          "pdf_page_end": 8,
+          "level": 2
+        },
+        {
+          "rank": 36,
+          "title": "Our commitment to ESG",
+          "section_number": "",
+          "page_label": "10",
+          "page_number": 10,
+          "pdf_page_start": 9,
+          "pdf_page_end": 10,
+          "level": 2
+        },
+        {
+          "rank": 37,
+          "title": "Oversight & governance",
+          "section_number": "",
+          "page_label": "12",
+          "page_number": 12,
+          "pdf_page_start": 11,
+          "pdf_page_end": 13,
+          "level": 2
+        },
+        {
+          "rank": 38,
+          "title": "Stakeholder engagement",
+          "section_number": "",
+          "page_label": "15",
+          "page_number": 15,
+          "pdf_page_start": 14,
+          "pdf_page_end": 81,
+          "level": 2
+        }
+      ],
+      "toc_first_page": 2,
+      "toc_last_page": 3,
+      "metrics": [
+        {
+          "sid": "FN-CB-230a.1",
+          "topic": "Data Security",
+          "metric": "(1) Number of data breaches,\n(2) percentage that are personal data\nbreaches, (3) number of account holders\naffected",
+          "gold_pages": [
+            76
+          ],
+          "candidate_sections": [
+            {
+              "rank": 8,
+              "title": "Governance, risk discipline & information security",
+              "section_number": "",
+              "page_label": "20",
+              "page_number": 20,
+              "pdf_page_start": 19,
+              "pdf_page_end": 24,
+              "level": 2,
+              "score": 0.82,
+              "selection_reason": "Most directly aligned section for data security disclosures; 'information security' is the clearest title likely to contain breach counts, personal data breach details, or affected account-holder metrics."
+            }
+          ],
+          "candidate_pages": [
+            19,
+            22
+          ],
+          "predicted_pages": [
+            19
+          ],
+          "locator_source": "toc",
+          "section_reasoner": "vlm",
+          "section_reasoner_method": "vlm_toc_section_reasoning",
+          "section_reasoner_details": {
+            "method": "vlm",
+            "selected_count": 1,
+            "selected_ranks": [
+              8
+            ],
+            "overall_reason": "The metric targets concrete data breach disclosure. Among the titles, 'Governance, risk discipline & information security' is the only section explicitly focused on information security and is therefore the most likely place for direct incident reporting. Generic governance, ESG, or mapping sections are less likely to contain the actual quantitative disclosure.",
+            "available_entry_count": 38,
+            "truncated_entry_count": 0,
+            "prompt_version": "v2_specific_disclosure"
+          },
+          "candidate_page_details": [
+            {
+              "page": 19,
+              "score": 0.153728,
+              "metric_score": 0.041523,
+              "section_score": 0.178952,
+              "section_rank": 8,
+              "section_title": "Governance, risk discipline & information security"
+            },
+            {
+              "page": 22,
+              "score": 0.12207,
+              "metric_score": 0.035086,
+              "section_score": 0.069054,
+              "section_rank": 8,
+              "section_title": "Governance, risk discipline & information security"
+            }
+          ],
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 19,
+              "score": 0.178952,
+              "excerpt": "company: lead with core values in this section governance, risk discipline & information security 20 ethical & respon…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 22,
+              "score": 0.069054,
+              "excerpt": "enterprise data protection & privacy program our enterprise data protection and privacy (edpp) program is maintained …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-230a.2",
+          "topic": "Data Security",
+          "metric": "Description of approach to identifying and\naddressing data security risks",
+          "gold_pages": [
+            22,
+            25
+          ],
+          "candidate_sections": [
+            {
+              "rank": 8,
+              "title": "Governance, risk discipline & information security",
+              "section_number": "",
+              "page_label": "20",
+              "page_number": 20,
+              "pdf_page_start": 19,
+              "pdf_page_end": 24,
+              "level": 2,
+              "score": 0.97,
+              "selection_reason": "This is the only section explicitly focused on information security, making it the most likely place to disclose the company’s approach to identifying and addressing data security risks."
+            }
+          ],
+          "candidate_pages": [
+            19,
+            22
+          ],
+          "predicted_pages": [
+            19
+          ],
+          "locator_source": "toc",
+          "section_reasoner": "vlm",
+          "section_reasoner_method": "vlm_toc_section_reasoning",
+          "section_reasoner_details": {
+            "method": "vlm",
+            "selected_count": 1,
+            "selected_ranks": [
+              8
+            ],
+            "overall_reason": "Selected the most disclosure-bearing, metric-specific section. Other candidates are generic governance or ESG framing sections and are less likely to contain direct data security risk management disclosure.",
+            "available_entry_count": 38,
+            "truncated_entry_count": 0,
+            "prompt_version": "v2_specific_disclosure"
+          },
+          "candidate_page_details": [
+            {
+              "page": 19,
+              "score": 0.181764,
+              "metric_score": 0.05463,
+              "section_score": 0.197018,
+              "section_rank": 8,
+              "section_title": "Governance, risk discipline & information security"
+            },
+            {
+              "page": 22,
+              "score": 0.134467,
+              "metric_score": 0.032756,
+              "section_score": 0.064705,
+              "section_rank": 8,
+              "section_title": "Governance, risk discipline & information security"
+            }
+          ],
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 19,
+              "score": 0.197018,
+              "excerpt": "company: lead with core values in this section governance, risk discipline & information security 20 ethical & respon…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 22,
+              "score": 0.064705,
+              "excerpt": "enterprise data protection & privacy program our enterprise data protection and privacy (edpp) program is maintained …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-240a.1",
+          "topic": "Financial\nInclusion &\nCapacity\nBuilding",
+          "metric": "(1) Number and (2) amount of loans\noutstanding that qualify for programmes\ndesigned to promote small business and\ncommunity development",
+          "gold_pages": [
+            64,
+            65
+          ],
+          "candidate_sections": [
+            {
+              "rank": 22,
+              "title": "Community Reinvestment Act",
+              "section_number": "",
+              "page_label": "56",
+              "page_number": 56,
+              "pdf_page_start": 55,
+              "pdf_page_end": 56,
+              "level": 2,
+              "score": 0.84,
+              "selection_reason": "Community Reinvestment Act is the most likely section to disclose concrete counts and dollar amounts of loans outstanding tied to small business and community development programs, since CRA reporting commonly covers community development and small business lending."
+            }
+          ],
+          "candidate_pages": [
+            55,
+            56
+          ],
+          "predicted_pages": [
+            55
+          ],
+          "locator_source": "toc",
+          "section_reasoner": "vlm",
+          "section_reasoner_method": "vlm_toc_section_reasoning",
+          "section_reasoner_details": {
+            "method": "vlm",
+            "selected_count": 1,
+            "selected_ranks": [
+              22
+            ],
+            "overall_reason": "The metric asks for direct disclosure on loans outstanding qualifying for small business and community development programs. Among the titles, Community Reinvestment Act is the narrowest and most disclosure-bearing match to that lending activity, more specific than broader sections like Financial inclusion & well-being or Community commitment.",
+            "available_entry_count": 38,
+            "truncated_entry_count": 0,
+            "prompt_version": "v2_specific_disclosure"
+          },
+          "candidate_page_details": [
+            {
+              "page": 55,
+              "score": 0.150115,
+              "metric_score": 0.071309,
+              "section_score": 0.079056,
+              "section_rank": 22,
+              "section_title": "Community Reinvestment Act"
+            },
+            {
+              "page": 56,
+              "score": 0.137776,
+              "metric_score": 0.057192,
+              "section_score": 0.066407,
+              "section_rank": 22,
+              "section_title": "Community Reinvestment Act"
+            }
+          ],
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 55,
+              "score": 0.079056,
+              "excerpt": "community commitment our $100 billion community commitment in 2021, we announced a five-year commitment to provide $1…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 56,
+              "score": 0.066407,
+              "excerpt": "community reinvestment act the community reinvestment act (cra) requires financial institutions in the u.s. to help m…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-240a.4",
+          "topic": "Financial\nInclusion &\nCapacity\nBuilding",
+          "metric": "Number of participants in financial literacy\ninitiatives for unbanked, underbanked, or\nunderserved customers",
+          "gold_pages": [
+            64,
+            64,
+            65
+          ],
+          "candidate_sections": [
+            {
+              "rank": 24,
+              "title": "Financial education & well-being",
+              "section_number": "",
+              "page_label": "62",
+              "page_number": 62,
+              "pdf_page_start": 61,
+              "pdf_page_end": 64,
+              "level": 2,
+              "score": 0.95,
+              "selection_reason": "Most likely to contain the concrete disclosure on financial literacy initiative participation counts. The title directly matches financial education/well-being activities and is more disclosure-bearing for participant numbers than broader inclusion or community sections."
+            }
+          ],
+          "candidate_pages": [
+            62,
+            63
+          ],
+          "predicted_pages": [
+            62
+          ],
+          "locator_source": "toc",
+          "section_reasoner": "vlm",
+          "section_reasoner_method": "vlm_toc_section_reasoning",
+          "section_reasoner_details": {
+            "method": "vlm",
+            "selected_count": 1,
+            "selected_ranks": [
+              24
+            ],
+            "overall_reason": "Selected the narrowest section most directly tied to financial literacy initiatives and likely to report participant counts for underserved customers. Broader sections like Financial inclusion & well-being or Community commitment are less specific to the metric.",
+            "available_entry_count": 38,
+            "truncated_entry_count": 0,
+            "prompt_version": "v2_specific_disclosure"
+          },
+          "candidate_page_details": [
+            {
+              "page": 62,
+              "score": 0.170027,
+              "metric_score": 0.0768,
+              "section_score": 0.100429,
+              "section_rank": 24,
+              "section_title": "Financial education & well-being"
+            },
+            {
+              "page": 63,
+              "score": 0.146002,
+              "metric_score": 0.051917,
+              "section_score": 0.069024,
+              "section_rank": 24,
+              "section_title": "Financial education & well-being"
+            }
+          ],
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 62,
+              "score": 0.100429,
+              "excerpt": "financial education & well-being resources, tools & programs u.s. bank holistically supports the communities we serve…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 63,
+              "score": 0.069024,
+              "excerpt": "student scholarship the u.s. bank student scholarship is designed to promote financial wellness among students attend…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-410a.2",
+          "topic": "Incorporation\nof\nEnvironmental,\nSocial, and\nGovernance\nFactors in\nCredit Analysis",
+          "metric": "Description of approach to incorporation\nof environmental, social and governance\n(ESG) factors in credit analysis",
+          "gold_pages": [
+            21,
+            21,
+            41
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            76
+          ],
+          "predicted_pages": [
+            76
+          ],
+          "locator_source": "full_document_fallback",
+          "section_reasoner": "vlm",
+          "section_reasoner_method": "vlm_toc_section_reasoning",
+          "section_reasoner_details": {
+            "method": "vlm",
+            "selected_count": 0,
+            "selected_ranks": [],
+            "overall_reason": "No table-of-contents entry explicitly indicates disclosure about how ESG factors are incorporated into credit analysis. The closest candidates are broad framing or governance sections (e.g., 'Our commitment to ESG', 'Oversight & governance', 'Governance, risk discipline & information security', 'Ethical & responsible banking'), which are too generic and not clearly credit-analysis-specific. Per the rules, it is better to return no section than select a broad framing section without strong evidence of the targeted disclosure.",
+            "available_entry_count": 38,
+            "truncated_entry_count": 0,
+            "prompt_version": "v2_specific_disclosure"
+          },
+          "candidate_page_details": [],
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 76,
+              "score": 0.091096,
+              "excerpt": "mapping to sasb topic accounting metric code location data security (1) number of data breaches, (2) percentage invol…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      ],
+      "summary": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    {
+      "doc_id": "english::kering-sustainability-progress-report-2020-2023-7d06687606",
+      "cid": "kering_sustainability_progress_report_2020_2023_7d06687606",
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/english/kering_sustainability_progress_report_2020_2023_7d06687606.pdf",
+      "toc_entry_count": 0,
+      "toc_entries": [],
+      "toc_first_page": null,
+      "toc_last_page": null,
+      "metrics": [
+        {
+          "sid": "CG-AA-250a.1",
+          "topic": "Raw Materials\nSourcing",
+          "metric": "(1) List of priority raw materials; for each priority raw material: (2) environmental or social factor(s) most likely to threaten sourcing, (3) discussion on business risks or opportunities associated with environmental or social factors and (4) management strategy for addressing business risks and opportunities",
+          "gold_pages": [
+            8,
+            10
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            10
+          ],
+          "predicted_pages": [
+            10
+          ],
+          "locator_source": "full_document_fallback",
+          "section_reasoner": "vlm",
+          "section_reasoner_method": "vlm_toc_section_reasoning",
+          "section_reasoner_details": {
+            "method": "vlm",
+            "selected_count": 0,
+            "reason": "no_toc_entries"
+          },
+          "candidate_page_details": [],
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 10,
+              "score": 0.073019,
+              "excerpt": "10 care leading with high standards minimizing our entire footprint and ensuring best practices along the way, means …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 1,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666
+          }
+        },
+        {
+          "sid": "CG-AA-430a.2",
+          "topic": "Environmental Impacts in the Supply Chain",
+          "metric": "Percentage of (1) Tier 1 supplier facilities and (2) supplier facilities beyond Tier 1 that have completed the Sustainable Apparel Coalition’s Higg Facility Environmental Module (Higg FEM) assessment or an equivalent environmental data assessment",
+          "gold_pages": [
+            7,
+            7,
+            8,
+            9,
+            28
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            3
+          ],
+          "predicted_pages": [
+            3
+          ],
+          "locator_source": "full_document_fallback",
+          "section_reasoner": "vlm",
+          "section_reasoner_method": "vlm_toc_section_reasoning",
+          "section_reasoner_details": {
+            "method": "vlm",
+            "selected_count": 0,
+            "reason": "no_toc_entries"
+          },
+          "candidate_page_details": [],
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 3,
+              "score": 0.079417,
+              "excerpt": "3 care a strong governance 100 people dedicated to sustainability within the group board of directors executive commi…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-AA-430b.1",
+          "topic": "Labour Conditions in the Supply Chain",
+          "metric": "Percentage of (1) Tier 1 supplier facilities and (2) supplier facilities beyond Tier 1 that have been audited to a labour code of conduct, (3) percentage of total audits conducted by a third-party auditor",
+          "gold_pages": [
+            19
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            3
+          ],
+          "predicted_pages": [
+            3
+          ],
+          "locator_source": "full_document_fallback",
+          "section_reasoner": "vlm",
+          "section_reasoner_method": "vlm_toc_section_reasoning",
+          "section_reasoner_details": {
+            "method": "vlm",
+            "selected_count": 0,
+            "reason": "no_toc_entries"
+          },
+          "candidate_page_details": [],
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 3,
+              "score": 0.067819,
+              "excerpt": "3 care a strong governance 100 people dedicated to sustainability within the group board of directors executive commi…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-AA-440a.3",
+          "topic": "Raw Materials Sourcing",
+          "metric": "(1) List of priority raw materials; for each priority raw material: (2) environmental or social factor(s) most likely to threaten sourcing, (3) discussion on business risks or opportunities associated with environmental or social factors and (4) management strategy for addressing business risks and opportunities",
+          "gold_pages": [
+            7
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            10
+          ],
+          "predicted_pages": [
+            10
+          ],
+          "locator_source": "full_document_fallback",
+          "section_reasoner": "vlm",
+          "section_reasoner_method": "vlm_toc_section_reasoning",
+          "section_reasoner_details": {
+            "method": "vlm",
+            "selected_count": 0,
+            "reason": "no_toc_entries"
+          },
+          "candidate_page_details": [],
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 10,
+              "score": 0.073019,
+              "excerpt": "10 care leading with high standards minimizing our entire footprint and ensuring best practices along the way, means …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-AA-440a.4",
+          "topic": "Raw Materials Sourcing",
+          "metric": "(1) Amount of priority raw materials purchased, by material, and (2) amount of each priority raw material that is certified to a third-party environmental or social standard, by standard",
+          "gold_pages": [
+            7
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            10
+          ],
+          "predicted_pages": [
+            10
+          ],
+          "locator_source": "full_document_fallback",
+          "section_reasoner": "vlm",
+          "section_reasoner_method": "vlm_toc_section_reasoning",
+          "section_reasoner_details": {
+            "method": "vlm",
+            "selected_count": 0,
+            "reason": "no_toc_entries"
+          },
+          "candidate_page_details": [],
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 10,
+              "score": 0.059233,
+              "excerpt": "10 care leading with high standards minimizing our entire footprint and ensuring best practices along the way, means …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      ],
+      "summary": {
+        "precision": 0.2,
+        "recall": 0.1,
+        "f1": 0.13333333333333333
+      }
+    }
+  ]
+}

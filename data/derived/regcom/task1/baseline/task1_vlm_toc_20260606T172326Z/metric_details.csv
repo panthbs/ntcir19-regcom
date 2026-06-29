@@ -1,0 +1,29 @@
+run_id,created_at,split,language,pipeline_family,method_label,toc_locator_method,toc_extractor_method,toc_hierarchy_method,section_reasoner_method,candidate_expansion_method,fallback_method,verifier_method,model,verifier,doc_id,cid,pdf_path,toc_entry_count,sid,topic,metric,locator_source,gold_page_count,candidate_page_count,predicted_page_count,candidate_hit,candidate_full_recall,candidate_precision,candidate_recall,candidate_f1,final_hit,exact_final_hit,precision,recall,f1,final_precision,final_recall,final_f1,tp,fp,fn,error_stage,best_verifier_page,best_verifier_score,best_verifier_reason,selected_verifier_detail_count,candidate_section_count,candidate_section_titles_json,gold_pages_json,candidate_pages_json,predicted_pages_json
+task1_vlm_toc_20260606T172326Z,2026-06-06T17:23:26.453277+00:00,train,english,vlm_guided_toc_retrieval,vlm_toc_grounding__vlm_section_reasoning__heuristic_verifier,vlm,vlm,numeric_prefix,vlm_toc_section_reasoning,toc_section_text_overlap_neighbor_window,full_document_lexical_search,heuristic,gpt-5.4,heuristic,english::esg-report-2022-final-ada,esg-report-2022-final_ada,data/raw/regcom/ntcir19/task1/PDF/english/esg-report-2022-final_ada.pdf,38,FN-CB-230a.1,Data Security,"(1) Number of data breaches,
+(2) percentage that are personal data
+breaches, (3) number of account holders
+affected",toc,1,10,1,False,False,0.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0,1,1,candidate_miss,19,0.178952,heuristic lexical overlap,1,1,"[""Governance, risk discipline & information security""]",[76],"[19, 23, 18, 21, 20, 24, 22, 17, 25, 16]",[19]
+task1_vlm_toc_20260606T172326Z,2026-06-06T17:23:26.453277+00:00,train,english,vlm_guided_toc_retrieval,vlm_toc_grounding__vlm_section_reasoning__heuristic_verifier,vlm,vlm,numeric_prefix,vlm_toc_section_reasoning,toc_section_text_overlap_neighbor_window,full_document_lexical_search,heuristic,gpt-5.4,heuristic,english::esg-report-2022-final-ada,esg-report-2022-final_ada,data/raw/regcom/ntcir19/task1/PDF/english/esg-report-2022-final_ada.pdf,38,FN-CB-230a.2,Data Security,"Description of approach to identifying and
+addressing data security risks",toc,2,10,1,True,True,0.2,1.0,0.33333333333333337,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0,1,2,verifier_miss_after_candidate_hit,19,0.197018,heuristic lexical overlap,1,1,"[""Governance, risk discipline & information security""]","[22, 25]","[19, 23, 21, 20, 24, 18, 17, 22, 25, 16]",[19]
+task1_vlm_toc_20260606T172326Z,2026-06-06T17:23:26.453277+00:00,train,english,vlm_guided_toc_retrieval,vlm_toc_grounding__vlm_section_reasoning__heuristic_verifier,vlm,vlm,numeric_prefix,vlm_toc_section_reasoning,toc_section_text_overlap_neighbor_window,full_document_lexical_search,heuristic,gpt-5.4,heuristic,english::esg-report-2022-final-ada,esg-report-2022-final_ada,data/raw/regcom/ntcir19/task1/PDF/english/esg-report-2022-final_ada.pdf,38,FN-CB-240a.1,"Financial
+Inclusion &
+Capacity
+Building","(1) Number and (2) amount of loans
+outstanding that qualify for programmes
+designed to promote small business and
+community development",toc,2,8,1,False,False,0.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0,1,2,candidate_miss,54,0.113085,heuristic lexical overlap,1,1,"[""Community Reinvestment Act""]","[64, 65]","[57, 54, 55, 56, 58, 53, 59, 52]",[54]
+task1_vlm_toc_20260606T172326Z,2026-06-06T17:23:26.453277+00:00,train,english,vlm_guided_toc_retrieval,vlm_toc_grounding__vlm_section_reasoning__heuristic_verifier,vlm,vlm,numeric_prefix,vlm_toc_section_reasoning,toc_section_text_overlap_neighbor_window,full_document_lexical_search,heuristic,gpt-5.4,heuristic,english::esg-report-2022-final-ada,esg-report-2022-final_ada,data/raw/regcom/ntcir19/task1/PDF/english/esg-report-2022-final_ada.pdf,38,FN-CB-240a.4,"Financial
+Inclusion &
+Capacity
+Building","Number of participants in financial literacy
+initiatives for unbanked, underbanked, or
+underserved customers",toc,3,8,1,True,True,0.25,1.0,0.4,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0,1,2,verifier_miss_after_candidate_hit,62,0.100429,heuristic lexical overlap,1,1,"[""Financial education & well-being""]","[64, 64, 65]","[62, 63, 64, 61, 60, 65, 59, 66]",[62]
+task1_vlm_toc_20260606T172326Z,2026-06-06T17:23:26.453277+00:00,train,english,vlm_guided_toc_retrieval,vlm_toc_grounding__vlm_section_reasoning__heuristic_verifier,vlm,vlm,numeric_prefix,vlm_toc_section_reasoning,toc_section_text_overlap_neighbor_window,full_document_lexical_search,heuristic,gpt-5.4,heuristic,english::esg-report-2022-final-ada,esg-report-2022-final_ada,data/raw/regcom/ntcir19/task1/PDF/english/esg-report-2022-final_ada.pdf,38,FN-CB-410a.2,"Incorporation
+of
+Environmental,
+Social, and
+Governance
+Factors in
+Credit Analysis","Description of approach to incorporation
+of environmental, social and governance
+(ESG) factors in credit analysis",full_document_fallback,3,1,1,False,False,0.0,0.0,0.0,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0,1,2,candidate_miss,76,0.091096,heuristic lexical overlap,1,0,[],"[21, 21, 41]",[76],[76]

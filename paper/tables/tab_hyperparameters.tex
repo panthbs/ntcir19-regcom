@@ -1,0 +1,16 @@
+\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.28\linewidth}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Component & Setting \\
+\midrule
+Subtask 1 reference baseline & Keyword-based ToC localization, rule-based ToC row extraction, and section numbering used to recover hierarchy \\
+Subtask 1 VLM-guided variant & Keyword-based ToC localization checked or replaced by GPT-5.4; GPT-5.4 section selection; text-overlap page ordering; joint GPT-5.4 vision-based page verification \\
+Subtask 1 VLM-guided budget & 1 selected section, up to 12 nearby pages, up to 5 final evidence pages, and first 20 pages searched for ToC \\
+Subtask 1 reference ablations & Narrow: 1 section and 6 pages; Wide: 5 sections and 20 pages \\
+Subtask 2 classifier & Azure OpenAI GPT-5.4 deployment via OpenAI-compatible chat completions \\
+Subtask 2 page evidence & Text-only uses PyMuPDF page text with Azure Document Intelligence fallback \\
+Subtask 2 VLM variants & Text-only page evidence, whole-page image, and text plus whole-page image \\
+Subtask 2 decoding & Maximum 220 output tokens; structured label plus one-sentence rationale \\
+Stored responses & Separate stored outputs for VLM retrieval calls, Subtask 2 language-model calls, and Azure Document Intelligence page extraction \\
+\bottomrule
+\end{tabularx}

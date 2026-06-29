@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-06-06T14:02:36.606032+00:00",
+  "run_id": "task1_toc_20260606T131517Z",
+  "baseline_dir": "data/derived/regcom/task1/baseline/task1_toc_20260606T131517Z",
+  "run_dir": "data/runs/regcom/task1/task1_toc_20260606T131517Z",
+  "source_files": {
+    "macro_summary": "data/derived/regcom/task1/baseline/task1_toc_20260606T131517Z/macro_summary.csv",
+    "document_summary": "data/derived/regcom/task1/baseline/task1_toc_20260606T131517Z/document_summary.csv",
+    "metric_details": "data/derived/regcom/task1/baseline/task1_toc_20260606T131517Z/metric_details.csv",
+    "locator_profile": "data/derived/regcom/task1/baseline/task1_toc_20260606T131517Z/locator_profile.csv",
+    "error_breakdown": "data/derived/regcom/task1/baseline/task1_toc_20260606T131517Z/error_breakdown.csv",
+    "artifact_manifest": "data/derived/regcom/task1/baseline/task1_toc_20260606T131517Z/artifact_manifest.json",
+    "run_results": "data/runs/regcom/task1/task1_toc_20260606T131517Z/results.json",
+    "run_summary": "data/runs/regcom/task1/task1_toc_20260606T131517Z/summary.json",
+    "run_config": "data/runs/regcom/task1/task1_toc_20260606T131517Z/config.json",
+    "split_note": "data/derived/regcom/task1/split_audit/official_split_interpretation.md",
+    "profile_note": "data/derived/regcom/task1/data_profile/paper_takeaways.md"
+  },
+  "outputs": {
+    "paper_takeaways": "data/derived/regcom/task1/baseline/task1_toc_20260606T131517Z/paper_takeaways.md",
+    "metadata": "data/derived/regcom/task1/baseline/task1_toc_20260606T131517Z/notebook_reproducibility_metadata.json"
+  }
+}

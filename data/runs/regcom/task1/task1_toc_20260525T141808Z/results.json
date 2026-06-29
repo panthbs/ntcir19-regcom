@@ -1,0 +1,1593 @@
+{
+  "config": {
+    "run_id": "task1_toc_20260525T141808Z",
+    "created_at": "2026-05-25T14:18:08.036391+00:00",
+    "split": "train",
+    "language": "english",
+    "cids": [
+      "06-21_gb-_lvmh_rse2022"
+    ],
+    "limit_docs": 1,
+    "max_sections": 3,
+    "max_pages_per_section": 12,
+    "max_verified_pages": 5,
+    "verifier": "heuristic",
+    "model": "gpt-4.1-mini",
+    "page_dpi": 150
+  },
+  "summary": {
+    "run_id": "task1_toc_20260525T141808Z",
+    "split": "train",
+    "language": "english",
+    "documents": 1,
+    "metrics": 8,
+    "macro": {
+      "precision": 0.05,
+      "recall": 0.03571428571428571,
+      "f1": 0.041666666666666664
+    }
+  },
+  "documents": [
+    {
+      "doc_id": "english::06-21-gb-lvmh-rse2022",
+      "cid": "06-21_gb-_lvmh_rse2022",
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/english/06-21_gb-_lvmh_rse2022.pdf",
+      "toc_entry_count": 8,
+      "toc_entries": [
+        {
+          "rank": 0,
+          "title": "•",
+          "page_number": 3,
+          "pdf_page_start": 7,
+          "pdf_page_end": 7,
+          "level": 1
+        },
+        {
+          "rank": 3,
+          "title": "PAGE",
+          "page_number": 4,
+          "pdf_page_start": 8,
+          "pdf_page_end": 15,
+          "level": 4
+        },
+        {
+          "rank": 5,
+          "title": "PAGE",
+          "page_number": 12,
+          "pdf_page_start": 16,
+          "pdf_page_end": 19,
+          "level": 4
+        },
+        {
+          "rank": 7,
+          "title": "PAGE",
+          "page_number": 16,
+          "pdf_page_start": 20,
+          "pdf_page_end": 125,
+          "level": 4
+        },
+        {
+          "rank": 9,
+          "title": "PAGE",
+          "page_number": 122,
+          "pdf_page_start": 126,
+          "pdf_page_end": 126,
+          "level": 4
+        },
+        {
+          "rank": 11,
+          "title": "PAGE",
+          "page_number": 32,
+          "pdf_page_start": 36,
+          "pdf_page_end": 73,
+          "level": 3
+        },
+        {
+          "rank": 13,
+          "title": "PAGE",
+          "page_number": 70,
+          "pdf_page_start": 74,
+          "pdf_page_end": 111,
+          "level": 4
+        },
+        {
+          "rank": 15,
+          "title": "PAGE",
+          "page_number": 108,
+          "pdf_page_start": 112,
+          "pdf_page_end": 159,
+          "level": 4
+        }
+      ],
+      "metrics": [
+        {
+          "sid": "CG-AA-250a.1",
+          "topic": "Management of Chemicals in Products",
+          "metric": "Discussion of processes to maintain compliance with restricted substances regulations",
+          "gold_pages": [
+            81,
+            87,
+            89,
+            106
+          ],
+          "candidate_sections": [
+            {
+              "rank": 3,
+              "title": "PAGE",
+              "page_number": 4,
+              "pdf_page_start": 8,
+              "pdf_page_end": 15,
+              "level": 4,
+              "score": 0.006566
+            },
+            {
+              "rank": 5,
+              "title": "PAGE",
+              "page_number": 12,
+              "pdf_page_start": 16,
+              "pdf_page_end": 19,
+              "level": 4,
+              "score": 0.006566
+            },
+            {
+              "rank": 7,
+              "title": "PAGE",
+              "page_number": 16,
+              "pdf_page_start": 20,
+              "pdf_page_end": 125,
+              "level": 4,
+              "score": 0.006566
+            }
+          ],
+          "candidate_pages": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "predicted_pages": [
+            20,
+            23,
+            24,
+            25,
+            31
+          ],
+          "locator_source": "toc",
+          "verifier": "heuristic",
+          "verifier_details": [
+            {
+              "page": 31,
+              "score": 0.050479,
+              "excerpt": "26 • 27 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t organiza…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 25,
+              "score": 0.047215,
+              "excerpt": "art & culture corporate philanthropy the fondation louis vuitton providing access to culture for all an invitation to…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 23,
+              "score": 0.045643,
+              "excerpt": "18 • 19 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t 2021 lvm…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 24,
+              "score": 0.045629,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y performance driven by commitment: practical application the gro…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 20,
+              "score": 0.045622,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y group governance as the custodians of the group’s long-term vis…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 22,
+              "score": 0.044444,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y a pioneering commitment: key dates 2012 lvmh signs up to the fr…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 28,
+              "score": 0.044218,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y lvmh’s contribution to the sdgs the group supports the 17 susta…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 9,
+              "score": 0.041967,
+              "excerpt": "04 • 05 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t at lvmh,…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 13,
+              "score": 0.041392,
+              "excerpt": "08 • 09 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t “each of…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 10,
+              "score": 0.039337,
+              "excerpt": "“lvmh is transforming the luxury industry.” promoting diversity — black and latin american designers have been margin…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 11,
+              "score": 0.038641,
+              "excerpt": "(1) international federation of red-cross and red crescent societies. 06 • 07 lv m h 2 0 2 2 . s o c i a l a n d e n …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 29,
+              "score": 0.037919,
+              "excerpt": "24 • 25 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t \u0007major d…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 27,
+              "score": 0.03632,
+              "excerpt": "22 • 23 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t environm…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 30,
+              "score": 0.035253,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y social and environmental governance the group has chosen to mak…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 12,
+              "score": 0.035176,
+              "excerpt": "“lvmh is leading some very far-reaching changes.” preserving ancient and endangered forests — with the pack4good and …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 18,
+              "score": 0.034434,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y lvmh group businesses and key figures 1 wines & spirits moët & …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 26,
+              "score": 0.034414,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y overview of our targets social responsibility – 2025 csr roadma…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 15,
+              "score": 0.032359,
+              "excerpt": "10 • 11 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t “lvmh sh…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 21,
+              "score": 0.031296,
+              "excerpt": "16 • 17 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t bernard …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 14,
+              "score": 0.03066,
+              "excerpt": "o u r c o m m i t m e n t t o a r t a n d c u lt u r e “the lvmh prize has allowed me to help change fashion.” making…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 19,
+              "score": 0.029508,
+              "excerpt": "14 • 15 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t €79.2 bi…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 17,
+              "score": 0.026615,
+              "excerpt": "12 • 13 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t performa…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 16,
+              "score": 0.008966,
+              "excerpt": "bernard arnault, chairman and chief executive officer",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 8,
+              "score": 0.0,
+              "excerpt": "",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-AA-250a.2",
+          "topic": "Management of Chemicals in Products",
+          "metric": "Discussion of processes to assess and manage risks or hazards associated with chemicals in products",
+          "gold_pages": [
+            81,
+            82,
+            87,
+            106
+          ],
+          "candidate_sections": [
+            {
+              "rank": 3,
+              "title": "PAGE",
+              "page_number": 4,
+              "pdf_page_start": 8,
+              "pdf_page_end": 15,
+              "level": 4,
+              "score": 0.007303
+            },
+            {
+              "rank": 5,
+              "title": "PAGE",
+              "page_number": 12,
+              "pdf_page_start": 16,
+              "pdf_page_end": 19,
+              "level": 4,
+              "score": 0.007303
+            },
+            {
+              "rank": 7,
+              "title": "PAGE",
+              "page_number": 16,
+              "pdf_page_start": 20,
+              "pdf_page_end": 125,
+              "level": 4,
+              "score": 0.007303
+            }
+          ],
+          "candidate_pages": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "predicted_pages": [
+            13,
+            20,
+            25,
+            28,
+            31
+          ],
+          "locator_source": "toc",
+          "verifier": "heuristic",
+          "verifier_details": [
+            {
+              "page": 20,
+              "score": 0.046589,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y group governance as the custodians of the group’s long-term vis…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 13,
+              "score": 0.040723,
+              "excerpt": "08 • 09 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t “each of…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 25,
+              "score": 0.038041,
+              "excerpt": "art & culture corporate philanthropy the fondation louis vuitton providing access to culture for all an invitation to…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 28,
+              "score": 0.037271,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y lvmh’s contribution to the sdgs the group supports the 17 susta…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 31,
+              "score": 0.036877,
+              "excerpt": "26 • 27 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t organiza…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 26,
+              "score": 0.036647,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y overview of our targets social responsibility – 2025 csr roadma…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 11,
+              "score": 0.036501,
+              "excerpt": "(1) international federation of red-cross and red crescent societies. 06 • 07 lv m h 2 0 2 2 . s o c i a l a n d e n …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 10,
+              "score": 0.036431,
+              "excerpt": "“lvmh is transforming the luxury industry.” promoting diversity — black and latin american designers have been margin…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 24,
+              "score": 0.035812,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y performance driven by commitment: practical application the gro…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 9,
+              "score": 0.034262,
+              "excerpt": "04 • 05 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t at lvmh,…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 23,
+              "score": 0.033775,
+              "excerpt": "18 • 19 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t 2021 lvm…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 22,
+              "score": 0.033239,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y a pioneering commitment: key dates 2012 lvmh signs up to the fr…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 27,
+              "score": 0.031425,
+              "excerpt": "22 • 23 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t environm…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 18,
+              "score": 0.030302,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y lvmh group businesses and key figures 1 wines & spirits moët & …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 15,
+              "score": 0.030066,
+              "excerpt": "10 • 11 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t “lvmh sh…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 29,
+              "score": 0.029755,
+              "excerpt": "24 • 25 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t \u0007major d…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 30,
+              "score": 0.02934,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y social and environmental governance the group has chosen to mak…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 12,
+              "score": 0.026247,
+              "excerpt": "“lvmh is leading some very far-reaching changes.” preserving ancient and endangered forests — with the pack4good and …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 21,
+              "score": 0.024938,
+              "excerpt": "16 • 17 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t bernard …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 17,
+              "score": 0.023652,
+              "excerpt": "12 • 13 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t performa…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 19,
+              "score": 0.022159,
+              "excerpt": "14 • 15 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t €79.2 bi…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 16,
+              "score": 0.019549,
+              "excerpt": "bernard arnault, chairman and chief executive officer",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 14,
+              "score": 0.016903,
+              "excerpt": "o u r c o m m i t m e n t t o a r t a n d c u lt u r e “the lvmh prize has allowed me to help change fashion.” making…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 8,
+              "score": 0.0,
+              "excerpt": "",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-AA-430a.1",
+          "topic": "Environmental Impacts in the Supply Chain",
+          "metric": "Percentage of (1) Tier 1 supplier facilities and (2) supplier facilities beyond Tier 1 in compliance with wastewater discharge permits or contractual agreements",
+          "gold_pages": [
+            106
+          ],
+          "candidate_sections": [
+            {
+              "rank": 3,
+              "title": "PAGE",
+              "page_number": 4,
+              "pdf_page_start": 8,
+              "pdf_page_end": 15,
+              "level": 4,
+              "score": 0.00461
+            },
+            {
+              "rank": 5,
+              "title": "PAGE",
+              "page_number": 12,
+              "pdf_page_start": 16,
+              "pdf_page_end": 19,
+              "level": 4,
+              "score": 0.00461
+            },
+            {
+              "rank": 7,
+              "title": "PAGE",
+              "page_number": 16,
+              "pdf_page_start": 20,
+              "pdf_page_end": 125,
+              "level": 4,
+              "score": 0.00461
+            }
+          ],
+          "candidate_pages": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "predicted_pages": [
+            12,
+            13,
+            22,
+            28,
+            31
+          ],
+          "locator_source": "toc",
+          "verifier": "heuristic",
+          "verifier_details": [
+            {
+              "page": 31,
+              "score": 0.070344,
+              "excerpt": "26 • 27 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t organiza…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 22,
+              "score": 0.067169,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y a pioneering commitment: key dates 2012 lvmh signs up to the fr…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 13,
+              "score": 0.065231,
+              "excerpt": "08 • 09 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t “each of…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 28,
+              "score": 0.06347,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y lvmh’s contribution to the sdgs the group supports the 17 susta…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 12,
+              "score": 0.062837,
+              "excerpt": "“lvmh is leading some very far-reaching changes.” preserving ancient and endangered forests — with the pack4good and …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 23,
+              "score": 0.060225,
+              "excerpt": "18 • 19 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t 2021 lvm…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 11,
+              "score": 0.059091,
+              "excerpt": "(1) international federation of red-cross and red crescent societies. 06 • 07 lv m h 2 0 2 2 . s o c i a l a n d e n …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 9,
+              "score": 0.058051,
+              "excerpt": "04 • 05 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t at lvmh,…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 25,
+              "score": 0.057717,
+              "excerpt": "art & culture corporate philanthropy the fondation louis vuitton providing access to culture for all an invitation to…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 20,
+              "score": 0.056331,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y group governance as the custodians of the group’s long-term vis…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 15,
+              "score": 0.052053,
+              "excerpt": "10 • 11 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t “lvmh sh…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 24,
+              "score": 0.050436,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y performance driven by commitment: practical application the gro…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 27,
+              "score": 0.049913,
+              "excerpt": "22 • 23 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t environm…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 26,
+              "score": 0.048324,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y overview of our targets social responsibility – 2025 csr roadma…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 29,
+              "score": 0.046298,
+              "excerpt": "24 • 25 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t \u0007major d…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 30,
+              "score": 0.045523,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y social and environmental governance the group has chosen to mak…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 19,
+              "score": 0.040476,
+              "excerpt": "14 • 15 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t €79.2 bi…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 17,
+              "score": 0.037761,
+              "excerpt": "12 • 13 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t performa…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 21,
+              "score": 0.037055,
+              "excerpt": "16 • 17 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t bernard …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 10,
+              "score": 0.036951,
+              "excerpt": "“lvmh is transforming the luxury industry.” promoting diversity — black and latin american designers have been margin…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 14,
+              "score": 0.036819,
+              "excerpt": "o u r c o m m i t m e n t t o a r t a n d c u lt u r e “the lvmh prize has allowed me to help change fashion.” making…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 18,
+              "score": 0.034103,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y lvmh group businesses and key figures 1 wines & spirits moët & …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 16,
+              "score": 0.01413,
+              "excerpt": "bernard arnault, chairman and chief executive officer",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 8,
+              "score": 0.0,
+              "excerpt": "",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-AA-430b.1",
+          "topic": "Labour Conditions in the Supply Chain",
+          "metric": "Percentage of (1) Tier 1 supplier facilities and (2) supplier facilities beyond Tier 1 that have been audited to a labour code of conduct, (3) percentage of total audits conducted by a third-party auditor",
+          "gold_pages": [
+            79
+          ],
+          "candidate_sections": [
+            {
+              "rank": 3,
+              "title": "PAGE",
+              "page_number": 4,
+              "pdf_page_start": 8,
+              "pdf_page_end": 15,
+              "level": 4,
+              "score": 0.00461
+            },
+            {
+              "rank": 5,
+              "title": "PAGE",
+              "page_number": 12,
+              "pdf_page_start": 16,
+              "pdf_page_end": 19,
+              "level": 4,
+              "score": 0.00461
+            },
+            {
+              "rank": 7,
+              "title": "PAGE",
+              "page_number": 16,
+              "pdf_page_start": 20,
+              "pdf_page_end": 125,
+              "level": 4,
+              "score": 0.00461
+            }
+          ],
+          "candidate_pages": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "predicted_pages": [
+            10,
+            12,
+            13,
+            22,
+            23
+          ],
+          "locator_source": "toc",
+          "verifier": "heuristic",
+          "verifier_details": [
+            {
+              "page": 22,
+              "score": 0.061069,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y a pioneering commitment: key dates 2012 lvmh signs up to the fr…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 10,
+              "score": 0.058785,
+              "excerpt": "“lvmh is transforming the luxury industry.” promoting diversity — black and latin american designers have been margin…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 13,
+              "score": 0.058386,
+              "excerpt": "08 • 09 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t “each of…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 12,
+              "score": 0.057082,
+              "excerpt": "“lvmh is leading some very far-reaching changes.” preserving ancient and endangered forests — with the pack4good and …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 23,
+              "score": 0.05456,
+              "excerpt": "18 • 19 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t 2021 lvm…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 9,
+              "score": 0.052753,
+              "excerpt": "04 • 05 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t at lvmh,…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 28,
+              "score": 0.052,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y lvmh’s contribution to the sdgs the group supports the 17 susta…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 25,
+              "score": 0.049609,
+              "excerpt": "art & culture corporate philanthropy the fondation louis vuitton providing access to culture for all an invitation to…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 31,
+              "score": 0.049557,
+              "excerpt": "26 • 27 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t organiza…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 15,
+              "score": 0.04601,
+              "excerpt": "10 • 11 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t “lvmh sh…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 24,
+              "score": 0.04571,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y performance driven by commitment: practical application the gro…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 27,
+              "score": 0.044793,
+              "excerpt": "22 • 23 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t environm…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 26,
+              "score": 0.044098,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y overview of our targets social responsibility – 2025 csr roadma…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 20,
+              "score": 0.043683,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y group governance as the custodians of the group’s long-term vis…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 11,
+              "score": 0.042224,
+              "excerpt": "(1) international federation of red-cross and red crescent societies. 06 • 07 lv m h 2 0 2 2 . s o c i a l a n d e n …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 14,
+              "score": 0.041247,
+              "excerpt": "o u r c o m m i t m e n t t o a r t a n d c u lt u r e “the lvmh prize has allowed me to help change fashion.” making…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 21,
+              "score": 0.040286,
+              "excerpt": "16 • 17 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t bernard …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 29,
+              "score": 0.03828,
+              "excerpt": "24 • 25 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t \u0007major d…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 17,
+              "score": 0.037247,
+              "excerpt": "12 • 13 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t performa…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 30,
+              "score": 0.034679,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y social and environmental governance the group has chosen to mak…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 18,
+              "score": 0.033351,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y lvmh group businesses and key figures 1 wines & spirits moët & …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 19,
+              "score": 0.029652,
+              "excerpt": "14 • 15 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t €79.2 bi…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 16,
+              "score": 0.017663,
+              "excerpt": "bernard arnault, chairman and chief executive officer",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 8,
+              "score": 0.0,
+              "excerpt": "",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-AA-430b.2",
+          "topic": "Labour Conditions in the Supply Chain",
+          "metric": "(1) Priority non-conformance rate and (2) associated corrective action rate for suppliers' labour code of conduct audits",
+          "gold_pages": [
+            33
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            109,
+            35,
+            130,
+            108,
+            128
+          ],
+          "predicted_pages": [
+            35,
+            108,
+            109,
+            128,
+            130
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_details": [
+            {
+              "page": 109,
+              "score": 0.092415,
+              "excerpt": "104 • 105 “segregated” cashmere the sweater contains 100 g of certified cashmere, sourced from various certified farm…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 35,
+              "score": 0.085456,
+              "excerpt": "30 • 31 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t creating…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 130,
+              "score": 0.076961,
+              "excerpt": "first of these. the second is evaluating the most critical suppliers, which includes requiring them to complete the e…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 108,
+              "score": 0.076106,
+              "excerpt": "traceability case study – cashmere wool in a sweater lvmh takes various measures to provide the highest level of trac…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 128,
+              "score": 0.073242,
+              "excerpt": "lvmh sets a high bar for its suppliers and sub-contractors lvmh actively manages its purchases and its supplier relat…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-AA-430b.3",
+          "topic": "Labour Conditions in the Supply Chain",
+          "metric": "Description of the greatest (1) labour and (2) environmental, health and safety risks in the supply chain",
+          "gold_pages": [
+            33,
+            57,
+            89,
+            90,
+            101,
+            107,
+            109
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            50,
+            38,
+            109,
+            123,
+            151
+          ],
+          "predicted_pages": [
+            38,
+            50,
+            109,
+            123,
+            151
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_details": [
+            {
+              "page": 50,
+              "score": 0.101212,
+              "excerpt": "2. taking action to ensure the health, safety & well-being of our employees",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 38,
+              "score": 0.083214,
+              "excerpt": "2025 csr roadmap\b������������������������������������������������������������������������������������������36 1. indi…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 109,
+              "score": 0.081479,
+              "excerpt": "104 • 105 “segregated” cashmere the sweater contains 100 g of certified cashmere, sourced from various certified farm…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 123,
+              "score": 0.076471,
+              "excerpt": "118 • 119 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 151,
+              "score": 0.076471,
+              "excerpt": "146 • 147 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 1,
+            "fp": 4,
+            "fn": 6,
+            "precision": 0.2,
+            "recall": 0.14285714285714285,
+            "f1": 0.16666666666666666
+          }
+        },
+        {
+          "sid": "CG-AA-440a.3",
+          "topic": "Raw Materials Sourcing",
+          "metric": "(1) List of priority raw materials; for each priority raw material: (2) environmental or social factor(s) most likely to threaten sourcing, (3) discussion on business risks or opportunities associated with environmental or social factors and (4) management strategy for addressing business risks and opportunities",
+          "gold_pages": [
+            27,
+            79,
+            90,
+            108
+          ],
+          "candidate_sections": [
+            {
+              "rank": 3,
+              "title": "PAGE",
+              "page_number": 4,
+              "pdf_page_start": 8,
+              "pdf_page_end": 15,
+              "level": 4,
+              "score": 0.003421
+            },
+            {
+              "rank": 5,
+              "title": "PAGE",
+              "page_number": 12,
+              "pdf_page_start": 16,
+              "pdf_page_end": 19,
+              "level": 4,
+              "score": 0.003421
+            },
+            {
+              "rank": 7,
+              "title": "PAGE",
+              "page_number": 16,
+              "pdf_page_start": 20,
+              "pdf_page_end": 125,
+              "level": 4,
+              "score": 0.003421
+            }
+          ],
+          "candidate_pages": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "predicted_pages": [
+            9,
+            20,
+            25,
+            28,
+            31
+          ],
+          "locator_source": "toc",
+          "verifier": "heuristic",
+          "verifier_details": [
+            {
+              "page": 28,
+              "score": 0.10001,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y lvmh’s contribution to the sdgs the group supports the 17 susta…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 31,
+              "score": 0.080808,
+              "excerpt": "26 • 27 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t organiza…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 20,
+              "score": 0.080221,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y group governance as the custodians of the group’s long-term vis…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 9,
+              "score": 0.077951,
+              "excerpt": "04 • 05 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t at lvmh,…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 25,
+              "score": 0.075525,
+              "excerpt": "art & culture corporate philanthropy the fondation louis vuitton providing access to culture for all an invitation to…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 22,
+              "score": 0.074117,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y a pioneering commitment: key dates 2012 lvmh signs up to the fr…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 23,
+              "score": 0.073253,
+              "excerpt": "18 • 19 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t 2021 lvm…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 13,
+              "score": 0.068627,
+              "excerpt": "08 • 09 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t “each of…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 15,
+              "score": 0.067241,
+              "excerpt": "10 • 11 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t “lvmh sh…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 26,
+              "score": 0.066264,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y overview of our targets social responsibility – 2025 csr roadma…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 30,
+              "score": 0.066009,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y social and environmental governance the group has chosen to mak…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 24,
+              "score": 0.063697,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y performance driven by commitment: practical application the gro…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 11,
+              "score": 0.062825,
+              "excerpt": "(1) international federation of red-cross and red crescent societies. 06 • 07 lv m h 2 0 2 2 . s o c i a l a n d e n …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 27,
+              "score": 0.061444,
+              "excerpt": "22 • 23 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t environm…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 29,
+              "score": 0.059308,
+              "excerpt": "24 • 25 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t \u0007major d…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 19,
+              "score": 0.053416,
+              "excerpt": "14 • 15 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t €79.2 bi…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 12,
+              "score": 0.052104,
+              "excerpt": "“lvmh is leading some very far-reaching changes.” preserving ancient and endangered forests — with the pack4good and …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 21,
+              "score": 0.051493,
+              "excerpt": "16 • 17 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t bernard …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 18,
+              "score": 0.048866,
+              "excerpt": "m a k i n g a c o m m i t m e n t f o r s o c i e t y lvmh group businesses and key figures 1 wines & spirits moët & …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 17,
+              "score": 0.044374,
+              "excerpt": "12 • 13 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t performa…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 10,
+              "score": 0.043837,
+              "excerpt": "“lvmh is transforming the luxury industry.” promoting diversity — black and latin american designers have been margin…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 14,
+              "score": 0.033202,
+              "excerpt": "o u r c o m m i t m e n t t o a r t a n d c u lt u r e “the lvmh prize has allowed me to help change fashion.” making…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 16,
+              "score": 0.008298,
+              "excerpt": "bernard arnault, chairman and chief executive officer",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 8,
+              "score": 0.0,
+              "excerpt": "",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 4,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "CG-AA-440a.4",
+          "topic": "Raw Materials Sourcing",
+          "metric": "(1) Amount of priority raw materials purchased, by material, and (2) amount of each priority raw material that is certified to a third-party environmental or social standard, by standard",
+          "gold_pages": [
+            27,
+            79,
+            79,
+            89,
+            108,
+            109,
+            150,
+            153
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            85,
+            127,
+            7,
+            1,
+            109
+          ],
+          "predicted_pages": [
+            1,
+            7,
+            85,
+            109,
+            127
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_details": [
+            {
+              "page": 85,
+              "score": 0.098282,
+              "excerpt": "80 • 81 rec ycl ed and ce rtif ied new ra w m ater ials , bi oba sed , ra w m ate ria ls eff ici en t m ais on s’ f a…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 127,
+              "score": 0.095753,
+              "excerpt": "122 • 123 in finer detail sourcing policy\b...........................................................................…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 7,
+              "score": 0.087872,
+              "excerpt": "02 • 03 lv m h 2 0 2 2 . s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t meaningf…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 1,
+              "score": 0.075145,
+              "excerpt": "2 0 2 2 s o c i a l a n d e n v i r o n m e n t a l r e s p o n s i b i l i t y r e p o r t committed to positive imp…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 109,
+              "score": 0.074168,
+              "excerpt": "104 • 105 “segregated” cashmere the sweater contains 100 g of certified cashmere, sourced from various certified farm…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 1,
+            "fp": 4,
+            "fn": 6,
+            "precision": 0.2,
+            "recall": 0.14285714285714285,
+            "f1": 0.16666666666666666
+          }
+        }
+      ],
+      "summary": {
+        "precision": 0.05,
+        "recall": 0.03571428571428571,
+        "f1": 0.041666666666666664
+      }
+    }
+  ]
+}

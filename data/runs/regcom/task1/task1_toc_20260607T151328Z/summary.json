@@ -1,0 +1,12 @@
+{
+  "run_id": "task1_toc_20260607T151328Z",
+  "split": "test",
+  "language": "english",
+  "documents": 1,
+  "metrics": 15,
+  "macro": {
+    "precision": 0.06666666666666667,
+    "recall": 0.06904761904761904,
+    "f1": 0.06666666666666667
+  }
+}

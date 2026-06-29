@@ -1,0 +1,118 @@
+{
+  "run_id": "task1_subtask2_20260607T152218Z",
+  "split": "test",
+  "language": "english",
+  "languages": [
+    "english"
+  ],
+  "records": 231,
+  "documents": 4,
+  "macro": {
+    "precision": 0.29473304473304474,
+    "recall": 0.3100612461315385,
+    "f1": 0.29099774764902697
+  },
+  "weighted_f1": 0.3010511906636925,
+  "accuracy": 0.2987012987012987,
+  "page_text_sources": {
+    "manifest_excerpt": 231
+  },
+  "missing_page_text_records": 0,
+  "failed_predictions": 0,
+  "per_language": {
+    "english": {
+      "records": 231,
+      "documents": 4,
+      "macro": {
+        "precision": 0.29473304473304474,
+        "recall": 0.3100612461315385,
+        "f1": 0.29099774764902697
+      },
+      "weighted_f1": 0.3010511906636925,
+      "accuracy": 0.2987012987012987,
+      "per_label": {
+        "no": {
+          "precision": 0.38636363636363635,
+          "recall": 0.3469387755102041,
+          "f1": 0.3655913978494624,
+          "support": 98
+        },
+        "yes but not complete": {
+          "precision": 0.19480519480519481,
+          "recall": 0.36585365853658536,
+          "f1": 0.2542372881355932,
+          "support": 41
+        },
+        "yes": {
+          "precision": 0.30303030303030304,
+          "recall": 0.21739130434782608,
+          "f1": 0.25316455696202533,
+          "support": 92
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "no",
+          "yes but not complete",
+          "yes"
+        ],
+        "matrix": [
+          [
+            34,
+            34,
+            30
+          ],
+          [
+            10,
+            15,
+            16
+          ],
+          [
+            44,
+            28,
+            20
+          ]
+        ]
+      },
+      "label_distribution": {
+        "yes": 92,
+        "yes but not complete": 41,
+        "no": 98
+      },
+      "prediction_distribution": {
+        "no": 88,
+        "yes but not complete": 77,
+        "yes": 66
+      },
+      "page_text_sources": {
+        "manifest_excerpt": 231
+      },
+      "missing_page_text_records": 0,
+      "failed_predictions": 0
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "no",
+      "yes but not complete",
+      "yes"
+    ],
+    "matrix": [
+      [
+        34,
+        34,
+        30
+      ],
+      [
+        10,
+        15,
+        16
+      ],
+      [
+        44,
+        28,
+        20
+      ]
+    ]
+  }
+}

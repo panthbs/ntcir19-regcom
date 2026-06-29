@@ -1,0 +1,3343 @@
+{
+  "config": {
+    "run_id": "task1_vlm_toc_20260606T172528Z",
+    "created_at": "2026-06-06T17:25:28.874330+00:00",
+    "split": "train",
+    "language": "english",
+    "cids": [
+      "esg-report-2022-final_ada"
+    ],
+    "limit_docs": 1,
+    "pipeline_family": "vlm_guided_toc_retrieval",
+    "method_label": "vlm_toc_grounding__vlm_section_reasoning__heuristic_verifier",
+    "locator_method": "vlm",
+    "extractor_method": "vlm",
+    "hierarchy_method": "numeric_prefix",
+    "toc_locator_method": "vlm",
+    "toc_extractor_method": "vlm",
+    "toc_hierarchy_method": "numeric_prefix",
+    "section_reasoner_method": "vlm_toc_section_reasoning",
+    "candidate_expansion_method": "toc_section_text_overlap_neighbor_window",
+    "fallback_method": "full_document_lexical_search",
+    "max_sections": 1,
+    "max_pages_per_section": 2,
+    "max_verified_pages": 1,
+    "max_toc_search_pages": 20,
+    "document_loader_method": "fitz",
+    "section_reasoner": "vlm",
+    "page_reranker": "text_overlap",
+    "neighbor_page_range": 3,
+    "verifier": "heuristic",
+    "verifier_mode": "listwise_evidence",
+    "verifier_compare_top_k": 8,
+    "verifier_prompt_version": "v2_line_protocol",
+    "verifier_method": "heuristic",
+    "requested_model": "",
+    "model": "gpt-5.4",
+    "page_dpi": 150,
+    "vlm_provider": "azure_openai",
+    "vlm_endpoint_alias": "GPT_54_ENDPOINT",
+    "vlm_api_key_alias": "GPT_54_KEY",
+    "vlm_deployment": "gpt-5.4",
+    "verifier_provider": "local",
+    "verifier_endpoint_alias": "",
+    "verifier_api_key_alias": "",
+    "verifier_deployment": "",
+    "resolved_vlm_env": {
+      "provider": "azure_openai",
+      "endpoint_source": "GPT_54_ENDPOINT",
+      "api_key_source": "GPT_54_KEY",
+      "deployment_source": "GPT_54_DEPLOYMENT",
+      "endpoint_required": true,
+      "vlm_ready": true
+    }
+  },
+  "summary": {
+    "run_id": "task1_vlm_toc_20260606T172528Z",
+    "split": "train",
+    "language": "english",
+    "documents": 1,
+    "metrics": 5,
+    "macro": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "documents": [
+    {
+      "doc_id": "english::esg-report-2022-final-ada",
+      "cid": "esg-report-2022-final_ada",
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/english/esg-report-2022-final_ada.pdf",
+      "toc_entry_count": 38,
+      "toc_entries": [
+        {
+          "rank": 0,
+          "title": "INTRODUCTION",
+          "section_number": "",
+          "page_label": "3",
+          "page_number": 3,
+          "pdf_page_start": 2,
+          "pdf_page_end": 2,
+          "level": 1
+        },
+        {
+          "rank": 1,
+          "title": "Message from the CEO",
+          "section_number": "",
+          "page_label": "4",
+          "page_number": 4,
+          "pdf_page_start": 3,
+          "pdf_page_end": 3,
+          "level": 2
+        },
+        {
+          "rank": 2,
+          "title": "About this report",
+          "section_number": "",
+          "page_label": "5",
+          "page_number": 5,
+          "pdf_page_start": 4,
+          "pdf_page_end": 4,
+          "level": 2
+        },
+        {
+          "rank": 3,
+          "title": "About U.S. Bancorp",
+          "section_number": "",
+          "page_label": "6",
+          "page_number": 6,
+          "pdf_page_start": 5,
+          "pdf_page_end": 8,
+          "level": 2
+        },
+        {
+          "rank": 4,
+          "title": "Our commitment to ESG",
+          "section_number": "",
+          "page_label": "10",
+          "page_number": 10,
+          "pdf_page_start": 9,
+          "pdf_page_end": 10,
+          "level": 2
+        },
+        {
+          "rank": 5,
+          "title": "Oversight & governance",
+          "section_number": "",
+          "page_label": "12",
+          "page_number": 12,
+          "pdf_page_start": 11,
+          "pdf_page_end": 13,
+          "level": 2
+        },
+        {
+          "rank": 6,
+          "title": "Stakeholder engagement",
+          "section_number": "",
+          "page_label": "15",
+          "page_number": 15,
+          "pdf_page_start": 14,
+          "pdf_page_end": 17,
+          "level": 2
+        },
+        {
+          "rank": 7,
+          "title": "COMPANY: LEAD WITH CORE VALUES",
+          "section_number": "",
+          "page_label": "19",
+          "page_number": 19,
+          "pdf_page_start": 18,
+          "pdf_page_end": 18,
+          "level": 1
+        },
+        {
+          "rank": 8,
+          "title": "Governance, risk discipline & information security",
+          "section_number": "",
+          "page_label": "20",
+          "page_number": 20,
+          "pdf_page_start": 19,
+          "pdf_page_end": 24,
+          "level": 2
+        },
+        {
+          "rank": 9,
+          "title": "Ethical & responsible banking",
+          "section_number": "",
+          "page_label": "26",
+          "page_number": 26,
+          "pdf_page_start": 25,
+          "pdf_page_end": 27,
+          "level": 2
+        },
+        {
+          "rank": 10,
+          "title": "Talent, diversity & culture",
+          "section_number": "",
+          "page_label": "29",
+          "page_number": 29,
+          "pdf_page_start": 28,
+          "pdf_page_end": 36,
+          "level": 2
+        },
+        {
+          "rank": 11,
+          "title": "CLIENTS & PARTNERS: ENABLE A SUSTAINABLE FUTURE",
+          "section_number": "",
+          "page_label": "38",
+          "page_number": 38,
+          "pdf_page_start": 37,
+          "pdf_page_end": 37,
+          "level": 1
+        },
+        {
+          "rank": 12,
+          "title": "The environment",
+          "section_number": "",
+          "page_label": "39",
+          "page_number": 39,
+          "pdf_page_start": 38,
+          "pdf_page_end": 39,
+          "level": 2
+        },
+        {
+          "rank": 13,
+          "title": "Sustainable finance",
+          "section_number": "",
+          "page_label": "41",
+          "page_number": 41,
+          "pdf_page_start": 40,
+          "pdf_page_end": 40,
+          "level": 2
+        },
+        {
+          "rank": 14,
+          "title": "Client support for ESG & sustainable financing",
+          "section_number": "",
+          "page_label": "42",
+          "page_number": 42,
+          "pdf_page_start": 41,
+          "pdf_page_end": 41,
+          "level": 2
+        },
+        {
+          "rank": 15,
+          "title": "Affordable housing",
+          "section_number": "",
+          "page_label": "43",
+          "page_number": 43,
+          "pdf_page_start": 42,
+          "pdf_page_end": 42,
+          "level": 2
+        },
+        {
+          "rank": 16,
+          "title": "Diverse & LMI communities",
+          "section_number": "",
+          "page_label": "44",
+          "page_number": 44,
+          "pdf_page_start": 43,
+          "pdf_page_end": 45,
+          "level": 2
+        },
+        {
+          "rank": 17,
+          "title": "U.S. Bancorp Impact Finance",
+          "section_number": "",
+          "page_label": "47",
+          "page_number": 47,
+          "pdf_page_start": 46,
+          "pdf_page_end": 46,
+          "level": 2
+        },
+        {
+          "rank": 18,
+          "title": "Financial inclusion & well-being",
+          "section_number": "",
+          "page_label": "48",
+          "page_number": 48,
+          "pdf_page_start": 47,
+          "pdf_page_end": 49,
+          "level": 2
+        },
+        {
+          "rank": 19,
+          "title": "Supplier diversity",
+          "section_number": "",
+          "page_label": "51",
+          "page_number": 51,
+          "pdf_page_start": 50,
+          "pdf_page_end": 52,
+          "level": 2
+        },
+        {
+          "rank": 20,
+          "title": "COMMUNITIES: INCREASE EQUITY, ACCESS & ECONOMIC EMPOWERMENT",
+          "section_number": "",
+          "page_label": "54",
+          "page_number": 54,
+          "pdf_page_start": 53,
+          "pdf_page_end": 53,
+          "level": 1
+        },
+        {
+          "rank": 21,
+          "title": "Community commitment",
+          "section_number": "",
+          "page_label": "55",
+          "page_number": 55,
+          "pdf_page_start": 54,
+          "pdf_page_end": 54,
+          "level": 2
+        },
+        {
+          "rank": 22,
+          "title": "Community Reinvestment Act",
+          "section_number": "",
+          "page_label": "56",
+          "page_number": 56,
+          "pdf_page_start": 55,
+          "pdf_page_end": 56,
+          "level": 2
+        },
+        {
+          "rank": 23,
+          "title": "U.S. Bank Access Commitment™",
+          "section_number": "",
+          "page_label": "58",
+          "page_number": 58,
+          "pdf_page_start": 57,
+          "pdf_page_end": 60,
+          "level": 2
+        },
+        {
+          "rank": 24,
+          "title": "Financial education & well-being",
+          "section_number": "",
+          "page_label": "62",
+          "page_number": 62,
+          "pdf_page_start": 61,
+          "pdf_page_end": 64,
+          "level": 2
+        },
+        {
+          "rank": 25,
+          "title": "U.S. Bank Foundation & Community Affairs",
+          "section_number": "",
+          "page_label": "66",
+          "page_number": 66,
+          "pdf_page_start": 65,
+          "pdf_page_end": 67,
+          "level": 2
+        },
+        {
+          "rank": 26,
+          "title": "APPENDIX",
+          "section_number": "",
+          "page_label": "69",
+          "page_number": 69,
+          "pdf_page_start": 68,
+          "pdf_page_end": 68,
+          "level": 1
+        },
+        {
+          "rank": 27,
+          "title": "Forward-looking statements",
+          "section_number": "",
+          "page_label": "70",
+          "page_number": 70,
+          "pdf_page_start": 69,
+          "pdf_page_end": 69,
+          "level": 2
+        },
+        {
+          "rank": 28,
+          "title": "Employee data",
+          "section_number": "",
+          "page_label": "71",
+          "page_number": 71,
+          "pdf_page_start": 70,
+          "pdf_page_end": 73,
+          "level": 2
+        },
+        {
+          "rank": 29,
+          "title": "UNSDG alignment",
+          "section_number": "",
+          "page_label": "75",
+          "page_number": 75,
+          "pdf_page_start": 74,
+          "pdf_page_end": 74,
+          "level": 2
+        },
+        {
+          "rank": 30,
+          "title": "Mapping to SASB",
+          "section_number": "",
+          "page_label": "76",
+          "page_number": 76,
+          "pdf_page_start": 75,
+          "pdf_page_end": 76,
+          "level": 2
+        },
+        {
+          "rank": 31,
+          "title": "Mapping to GRI",
+          "section_number": "",
+          "page_label": "78",
+          "page_number": 78,
+          "pdf_page_start": 77,
+          "pdf_page_end": 77,
+          "level": 2
+        },
+        {
+          "rank": 34,
+          "title": "Message from the CEO",
+          "section_number": "",
+          "page_label": "4",
+          "page_number": 4,
+          "pdf_page_start": 3,
+          "pdf_page_end": 3,
+          "level": 2
+        },
+        {
+          "rank": 35,
+          "title": "About this report",
+          "section_number": "",
+          "page_label": "5",
+          "page_number": 5,
+          "pdf_page_start": 4,
+          "pdf_page_end": 4,
+          "level": 2
+        },
+        {
+          "rank": 36,
+          "title": "About U.S. Bancorp",
+          "section_number": "",
+          "page_label": "6",
+          "page_number": 6,
+          "pdf_page_start": 5,
+          "pdf_page_end": 8,
+          "level": 2
+        },
+        {
+          "rank": 37,
+          "title": "Our commitment to ESG",
+          "section_number": "",
+          "page_label": "10",
+          "page_number": 10,
+          "pdf_page_start": 9,
+          "pdf_page_end": 10,
+          "level": 2
+        },
+        {
+          "rank": 38,
+          "title": "Oversight & governance",
+          "section_number": "",
+          "page_label": "12",
+          "page_number": 12,
+          "pdf_page_start": 11,
+          "pdf_page_end": 13,
+          "level": 2
+        },
+        {
+          "rank": 39,
+          "title": "Stakeholder engagement",
+          "section_number": "",
+          "page_label": "15",
+          "page_number": 15,
+          "pdf_page_start": 14,
+          "pdf_page_end": 81,
+          "level": 2
+        }
+      ],
+      "toc_first_page": 2,
+      "toc_last_page": 3,
+      "metrics": [
+        {
+          "sid": "FN-CB-230a.1",
+          "topic": "Data Security",
+          "metric": "(1) Number of data breaches,\n(2) percentage that are personal data\nbreaches, (3) number of account holders\naffected",
+          "gold_pages": [
+            76
+          ],
+          "candidate_sections": [
+            {
+              "rank": 30,
+              "title": "Mapping to SASB",
+              "section_number": "",
+              "page_label": "76",
+              "page_number": 76,
+              "pdf_page_start": 75,
+              "pdf_page_end": 76,
+              "level": 2,
+              "selection_source": "sasb_mapping_mirror",
+              "selection_reason": "SASB mapping mirror matched metric code FN-CB-230a.1",
+              "score": 0.92
+            },
+            {
+              "rank": 8,
+              "title": "Governance, risk discipline & information security",
+              "section_number": "",
+              "page_label": "20",
+              "page_number": 20,
+              "pdf_page_start": 19,
+              "pdf_page_end": 24,
+              "level": 2,
+              "score": 0.82,
+              "selection_reason": "Most directly aligned section for data security disclosures; 'information security' is the clearest title likely to contain breach counts, personal data breach details, or affected account-holder metrics.",
+              "selection_source": "vlm"
+            },
+            {
+              "rank": 31,
+              "title": "Mapping to GRI",
+              "section_number": "",
+              "page_label": "78",
+              "page_number": 78,
+              "pdf_page_start": 77,
+              "pdf_page_end": 77,
+              "level": 2,
+              "selection_source": "toc_neighbor",
+              "selection_reason": "nearby section neighbor from rank 30 within 1 pages",
+              "score": 0.114497
+            },
+            {
+              "rank": 29,
+              "title": "UNSDG alignment",
+              "section_number": "",
+              "page_label": "75",
+              "page_number": 75,
+              "pdf_page_start": 74,
+              "pdf_page_end": 74,
+              "level": 2,
+              "selection_source": "toc_neighbor",
+              "selection_reason": "nearby section neighbor from rank 30 within 1 pages",
+              "score": 0.102461
+            }
+          ],
+          "candidate_pages": [
+            76,
+            77,
+            19,
+            23,
+            75,
+            18,
+            21,
+            20,
+            73,
+            78,
+            74,
+            72,
+            24,
+            22,
+            79,
+            17,
+            25,
+            16,
+            71,
+            80
+          ],
+          "predicted_pages": [
+            19
+          ],
+          "locator_source": "toc",
+          "section_reasoner": "vlm",
+          "section_reasoner_method": "vlm_toc_section_reasoning",
+          "section_reasoner_details": {
+            "method": "vlm",
+            "selected_count": 4,
+            "selected_ranks": [
+              30,
+              8,
+              31,
+              29
+            ],
+            "overall_reason": "The metric targets concrete data breach disclosure. Among the titles, 'Governance, risk discipline & information security' is the only section explicitly focused on information security and is therefore the most likely place for direct incident reporting. Generic governance, ESG, or mapping sections are less likely to contain the actual quantitative disclosure.",
+            "available_entry_count": 38,
+            "truncated_entry_count": 0,
+            "prompt_version": "v2_specific_disclosure",
+            "augmentation_notes": [
+              {
+                "rank": 8,
+                "title": "Governance, risk discipline & information security",
+                "source": "vlm",
+                "reason": "Most directly aligned section for data security disclosures; 'information security' is the clearest title likely to contain breach counts, personal data breach details, or affected account-holder metrics.",
+                "score": 0.82
+              },
+              {
+                "rank": 30,
+                "title": "Mapping to SASB",
+                "source": "sasb_mapping_mirror",
+                "reason": "SASB mapping mirror matched metric code FN-CB-230a.1",
+                "score": 0.92
+              },
+              {
+                "rank": 29,
+                "title": "UNSDG alignment",
+                "source": "toc_neighbor",
+                "reason": "nearby section neighbor from rank 30 within 1 pages",
+                "score": 0.102461
+              },
+              {
+                "rank": 31,
+                "title": "Mapping to GRI",
+                "source": "toc_neighbor",
+                "reason": "nearby section neighbor from rank 30 within 1 pages",
+                "score": 0.114497
+              }
+            ]
+          },
+          "candidate_page_details": [
+            {
+              "page": 76,
+              "score": 0.168662,
+              "metric_score": 0.081491,
+              "section_score": 0.094771,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 75,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 77,
+              "score": 0.132368,
+              "metric_score": 0.040903,
+              "section_score": 0.055123,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 76,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 19,
+              "score": 0.153728,
+              "metric_score": 0.041523,
+              "section_score": 0.178952,
+              "section_rank": 8,
+              "section_title": "Governance, risk discipline & information security",
+              "candidate_source": "neighbor_window",
+              "seed_page": 22,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 23,
+              "score": 0.115215,
+              "metric_score": 0.029501,
+              "section_score": 0.056156,
+              "section_rank": 8,
+              "section_title": "Governance, risk discipline & information security",
+              "candidate_source": "neighbor_window",
+              "seed_page": 22,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 75,
+              "score": 0.114997,
+              "metric_score": 0.025084,
+              "section_score": 0.026771,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 76,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 18,
+              "score": 0.114947,
+              "metric_score": 0.029355,
+              "section_score": 0.055464,
+              "section_rank": 8,
+              "section_title": "Governance, risk discipline & information security",
+              "candidate_source": "neighbor_window",
+              "seed_page": 19,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 21,
+              "score": 0.113253,
+              "metric_score": 0.027875,
+              "section_score": 0.052536,
+              "section_rank": 8,
+              "section_title": "Governance, risk discipline & information security",
+              "candidate_source": "neighbor_window",
+              "seed_page": 22,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 20,
+              "score": 0.113127,
+              "metric_score": 0.026451,
+              "section_score": 0.055735,
+              "section_rank": 8,
+              "section_title": "Governance, risk discipline & information security",
+              "candidate_source": "neighbor_window",
+              "seed_page": 19,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 73,
+              "score": 0.119749,
+              "metric_score": 0.030558,
+              "section_score": 0.031545,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 75,
+              "distance_from_seed": 2,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.025
+            },
+            {
+              "page": 78,
+              "score": 0.119692,
+              "metric_score": 0.028609,
+              "section_score": 0.036383,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 76,
+              "distance_from_seed": 2,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.025
+            },
+            {
+              "page": 74,
+              "score": 0.105403,
+              "metric_score": 0.014666,
+              "section_score": 0.015482,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 75,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 72,
+              "score": 0.128862,
+              "metric_score": 0.040561,
+              "section_score": 0.041992,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 75,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 24,
+              "score": 0.113176,
+              "metric_score": 0.027631,
+              "section_score": 0.052864,
+              "section_rank": 8,
+              "section_title": "Governance, risk discipline & information security",
+              "candidate_source": "neighbor_window",
+              "seed_page": 22,
+              "distance_from_seed": 2,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.025
+            },
+            {
+              "page": 22,
+              "score": 0.12207,
+              "metric_score": 0.035086,
+              "section_score": 0.069054,
+              "section_rank": 8,
+              "section_title": "Governance, risk discipline & information security",
+              "candidate_source": "neighbor_window",
+              "seed_page": 19,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 79,
+              "score": 0.120816,
+              "metric_score": 0.029288,
+              "section_score": 0.039115,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 76,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 17,
+              "score": 0.105996,
+              "metric_score": 0.021824,
+              "section_score": 0.03924,
+              "section_rank": 8,
+              "section_title": "Governance, risk discipline & information security",
+              "candidate_source": "neighbor_window",
+              "seed_page": 19,
+              "distance_from_seed": 2,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.025
+            },
+            {
+              "page": 25,
+              "score": 0.113112,
+              "metric_score": 0.027774,
+              "section_score": 0.052236,
+              "section_rank": 8,
+              "section_title": "Governance, risk discipline & information security",
+              "candidate_source": "neighbor_window",
+              "seed_page": 22,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 16,
+              "score": 0.107367,
+              "metric_score": 0.024426,
+              "section_score": 0.037961,
+              "section_rank": 8,
+              "section_title": "Governance, risk discipline & information security",
+              "candidate_source": "neighbor_window",
+              "seed_page": 19,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 71,
+              "score": 0.035694,
+              "metric_score": 0.028447,
+              "section_score": 0.027829,
+              "section_rank": 29,
+              "section_title": "UNSDG alignment",
+              "candidate_source": "neighbor_window",
+              "seed_page": 74,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 80,
+              "score": 0.033899,
+              "metric_score": 0.02142,
+              "section_score": 0.034106,
+              "section_rank": 31,
+              "section_title": "Mapping to GRI",
+              "candidate_source": "neighbor_window",
+              "seed_page": 77,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            }
+          ],
+          "verifier": "heuristic",
+          "verifier_mode": "listwise_evidence",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 19,
+              "score": 0.163317,
+              "excerpt": "company: lead with core values in this section governance, risk discipline & information security 20 ethical & respon…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 76,
+              "score": 0.12163,
+              "excerpt": "mapping to sasb topic accounting metric code location data security (1) number of data breaches, (2) percentage invol…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 22,
+              "score": 0.078464,
+              "excerpt": "enterprise data protection & privacy program our enterprise data protection and privacy (edpp) program is maintained …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 77,
+              "score": 0.068557,
+              "excerpt": "topic accounting metric code location business ethics total amount of monetary losses as a result of legal proceeding…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 79,
+              "score": 0.066939,
+              "excerpt": "gri standard number disclosure location 2-14 role of the highest governance body in sustainability reporting esg repo…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 78,
+              "score": 0.064131,
+              "excerpt": "mapping to gri gri standard number disclosure location the organization and its reporting practices 2021 2-1 organiza…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 23,
+              "score": 0.06282,
+              "excerpt": "governance, risk discipline & information security regulatory landscape in addition to federal initiatives currently …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 24,
+              "score": 0.060725,
+              "excerpt": "cybersecurity risk u.s. bancorp has demonstrated a commitment to ensuring cybersecurity is infused from the top of th…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 18,
+              "score": 0.059352,
+              "excerpt": "political engagement & public policy we believe that participation in the political and public policy process is an i…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 21,
+              "score": 0.058792,
+              "excerpt": "environment & social risk policy at u.s. bancorp, we actively participate in thoughtful and respectful discussions on…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 20,
+              "score": 0.058495,
+              "excerpt": "governance, risk discipline & information security the board has a primary responsibility to provide effective govern…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 25,
+              "score": 0.05828,
+              "excerpt": "information security governance the information security governance program addresses threats through formal reviews …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 75,
+              "score": 0.057374,
+              "excerpt": "unsdg alignment united nations sustainable development goals the sustainable development goals (sdgs) are a universal…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 80,
+              "score": 0.050828,
+              "excerpt": "gri standard number disclosure location material topics 2021 3-1 process to determine material topics esg report page…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 72,
+              "score": 0.048158,
+              "excerpt": "employee data voluntary attrition1 by gender 60+40+d global 2022 3 61+39+d global 2021 3 62+38+d u.s. 2021 2 61+39+d …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 17,
+              "score": 0.042988,
+              "excerpt": "stakeholder engagement needs and topics current engagement methods shareholders • financial performance and strategy …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 16,
+              "score": 0.040909,
+              "excerpt": "stakeholder engagement stakeholder engagement needs and topics current engagement methods communities/ nongovernmenta…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 73,
+              "score": 0.036534,
+              "excerpt": "all employees by race1 new employees by race1 voluntary attrition2 by race1 u.s. 2021 u.s. 2022 total 14,948 100% 15,…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 71,
+              "score": 0.033164,
+              "excerpt": "employee data all employees by gender new employee hires by gender 57+43+d global 2022 2 57+43+d global 2021 2 total …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 74,
+              "score": 0.018109,
+              "excerpt": "2022 eeo-1 data1 american indian or alaska native asian black or african american hispanic or latino native hawaiian …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-230a.2",
+          "topic": "Data Security",
+          "metric": "Description of approach to identifying and\naddressing data security risks",
+          "gold_pages": [
+            22,
+            25
+          ],
+          "candidate_sections": [
+            {
+              "rank": 8,
+              "title": "Governance, risk discipline & information security",
+              "section_number": "",
+              "page_label": "20",
+              "page_number": 20,
+              "pdf_page_start": 19,
+              "pdf_page_end": 24,
+              "level": 2,
+              "score": 0.97,
+              "selection_reason": "This is the only section explicitly focused on information security, making it the most likely place to disclose the company’s approach to identifying and addressing data security risks.",
+              "selection_source": "vlm"
+            },
+            {
+              "rank": 30,
+              "title": "Mapping to SASB",
+              "section_number": "",
+              "page_label": "76",
+              "page_number": 76,
+              "pdf_page_start": 75,
+              "pdf_page_end": 76,
+              "level": 2,
+              "selection_source": "sasb_mapping_mirror",
+              "selection_reason": "SASB mapping mirror matched metric code FN-CB-230a.2",
+              "score": 0.92
+            },
+            {
+              "rank": 31,
+              "title": "Mapping to GRI",
+              "section_number": "",
+              "page_label": "78",
+              "page_number": 78,
+              "pdf_page_start": 77,
+              "pdf_page_end": 77,
+              "level": 2,
+              "selection_source": "toc_neighbor",
+              "selection_reason": "nearby section neighbor from rank 30 within 1 pages",
+              "score": 0.115106
+            },
+            {
+              "rank": 29,
+              "title": "UNSDG alignment",
+              "section_number": "",
+              "page_label": "75",
+              "page_number": 75,
+              "pdf_page_start": 74,
+              "pdf_page_end": 74,
+              "level": 2,
+              "selection_source": "toc_neighbor",
+              "selection_reason": "nearby section neighbor from rank 30 within 1 pages",
+              "score": 0.101131
+            }
+          ],
+          "candidate_pages": [
+            19,
+            76,
+            23,
+            21,
+            20,
+            77,
+            24,
+            18,
+            17,
+            22,
+            75,
+            25,
+            74,
+            78,
+            79,
+            73,
+            16,
+            72,
+            80,
+            71
+          ],
+          "predicted_pages": [
+            19
+          ],
+          "locator_source": "toc",
+          "section_reasoner": "vlm",
+          "section_reasoner_method": "vlm_toc_section_reasoning",
+          "section_reasoner_details": {
+            "method": "vlm",
+            "selected_count": 4,
+            "selected_ranks": [
+              8,
+              30,
+              31,
+              29
+            ],
+            "overall_reason": "Selected the most disclosure-bearing, metric-specific section. Other candidates are generic governance or ESG framing sections and are less likely to contain direct data security risk management disclosure.",
+            "available_entry_count": 38,
+            "truncated_entry_count": 0,
+            "prompt_version": "v2_specific_disclosure",
+            "augmentation_notes": [
+              {
+                "rank": 8,
+                "title": "Governance, risk discipline & information security",
+                "source": "vlm",
+                "reason": "This is the only section explicitly focused on information security, making it the most likely place to disclose the company’s approach to identifying and addressing data security risks.",
+                "score": 0.97
+              },
+              {
+                "rank": 30,
+                "title": "Mapping to SASB",
+                "source": "sasb_mapping_mirror",
+                "reason": "SASB mapping mirror matched metric code FN-CB-230a.2",
+                "score": 0.92
+              },
+              {
+                "rank": 29,
+                "title": "UNSDG alignment",
+                "source": "toc_neighbor",
+                "reason": "nearby section neighbor from rank 30 within 1 pages",
+                "score": 0.101131
+              },
+              {
+                "rank": 31,
+                "title": "Mapping to GRI",
+                "source": "toc_neighbor",
+                "reason": "nearby section neighbor from rank 30 within 1 pages",
+                "score": 0.115106
+              }
+            ]
+          },
+          "candidate_page_details": [
+            {
+              "page": 19,
+              "score": 0.181764,
+              "metric_score": 0.05463,
+              "section_score": 0.197018,
+              "section_rank": 8,
+              "section_title": "Governance, risk discipline & information security",
+              "candidate_source": "neighbor_window",
+              "seed_page": 22,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 76,
+              "score": 0.148441,
+              "metric_score": 0.059188,
+              "section_score": 0.071875,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 75,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 23,
+              "score": 0.133428,
+              "metric_score": 0.033532,
+              "section_score": 0.058531,
+              "section_rank": 8,
+              "section_title": "Governance, risk discipline & information security",
+              "candidate_source": "neighbor_window",
+              "seed_page": 22,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 21,
+              "score": 0.129096,
+              "metric_score": 0.029269,
+              "section_score": 0.052286,
+              "section_rank": 8,
+              "section_title": "Governance, risk discipline & information security",
+              "candidate_source": "neighbor_window",
+              "seed_page": 22,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 20,
+              "score": 0.128448,
+              "metric_score": 0.02713,
+              "section_score": 0.055254,
+              "section_rank": 8,
+              "section_title": "Governance, risk discipline & information security",
+              "candidate_source": "neighbor_window",
+              "seed_page": 19,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 77,
+              "score": 0.122754,
+              "metric_score": 0.030359,
+              "section_score": 0.044081,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 76,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 24,
+              "score": 0.131735,
+              "metric_score": 0.032017,
+              "section_score": 0.055699,
+              "section_rank": 8,
+              "section_title": "Governance, risk discipline & information security",
+              "candidate_source": "neighbor_window",
+              "seed_page": 22,
+              "distance_from_seed": 2,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.025
+            },
+            {
+              "page": 18,
+              "score": 0.118278,
+              "metric_score": 0.016905,
+              "section_score": 0.04116,
+              "section_rank": 8,
+              "section_title": "Governance, risk discipline & information security",
+              "candidate_source": "neighbor_window",
+              "seed_page": 19,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 17,
+              "score": 0.121991,
+              "metric_score": 0.023494,
+              "section_score": 0.03888,
+              "section_rank": 8,
+              "section_title": "Governance, risk discipline & information security",
+              "candidate_source": "neighbor_window",
+              "seed_page": 19,
+              "distance_from_seed": 2,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.025
+            },
+            {
+              "page": 22,
+              "score": 0.134467,
+              "metric_score": 0.032756,
+              "section_score": 0.064705,
+              "section_rank": 8,
+              "section_title": "Governance, risk discipline & information security",
+              "candidate_source": "neighbor_window",
+              "seed_page": 19,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 75,
+              "score": 0.105952,
+              "metric_score": 0.015582,
+              "section_score": 0.015294,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 76,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 25,
+              "score": 0.128189,
+              "metric_score": 0.028303,
+              "section_score": 0.051168,
+              "section_rank": 8,
+              "section_title": "Governance, risk discipline & information security",
+              "candidate_source": "neighbor_window",
+              "seed_page": 22,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 74,
+              "score": 0.101887,
+              "metric_score": 0.011012,
+              "section_score": 0.010918,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 75,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 78,
+              "score": 0.113158,
+              "metric_score": 0.021706,
+              "section_score": 0.028196,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 76,
+              "distance_from_seed": 2,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.025
+            },
+            {
+              "page": 79,
+              "score": 0.118521,
+              "metric_score": 0.027072,
+              "section_score": 0.035695,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 76,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 73,
+              "score": 0.105978,
+              "metric_score": 0.01539,
+              "section_score": 0.015896,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 75,
+              "distance_from_seed": 2,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.025
+            },
+            {
+              "page": 16,
+              "score": 0.117006,
+              "metric_score": 0.018552,
+              "section_score": 0.03179,
+              "section_rank": 8,
+              "section_title": "Governance, risk discipline & information security",
+              "candidate_source": "neighbor_window",
+              "seed_page": 19,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 72,
+              "score": 0.110841,
+              "metric_score": 0.020728,
+              "section_score": 0.021469,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 75,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 80,
+              "score": 0.034872,
+              "metric_score": 0.022764,
+              "section_score": 0.034262,
+              "section_rank": 31,
+              "section_title": "Mapping to GRI",
+              "candidate_source": "neighbor_window",
+              "seed_page": 77,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 71,
+              "score": 0.025512,
+              "metric_score": 0.017215,
+              "section_score": 0.016835,
+              "section_rank": 29,
+              "section_title": "UNSDG alignment",
+              "candidate_source": "neighbor_window",
+              "seed_page": 74,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            }
+          ],
+          "verifier": "heuristic",
+          "verifier_mode": "listwise_evidence",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 19,
+              "score": 0.172423,
+              "excerpt": "company: lead with core values in this section governance, risk discipline & information security 20 ethical & respon…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 76,
+              "score": 0.095968,
+              "excerpt": "mapping to sasb topic accounting metric code location data security (1) number of data breaches, (2) percentage invol…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 22,
+              "score": 0.073067,
+              "excerpt": "enterprise data protection & privacy program our enterprise data protection and privacy (edpp) program is maintained …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 23,
+              "score": 0.063018,
+              "excerpt": "governance, risk discipline & information security regulatory landscape in addition to federal initiatives currently …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 24,
+              "score": 0.062635,
+              "excerpt": "cybersecurity risk u.s. bancorp has demonstrated a commitment to ensuring cybersecurity is infused from the top of th…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 79,
+              "score": 0.06144,
+              "excerpt": "gri standard number disclosure location 2-14 role of the highest governance body in sustainability reporting esg repo…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 21,
+              "score": 0.056501,
+              "excerpt": "environment & social risk policy at u.s. bancorp, we actively participate in thoughtful and respectful discussions on…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 20,
+              "score": 0.056275,
+              "excerpt": "governance, risk discipline & information security the board has a primary responsibility to provide effective govern…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 25,
+              "score": 0.055779,
+              "excerpt": "information security governance the information security governance program addresses threats through formal reviews …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 78,
+              "score": 0.054602,
+              "excerpt": "mapping to gri gri standard number disclosure location the organization and its reporting practices 2021 2-1 organiza…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 77,
+              "score": 0.054541,
+              "excerpt": "topic accounting metric code location business ethics total amount of monetary losses as a result of legal proceeding…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 80,
+              "score": 0.048428,
+              "excerpt": "gri standard number disclosure location material topics 2021 3-1 process to determine material topics esg report page…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 75,
+              "score": 0.046435,
+              "excerpt": "unsdg alignment united nations sustainable development goals the sustainable development goals (sdgs) are a universal…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 18,
+              "score": 0.044741,
+              "excerpt": "political engagement & public policy we believe that participation in the political and public policy process is an i…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 17,
+              "score": 0.041548,
+              "excerpt": "stakeholder engagement needs and topics current engagement methods shareholders • financial performance and strategy …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 16,
+              "score": 0.033621,
+              "excerpt": "stakeholder engagement stakeholder engagement needs and topics current engagement methods communities/ nongovernmenta…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 72,
+              "score": 0.027317,
+              "excerpt": "employee data voluntary attrition1 by gender 60+40+d global 2022 3 61+39+d global 2021 3 62+38+d u.s. 2021 2 61+39+d …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 73,
+              "score": 0.020387,
+              "excerpt": "all employees by race1 new employees by race1 voluntary attrition2 by race1 u.s. 2021 u.s. 2022 total 14,948 100% 15,…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 71,
+              "score": 0.020353,
+              "excerpt": "employee data all employees by gender new employee hires by gender 57+43+d global 2022 2 57+43+d global 2021 2 total …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 74,
+              "score": 0.01283,
+              "excerpt": "2022 eeo-1 data1 american indian or alaska native asian black or african american hispanic or latino native hawaiian …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-240a.1",
+          "topic": "Financial\nInclusion &\nCapacity\nBuilding",
+          "metric": "(1) Number and (2) amount of loans\noutstanding that qualify for programmes\ndesigned to promote small business and\ncommunity development",
+          "gold_pages": [
+            64,
+            65
+          ],
+          "candidate_sections": [
+            {
+              "rank": 30,
+              "title": "Mapping to SASB",
+              "section_number": "",
+              "page_label": "76",
+              "page_number": 76,
+              "pdf_page_start": 75,
+              "pdf_page_end": 76,
+              "level": 2,
+              "selection_source": "sasb_mapping_mirror",
+              "selection_reason": "SASB mapping mirror matched metric code FN-CB-240a.1",
+              "score": 0.92
+            },
+            {
+              "rank": 22,
+              "title": "Community Reinvestment Act",
+              "section_number": "",
+              "page_label": "56",
+              "page_number": 56,
+              "pdf_page_start": 55,
+              "pdf_page_end": 56,
+              "level": 2,
+              "score": 0.84,
+              "selection_reason": "Community Reinvestment Act is the most likely section to disclose concrete counts and dollar amounts of loans outstanding tied to small business and community development programs, since CRA reporting commonly covers community development and small business lending.",
+              "selection_source": "vlm"
+            },
+            {
+              "rank": 21,
+              "title": "Community commitment",
+              "section_number": "",
+              "page_label": "55",
+              "page_number": 55,
+              "pdf_page_start": 54,
+              "pdf_page_end": 54,
+              "level": 2,
+              "selection_source": "toc_neighbor",
+              "selection_reason": "nearby section neighbor from rank 22 within 1 pages",
+              "score": 0.143112
+            },
+            {
+              "rank": 31,
+              "title": "Mapping to GRI",
+              "section_number": "",
+              "page_label": "78",
+              "page_number": 78,
+              "pdf_page_start": 77,
+              "pdf_page_end": 77,
+              "level": 2,
+              "selection_source": "toc_neighbor",
+              "selection_reason": "nearby section neighbor from rank 30 within 1 pages",
+              "score": 0.139774
+            },
+            {
+              "rank": 23,
+              "title": "U.S. Bank Access Commitment™",
+              "section_number": "",
+              "page_label": "58",
+              "page_number": 58,
+              "pdf_page_start": 57,
+              "pdf_page_end": 60,
+              "level": 2,
+              "selection_source": "toc_neighbor",
+              "selection_reason": "nearby section neighbor from rank 22 within 1 pages",
+              "score": 0.118846
+            },
+            {
+              "rank": 29,
+              "title": "UNSDG alignment",
+              "section_number": "",
+              "page_label": "75",
+              "page_number": 75,
+              "pdf_page_start": 74,
+              "pdf_page_end": 74,
+              "level": 2,
+              "selection_source": "toc_neighbor",
+              "selection_reason": "nearby section neighbor from rank 30 within 1 pages",
+              "score": 0.108444
+            }
+          ],
+          "candidate_pages": [
+            76,
+            77,
+            57,
+            54,
+            55,
+            75,
+            56,
+            78,
+            58,
+            53,
+            59,
+            79,
+            52,
+            74,
+            73,
+            72,
+            61,
+            62,
+            60,
+            63,
+            80,
+            51,
+            71
+          ],
+          "predicted_pages": [
+            54
+          ],
+          "locator_source": "toc",
+          "section_reasoner": "vlm",
+          "section_reasoner_method": "vlm_toc_section_reasoning",
+          "section_reasoner_details": {
+            "method": "vlm",
+            "selected_count": 6,
+            "selected_ranks": [
+              30,
+              22,
+              21,
+              31,
+              23,
+              29
+            ],
+            "overall_reason": "The metric asks for direct disclosure on loans outstanding qualifying for small business and community development programs. Among the titles, Community Reinvestment Act is the narrowest and most disclosure-bearing match to that lending activity, more specific than broader sections like Financial inclusion & well-being or Community commitment.",
+            "available_entry_count": 38,
+            "truncated_entry_count": 0,
+            "prompt_version": "v2_specific_disclosure",
+            "augmentation_notes": [
+              {
+                "rank": 22,
+                "title": "Community Reinvestment Act",
+                "source": "vlm",
+                "reason": "Community Reinvestment Act is the most likely section to disclose concrete counts and dollar amounts of loans outstanding tied to small business and community development programs, since CRA reporting commonly covers community development and small business lending.",
+                "score": 0.84
+              },
+              {
+                "rank": 30,
+                "title": "Mapping to SASB",
+                "source": "sasb_mapping_mirror",
+                "reason": "SASB mapping mirror matched metric code FN-CB-240a.1",
+                "score": 0.92
+              },
+              {
+                "rank": 21,
+                "title": "Community commitment",
+                "source": "toc_neighbor",
+                "reason": "nearby section neighbor from rank 22 within 1 pages",
+                "score": 0.143112
+              },
+              {
+                "rank": 23,
+                "title": "U.S. Bank Access Commitment™",
+                "source": "toc_neighbor",
+                "reason": "nearby section neighbor from rank 22 within 1 pages",
+                "score": 0.118846
+              },
+              {
+                "rank": 29,
+                "title": "UNSDG alignment",
+                "source": "toc_neighbor",
+                "reason": "nearby section neighbor from rank 30 within 1 pages",
+                "score": 0.108444
+              },
+              {
+                "rank": 31,
+                "title": "Mapping to GRI",
+                "source": "toc_neighbor",
+                "reason": "nearby section neighbor from rank 30 within 1 pages",
+                "score": 0.139774
+              }
+            ]
+          },
+          "candidate_page_details": [
+            {
+              "page": 76,
+              "score": 0.211749,
+              "metric_score": 0.129821,
+              "section_score": 0.141462,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 75,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 77,
+              "score": 0.165912,
+              "metric_score": 0.078477,
+              "section_score": 0.091608,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 76,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 57,
+              "score": 0.163036,
+              "metric_score": 0.082926,
+              "section_score": 0.100539,
+              "section_rank": 22,
+              "section_title": "Community Reinvestment Act",
+              "candidate_source": "neighbor_window",
+              "seed_page": 56,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 54,
+              "score": 0.157153,
+              "metric_score": 0.069049,
+              "section_score": 0.113085,
+              "section_rank": 22,
+              "section_title": "Community Reinvestment Act",
+              "candidate_source": "neighbor_window",
+              "seed_page": 55,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 55,
+              "score": 0.150115,
+              "metric_score": 0.071309,
+              "section_score": 0.079056,
+              "section_rank": 22,
+              "section_title": "Community Reinvestment Act",
+              "candidate_source": "neighbor_window",
+              "seed_page": 56,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 75,
+              "score": 0.143224,
+              "metric_score": 0.056886,
+              "section_score": 0.056992,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 76,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 56,
+              "score": 0.137776,
+              "metric_score": 0.057192,
+              "section_score": 0.066407,
+              "section_rank": 22,
+              "section_title": "Community Reinvestment Act",
+              "candidate_source": "neighbor_window",
+              "seed_page": 55,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 78,
+              "score": 0.140618,
+              "metric_score": 0.052163,
+              "section_score": 0.058847,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 76,
+              "distance_from_seed": 2,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.025
+            },
+            {
+              "page": 58,
+              "score": 0.139592,
+              "metric_score": 0.060346,
+              "section_score": 0.06547,
+              "section_rank": 22,
+              "section_title": "Community Reinvestment Act",
+              "candidate_source": "neighbor_window",
+              "seed_page": 56,
+              "distance_from_seed": 2,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.025
+            },
+            {
+              "page": 53,
+              "score": 0.130283,
+              "metric_score": 0.049959,
+              "section_score": 0.05524,
+              "section_rank": 22,
+              "section_title": "Community Reinvestment Act",
+              "candidate_source": "neighbor_window",
+              "seed_page": 55,
+              "distance_from_seed": 2,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.025
+            },
+            {
+              "page": 59,
+              "score": 0.141123,
+              "metric_score": 0.061765,
+              "section_score": 0.067905,
+              "section_rank": 22,
+              "section_title": "Community Reinvestment Act",
+              "candidate_source": "neighbor_window",
+              "seed_page": 56,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 79,
+              "score": 0.136067,
+              "metric_score": 0.04674,
+              "section_score": 0.054744,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 76,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 52,
+              "score": 0.134015,
+              "metric_score": 0.054719,
+              "section_score": 0.057789,
+              "section_rank": 22,
+              "section_title": "Community Reinvestment Act",
+              "candidate_source": "neighbor_window",
+              "seed_page": 55,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 74,
+              "score": 0.108996,
+              "metric_score": 0.018794,
+              "section_score": 0.019118,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 75,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 73,
+              "score": 0.118813,
+              "metric_score": 0.02951,
+              "section_score": 0.030526,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 75,
+              "distance_from_seed": 2,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.025
+            },
+            {
+              "page": 72,
+              "score": 0.123369,
+              "metric_score": 0.034421,
+              "section_score": 0.03598,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 75,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 61,
+              "score": 0.066615,
+              "metric_score": 0.057403,
+              "section_score": 0.069675,
+              "section_rank": 23,
+              "section_title": "U.S. Bank Access Commitment™",
+              "candidate_source": "neighbor_window",
+              "seed_page": 60,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 62,
+              "score": 0.068975,
+              "metric_score": 0.061025,
+              "section_score": 0.069696,
+              "section_rank": 23,
+              "section_title": "U.S. Bank Access Commitment™",
+              "candidate_source": "neighbor_window",
+              "seed_page": 60,
+              "distance_from_seed": 2,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.025
+            },
+            {
+              "page": 60,
+              "score": 0.078181,
+              "metric_score": 0.069313,
+              "section_score": 0.084974,
+              "section_rank": 23,
+              "section_title": "U.S. Bank Access Commitment™",
+              "candidate_source": "neighbor_window",
+              "seed_page": 57,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 63,
+              "score": 0.074681,
+              "metric_score": 0.067574,
+              "section_score": 0.075493,
+              "section_rank": 23,
+              "section_title": "U.S. Bank Access Commitment™",
+              "candidate_source": "neighbor_window",
+              "seed_page": 60,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 80,
+              "score": 0.067888,
+              "metric_score": 0.057099,
+              "section_score": 0.067187,
+              "section_rank": 31,
+              "section_title": "Mapping to GRI",
+              "candidate_source": "neighbor_window",
+              "seed_page": 77,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 51,
+              "score": 0.063931,
+              "metric_score": 0.054938,
+              "section_score": 0.055641,
+              "section_rank": 21,
+              "section_title": "Community commitment",
+              "candidate_source": "neighbor_window",
+              "seed_page": 54,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 71,
+              "score": 0.034721,
+              "metric_score": 0.026645,
+              "section_score": 0.026229,
+              "section_rank": 29,
+              "section_title": "UNSDG alignment",
+              "candidate_source": "neighbor_window",
+              "seed_page": 74,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            }
+          ],
+          "verifier": "heuristic",
+          "verifier_mode": "listwise_evidence",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 54,
+              "score": 0.164641,
+              "excerpt": "communities: increase equity, access & economic empowerment in this section community commitment 55 community reinves…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 76,
+              "score": 0.150015,
+              "excerpt": "mapping to sasb topic accounting metric code location data security (1) number of data breaches, (2) percentage invol…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 57,
+              "score": 0.106332,
+              "excerpt": "community reinvestment act outstanding rating for cra in january 2023, we were informed that u.s. bank received the h…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 77,
+              "score": 0.098786,
+              "excerpt": "topic accounting metric code location business ethics total amount of monetary losses as a result of legal proceeding…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 80,
+              "score": 0.094306,
+              "excerpt": "gri standard number disclosure location material topics 2021 3-1 process to determine material topics esg report page…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 55,
+              "score": 0.094112,
+              "excerpt": "community commitment our $100 billion community commitment in 2021, we announced a five-year commitment to provide $1…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 60,
+              "score": 0.091742,
+              "excerpt": "u.s. bank access commitment™ “homeownership is the key to stability, financial wellness and generational wealth,” sai…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 58,
+              "score": 0.082812,
+              "excerpt": "u.s. bank access commitment™ “ every initiative under u.s. bank access commitment™ includes an innovative approach. b…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 59,
+              "score": 0.082711,
+              "excerpt": "over time, measuring this social impact will enable us to monitor progress and adjust course for maximum impact as we…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 75,
+              "score": 0.0799,
+              "excerpt": "unsdg alignment united nations sustainable development goals the sustainable development goals (sdgs) are a universal…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 63,
+              "score": 0.079309,
+              "excerpt": "student scholarship the u.s. bank student scholarship is designed to promote financial wellness among students attend…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 56,
+              "score": 0.077461,
+              "excerpt": "community reinvestment act the community reinvestment act (cra) requires financial institutions in the u.s. to help m…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 61,
+              "score": 0.07596,
+              "excerpt": "u.s. bank access commitment™ u.s. bank access business u.s. bank access business combines our expertise and that of o…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 78,
+              "score": 0.075497,
+              "excerpt": "mapping to gri gri standard number disclosure location the organization and its reporting practices 2021 2-1 organiza…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 62,
+              "score": 0.074736,
+              "excerpt": "financial education & well-being resources, tools & programs u.s. bank holistically supports the communities we serve…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 79,
+              "score": 0.07356,
+              "excerpt": "gri standard number disclosure location 2-14 role of the highest governance body in sustainability reporting esg repo…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 53,
+              "score": 0.068717,
+              "excerpt": "supplier diversity diverse supplier highlight as an lgbtq+-owned business enterprise, granite solutions groupe (gsg) …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 52,
+              "score": 0.067423,
+              "excerpt": "supplier diversity an award-winning vendor program u.s. bancorp was ranked on the lists for 2022 best-of-the-best cor…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 51,
+              "score": 0.064433,
+              "excerpt": "supplier diversity we believe that a diverse base of suppliers is essential to enabling a sustainable future. our pro…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 72,
+              "score": 0.048671,
+              "excerpt": "employee data voluntary attrition1 by gender 60+40+d global 2022 3 61+39+d global 2021 3 62+38+d u.s. 2021 2 61+39+d …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 73,
+              "score": 0.039375,
+              "excerpt": "all employees by race1 new employees by race1 voluntary attrition2 by race1 u.s. 2021 u.s. 2022 total 14,948 100% 15,…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 71,
+              "score": 0.037191,
+              "excerpt": "employee data all employees by gender new employee hires by gender 57+43+d global 2022 2 57+43+d global 2021 2 total …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 74,
+              "score": 0.023483,
+              "excerpt": "2022 eeo-1 data1 american indian or alaska native asian black or african american hispanic or latino native hawaiian …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-240a.4",
+          "topic": "Financial\nInclusion &\nCapacity\nBuilding",
+          "metric": "Number of participants in financial literacy\ninitiatives for unbanked, underbanked, or\nunderserved customers",
+          "gold_pages": [
+            64,
+            64,
+            65
+          ],
+          "candidate_sections": [
+            {
+              "rank": 24,
+              "title": "Financial education & well-being",
+              "section_number": "",
+              "page_label": "62",
+              "page_number": 62,
+              "pdf_page_start": 61,
+              "pdf_page_end": 64,
+              "level": 2,
+              "score": 0.95,
+              "selection_reason": "Most likely to contain the concrete disclosure on financial literacy initiative participation counts. The title directly matches financial education/well-being activities and is more disclosure-bearing for participant numbers than broader inclusion or community sections.",
+              "selection_source": "vlm"
+            },
+            {
+              "rank": 30,
+              "title": "Mapping to SASB",
+              "section_number": "",
+              "page_label": "76",
+              "page_number": 76,
+              "pdf_page_start": 75,
+              "pdf_page_end": 76,
+              "level": 2,
+              "selection_source": "sasb_mapping_mirror",
+              "selection_reason": "SASB mapping mirror matched metric code FN-CB-240a.4",
+              "score": 0.92
+            },
+            {
+              "rank": 31,
+              "title": "Mapping to GRI",
+              "section_number": "",
+              "page_label": "78",
+              "page_number": 78,
+              "pdf_page_start": 77,
+              "pdf_page_end": 77,
+              "level": 2,
+              "selection_source": "toc_neighbor",
+              "selection_reason": "nearby section neighbor from rank 30 within 1 pages",
+              "score": 0.120609
+            },
+            {
+              "rank": 29,
+              "title": "UNSDG alignment",
+              "section_number": "",
+              "page_label": "75",
+              "page_number": 75,
+              "pdf_page_start": 74,
+              "pdf_page_end": 74,
+              "level": 2,
+              "selection_source": "toc_neighbor",
+              "selection_reason": "nearby section neighbor from rank 30 within 1 pages",
+              "score": 0.10469
+            }
+          ],
+          "candidate_pages": [
+            76,
+            62,
+            63,
+            77,
+            64,
+            61,
+            60,
+            65,
+            75,
+            78,
+            74,
+            79,
+            73,
+            59,
+            72,
+            66,
+            80,
+            71
+          ],
+          "predicted_pages": [
+            76
+          ],
+          "locator_source": "toc",
+          "section_reasoner": "vlm",
+          "section_reasoner_method": "vlm_toc_section_reasoning",
+          "section_reasoner_details": {
+            "method": "vlm",
+            "selected_count": 4,
+            "selected_ranks": [
+              24,
+              30,
+              31,
+              29
+            ],
+            "overall_reason": "Selected the narrowest section most directly tied to financial literacy initiatives and likely to report participant counts for underserved customers. Broader sections like Financial inclusion & well-being or Community commitment are less specific to the metric.",
+            "available_entry_count": 38,
+            "truncated_entry_count": 0,
+            "prompt_version": "v2_specific_disclosure",
+            "augmentation_notes": [
+              {
+                "rank": 24,
+                "title": "Financial education & well-being",
+                "source": "vlm",
+                "reason": "Most likely to contain the concrete disclosure on financial literacy initiative participation counts. The title directly matches financial education/well-being activities and is more disclosure-bearing for participant numbers than broader inclusion or community sections.",
+                "score": 0.95
+              },
+              {
+                "rank": 30,
+                "title": "Mapping to SASB",
+                "source": "sasb_mapping_mirror",
+                "reason": "SASB mapping mirror matched metric code FN-CB-240a.4",
+                "score": 0.92
+              },
+              {
+                "rank": 29,
+                "title": "UNSDG alignment",
+                "source": "toc_neighbor",
+                "reason": "nearby section neighbor from rank 30 within 1 pages",
+                "score": 0.10469
+              },
+              {
+                "rank": 31,
+                "title": "Mapping to GRI",
+                "source": "toc_neighbor",
+                "reason": "nearby section neighbor from rank 30 within 1 pages",
+                "score": 0.120609
+              }
+            ]
+          },
+          "candidate_page_details": [
+            {
+              "page": 76,
+              "score": 0.186528,
+              "metric_score": 0.101353,
+              "section_score": 0.114593,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 75,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 62,
+              "score": 0.170027,
+              "metric_score": 0.0768,
+              "section_score": 0.100429,
+              "section_rank": 24,
+              "section_title": "Financial education & well-being",
+              "candidate_source": "neighbor_window",
+              "seed_page": 63,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 63,
+              "score": 0.146002,
+              "metric_score": 0.051917,
+              "section_score": 0.069024,
+              "section_rank": 24,
+              "section_title": "Financial education & well-being",
+              "candidate_source": "neighbor_window",
+              "seed_page": 62,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 77,
+              "score": 0.139199,
+              "metric_score": 0.04857,
+              "section_score": 0.062515,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 76,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 64,
+              "score": 0.139057,
+              "metric_score": 0.045036,
+              "section_score": 0.059137,
+              "section_rank": 24,
+              "section_title": "Financial education & well-being",
+              "candidate_source": "neighbor_window",
+              "seed_page": 63,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 61,
+              "score": 0.134536,
+              "metric_score": 0.042071,
+              "section_score": 0.048759,
+              "section_rank": 24,
+              "section_title": "Financial education & well-being",
+              "candidate_source": "neighbor_window",
+              "seed_page": 62,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 60,
+              "score": 0.142768,
+              "metric_score": 0.050397,
+              "section_score": 0.06004,
+              "section_rank": 24,
+              "section_title": "Financial education & well-being",
+              "candidate_source": "neighbor_window",
+              "seed_page": 62,
+              "distance_from_seed": 2,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.025
+            },
+            {
+              "page": 65,
+              "score": 0.13819,
+              "metric_score": 0.044662,
+              "section_score": 0.056638,
+              "section_rank": 24,
+              "section_title": "Financial education & well-being",
+              "candidate_source": "neighbor_window",
+              "seed_page": 63,
+              "distance_from_seed": 2,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.025
+            },
+            {
+              "page": 75,
+              "score": 0.123599,
+              "metric_score": 0.034992,
+              "section_score": 0.035417,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 76,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 78,
+              "score": 0.129809,
+              "metric_score": 0.040109,
+              "section_score": 0.046955,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 76,
+              "distance_from_seed": 2,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.025
+            },
+            {
+              "page": 74,
+              "score": 0.109792,
+              "metric_score": 0.019683,
+              "section_score": 0.019993,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 75,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 79,
+              "score": 0.134654,
+              "metric_score": 0.044899,
+              "section_score": 0.053881,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 76,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 73,
+              "score": 0.120905,
+              "metric_score": 0.03184,
+              "section_score": 0.032837,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 75,
+              "distance_from_seed": 2,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.025
+            },
+            {
+              "page": 59,
+              "score": 0.131619,
+              "metric_score": 0.038847,
+              "section_score": 0.045473,
+              "section_rank": 24,
+              "section_title": "Financial education & well-being",
+              "candidate_source": "neighbor_window",
+              "seed_page": 62,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 72,
+              "score": 0.130314,
+              "metric_score": 0.042164,
+              "section_score": 0.043628,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 75,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 66,
+              "score": 0.125309,
+              "metric_score": 0.032877,
+              "section_score": 0.035755,
+              "section_rank": 24,
+              "section_title": "Financial education & well-being",
+              "candidate_source": "neighbor_window",
+              "seed_page": 63,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 80,
+              "score": 0.058674,
+              "metric_score": 0.048497,
+              "section_score": 0.060359,
+              "section_rank": 31,
+              "section_title": "Mapping to GRI",
+              "candidate_source": "neighbor_window",
+              "seed_page": 77,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 71,
+              "score": 0.041161,
+              "metric_score": 0.03401,
+              "section_score": 0.034343,
+              "section_rank": 29,
+              "section_title": "UNSDG alignment",
+              "candidate_source": "neighbor_window",
+              "seed_page": 74,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            }
+          ],
+          "verifier": "heuristic",
+          "verifier_mode": "listwise_evidence",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 76,
+              "score": 0.116925,
+              "excerpt": "mapping to sasb topic accounting metric code location data security (1) number of data breaches, (2) percentage invol…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 62,
+              "score": 0.102018,
+              "excerpt": "financial education & well-being resources, tools & programs u.s. bank holistically supports the communities we serve…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 75,
+              "score": 0.078507,
+              "excerpt": "unsdg alignment united nations sustainable development goals the sustainable development goals (sdgs) are a universal…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 63,
+              "score": 0.073264,
+              "excerpt": "student scholarship the u.s. bank student scholarship is designed to promote financial wellness among students attend…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 80,
+              "score": 0.066456,
+              "excerpt": "gri standard number disclosure location material topics 2021 3-1 process to determine material topics esg report page…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 60,
+              "score": 0.065679,
+              "excerpt": "u.s. bank access commitment™ “homeownership is the key to stability, financial wellness and generational wealth,” sai…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 77,
+              "score": 0.065407,
+              "excerpt": "topic accounting metric code location business ethics total amount of monetary losses as a result of legal proceeding…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 64,
+              "score": 0.064135,
+              "excerpt": "goalsetter we were one of the first corporations to provide investment in goalsetter, a banking “super app” developed…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 79,
+              "score": 0.063391,
+              "excerpt": "gri standard number disclosure location 2-14 role of the highest governance body in sustainability reporting esg repo…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 65,
+              "score": 0.060393,
+              "excerpt": "operation hope: expanding economic opportunity since 2020, u.s. bancorp has partnered with operation hope to expand e…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 78,
+              "score": 0.05605,
+              "excerpt": "mapping to gri gri standard number disclosure location the organization and its reporting practices 2021 2-1 organiza…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 61,
+              "score": 0.052114,
+              "excerpt": "u.s. bank access commitment™ u.s. bank access business u.s. bank access business combines our expertise and that of o…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 59,
+              "score": 0.049368,
+              "excerpt": "over time, measuring this social impact will enable us to monitor progress and adjust course for maximum impact as we…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 72,
+              "score": 0.047743,
+              "excerpt": "employee data voluntary attrition1 by gender 60+40+d global 2022 3 61+39+d global 2021 3 62+38+d u.s. 2021 2 61+39+d …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 66,
+              "score": 0.039315,
+              "excerpt": "u.s. bank foundation & community affairs our u.s. bank foundation philanthropic and community investments are focused…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 71,
+              "score": 0.038384,
+              "excerpt": "employee data all employees by gender new employee hires by gender 57+43+d global 2022 2 57+43+d global 2021 2 total …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 73,
+              "score": 0.035028,
+              "excerpt": "all employees by race1 new employees by race1 voluntary attrition2 by race1 u.s. 2021 u.s. 2022 total 14,948 100% 15,…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 74,
+              "score": 0.022304,
+              "excerpt": "2022 eeo-1 data1 american indian or alaska native asian black or african american hispanic or latino native hawaiian …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-410a.2",
+          "topic": "Incorporation\nof\nEnvironmental,\nSocial, and\nGovernance\nFactors in\nCredit Analysis",
+          "metric": "Description of approach to incorporation\nof environmental, social and governance\n(ESG) factors in credit analysis",
+          "gold_pages": [
+            21,
+            21,
+            41
+          ],
+          "candidate_sections": [
+            {
+              "rank": 30,
+              "title": "Mapping to SASB",
+              "section_number": "",
+              "page_label": "76",
+              "page_number": 76,
+              "pdf_page_start": 75,
+              "pdf_page_end": 76,
+              "level": 2,
+              "selection_source": "sasb_mapping_mirror",
+              "selection_reason": "SASB mapping mirror matched metric code FN-CB-410a.2",
+              "score": 0.92
+            },
+            {
+              "rank": 31,
+              "title": "Mapping to GRI",
+              "section_number": "",
+              "page_label": "78",
+              "page_number": 78,
+              "pdf_page_start": 77,
+              "pdf_page_end": 77,
+              "level": 2,
+              "selection_source": "toc_neighbor",
+              "selection_reason": "nearby section neighbor from rank 30 within 1 pages",
+              "score": 0.123105
+            },
+            {
+              "rank": 29,
+              "title": "UNSDG alignment",
+              "section_number": "",
+              "page_label": "75",
+              "page_number": 75,
+              "pdf_page_start": 74,
+              "pdf_page_end": 74,
+              "level": 2,
+              "selection_source": "toc_neighbor",
+              "selection_reason": "nearby section neighbor from rank 30 within 1 pages",
+              "score": 0.107432
+            },
+            {
+              "rank": 5,
+              "title": "Oversight & governance",
+              "section_number": "",
+              "page_label": "12",
+              "page_number": 12,
+              "pdf_page_start": 11,
+              "pdf_page_end": 13,
+              "level": 2,
+              "score": 0.094603,
+              "selection_source": "heuristic_rescue",
+              "selection_reason": "heuristic rescue after empty VLM section selection"
+            },
+            {
+              "rank": 37,
+              "title": "Our commitment to ESG",
+              "section_number": "",
+              "page_label": "10",
+              "page_number": 10,
+              "pdf_page_start": 9,
+              "pdf_page_end": 10,
+              "level": 2,
+              "selection_source": "toc_neighbor",
+              "selection_reason": "nearby section neighbor from rank 5 within 1 pages",
+              "score": 0.08
+            },
+            {
+              "rank": 38,
+              "title": "Oversight & governance",
+              "section_number": "",
+              "page_label": "12",
+              "page_number": 12,
+              "pdf_page_start": 11,
+              "pdf_page_end": 13,
+              "level": 2,
+              "selection_source": "toc_neighbor",
+              "selection_reason": "nearby section neighbor from rank 5 within 0 pages",
+              "score": 0.08
+            }
+          ],
+          "candidate_pages": [
+            76,
+            77,
+            75,
+            79,
+            78,
+            74,
+            72,
+            73,
+            14,
+            11,
+            12,
+            7,
+            10,
+            13,
+            8,
+            9,
+            15,
+            80,
+            16,
+            71,
+            6
+          ],
+          "predicted_pages": [
+            76
+          ],
+          "locator_source": "toc",
+          "section_reasoner": "vlm",
+          "section_reasoner_method": "vlm_toc_section_reasoning",
+          "section_reasoner_details": {
+            "method": "vlm",
+            "selected_count": 6,
+            "selected_ranks": [
+              30,
+              31,
+              29,
+              5,
+              37,
+              38
+            ],
+            "overall_reason": "No table-of-contents entry explicitly indicates disclosure about how ESG factors are incorporated into credit analysis. The closest candidates are broad framing or governance sections (e.g., 'Our commitment to ESG', 'Oversight & governance', 'Governance, risk discipline & information security', 'Ethical & responsible banking'), which are too generic and not clearly credit-analysis-specific. Per the rules, it is better to return no section than select a broad framing section without strong evidence of the targeted disclosure.",
+            "available_entry_count": 38,
+            "truncated_entry_count": 0,
+            "prompt_version": "v2_specific_disclosure",
+            "augmentation_notes": [
+              {
+                "rank": 5,
+                "title": "Oversight & governance",
+                "source": "heuristic_rescue",
+                "reason": "heuristic rescue after empty VLM section selection",
+                "score": 0.094603
+              },
+              {
+                "rank": 30,
+                "title": "Mapping to SASB",
+                "source": "sasb_mapping_mirror",
+                "reason": "SASB mapping mirror matched metric code FN-CB-410a.2",
+                "score": 0.92
+              },
+              {
+                "rank": 37,
+                "title": "Our commitment to ESG",
+                "source": "toc_neighbor",
+                "reason": "nearby section neighbor from rank 5 within 1 pages",
+                "score": 0.08
+              },
+              {
+                "rank": 38,
+                "title": "Oversight & governance",
+                "source": "toc_neighbor",
+                "reason": "nearby section neighbor from rank 5 within 0 pages",
+                "score": 0.08
+              },
+              {
+                "rank": 29,
+                "title": "UNSDG alignment",
+                "source": "toc_neighbor",
+                "reason": "nearby section neighbor from rank 30 within 1 pages",
+                "score": 0.107432
+              },
+              {
+                "rank": 31,
+                "title": "Mapping to GRI",
+                "source": "toc_neighbor",
+                "reason": "nearby section neighbor from rank 30 within 1 pages",
+                "score": 0.123105
+              }
+            ]
+          },
+          "candidate_page_details": [
+            {
+              "page": 76,
+              "score": 0.177327,
+              "metric_score": 0.091096,
+              "section_score": 0.104459,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 75,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 77,
+              "score": 0.142995,
+              "metric_score": 0.052689,
+              "section_score": 0.066988,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 76,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 75,
+              "score": 0.123983,
+              "metric_score": 0.035425,
+              "section_score": 0.035825,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 76,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 79,
+              "score": 0.139997,
+              "metric_score": 0.05058,
+              "section_score": 0.060481,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 76,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 78,
+              "score": 0.126057,
+              "metric_score": 0.035898,
+              "section_score": 0.042894,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 76,
+              "distance_from_seed": 2,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.025
+            },
+            {
+              "page": 74,
+              "score": 0.106779,
+              "metric_score": 0.016461,
+              "section_score": 0.016316,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 75,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 72,
+              "score": 0.124505,
+              "metric_score": 0.036007,
+              "section_score": 0.036404,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 75,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 73,
+              "score": 0.111672,
+              "metric_score": 0.021745,
+              "section_score": 0.022153,
+              "section_rank": 30,
+              "section_title": "Mapping to SASB",
+              "candidate_source": "neighbor_window",
+              "seed_page": 75,
+              "distance_from_seed": 2,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.025
+            },
+            {
+              "page": 14,
+              "score": 0.077736,
+              "metric_score": 0.070343,
+              "section_score": 0.090212,
+              "section_rank": 5,
+              "section_title": "Oversight & governance",
+              "candidate_source": "neighbor_window",
+              "seed_page": 13,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 11,
+              "score": 0.05041,
+              "metric_score": 0.044128,
+              "section_score": 0.054906,
+              "section_rank": 37,
+              "section_title": "Our commitment to ESG",
+              "candidate_source": "neighbor_window",
+              "seed_page": 10,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 12,
+              "score": 0.048763,
+              "metric_score": 0.042201,
+              "section_score": 0.047489,
+              "section_rank": 5,
+              "section_title": "Oversight & governance",
+              "candidate_source": "neighbor_window",
+              "seed_page": 13,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 7,
+              "score": 0.059778,
+              "metric_score": 0.054291,
+              "section_score": 0.065954,
+              "section_rank": 37,
+              "section_title": "Our commitment to ESG",
+              "candidate_source": "neighbor_window",
+              "seed_page": 9,
+              "distance_from_seed": 2,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.025
+            },
+            {
+              "page": 10,
+              "score": 0.044351,
+              "metric_score": 0.037656,
+              "section_score": 0.0475,
+              "section_rank": 37,
+              "section_title": "Our commitment to ESG",
+              "candidate_source": "neighbor_window",
+              "seed_page": 9,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 13,
+              "score": 0.056525,
+              "metric_score": 0.049099,
+              "section_score": 0.060601,
+              "section_rank": 5,
+              "section_title": "Oversight & governance",
+              "candidate_source": "neighbor_window",
+              "seed_page": 11,
+              "distance_from_seed": 2,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.025
+            },
+            {
+              "page": 8,
+              "score": 0.038273,
+              "metric_score": 0.032502,
+              "section_score": 0.036587,
+              "section_rank": 37,
+              "section_title": "Our commitment to ESG",
+              "candidate_source": "neighbor_window",
+              "seed_page": 9,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 9,
+              "score": 0.037439,
+              "metric_score": 0.030151,
+              "section_score": 0.039363,
+              "section_rank": 37,
+              "section_title": "Our commitment to ESG",
+              "candidate_source": "neighbor_window",
+              "seed_page": 10,
+              "distance_from_seed": 1,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0375
+            },
+            {
+              "page": 15,
+              "score": 0.047815,
+              "metric_score": 0.042372,
+              "section_score": 0.043249,
+              "section_rank": 5,
+              "section_title": "Oversight & governance",
+              "candidate_source": "neighbor_window",
+              "seed_page": 13,
+              "distance_from_seed": 2,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.025
+            },
+            {
+              "page": 80,
+              "score": 0.052504,
+              "metric_score": 0.04131,
+              "section_score": 0.05337,
+              "section_rank": 31,
+              "section_title": "Mapping to GRI",
+              "candidate_source": "neighbor_window",
+              "seed_page": 77,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 16,
+              "score": 0.039904,
+              "metric_score": 0.033325,
+              "section_score": 0.035132,
+              "section_rank": 5,
+              "section_title": "Oversight & governance",
+              "candidate_source": "neighbor_window",
+              "seed_page": 13,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 71,
+              "score": 0.0354,
+              "metric_score": 0.027535,
+              "section_score": 0.027036,
+              "section_rank": 29,
+              "section_title": "UNSDG alignment",
+              "candidate_source": "neighbor_window",
+              "seed_page": 74,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            },
+            {
+              "page": 6,
+              "score": 0.034108,
+              "metric_score": 0.028083,
+              "section_score": 0.031415,
+              "section_rank": 37,
+              "section_title": "Our commitment to ESG",
+              "candidate_source": "neighbor_window",
+              "seed_page": 9,
+              "distance_from_seed": 3,
+              "neighbor_page_range": 3,
+              "proximity_bonus": 0.0125
+            }
+          ],
+          "verifier": "heuristic",
+          "verifier_mode": "listwise_evidence",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 76,
+              "score": 0.109356,
+              "excerpt": "mapping to sasb topic accounting metric code location data security (1) number of data breaches, (2) percentage invol…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 14,
+              "score": 0.090697,
+              "excerpt": "oversight & governance board of directors oversight of esg topics oversight public responsibility committee governanc…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 79,
+              "score": 0.073535,
+              "excerpt": "gri standard number disclosure location 2-14 role of the highest governance body in sustainability reporting esg repo…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 7,
+              "score": 0.070033,
+              "excerpt": "about u.s. bancorp being the most trusted choice building trust through corporate citizenship as a financial services…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 77,
+              "score": 0.069536,
+              "excerpt": "topic accounting metric code location business ethics total amount of monetary losses as a result of legal proceeding…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 13,
+              "score": 0.068067,
+              "excerpt": "oversight & governance board composition* *as of march 2023 for director nominees elected at 2023 annual meeting. the…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 80,
+              "score": 0.066119,
+              "excerpt": "gri standard number disclosure location material topics 2021 3-1 process to determine material topics esg report page…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 11,
+              "score": 0.06081,
+              "excerpt": "esg focus areas our approach to corporate responsibility features four areas of emphasis. think of them as touchpoint…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 75,
+              "score": 0.058651,
+              "excerpt": "unsdg alignment united nations sustainable development goals the sustainable development goals (sdgs) are a universal…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 12,
+              "score": 0.057929,
+              "excerpt": "oversight & governance board of directors sustainability is an important focus for our board and company. the board’s…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 78,
+              "score": 0.055059,
+              "excerpt": "mapping to gri gri standard number disclosure location the organization and its reporting practices 2021 2-1 organiza…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 15,
+              "score": 0.052784,
+              "excerpt": "stakeholder engagement we know we don’t have all the answers, which is why we must seek to learn from those with know…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 10,
+              "score": 0.05189,
+              "excerpt": "our commitment to esg for us, doing business in an environmentally sustainable and socially responsible manner is a d…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 9,
+              "score": 0.044553,
+              "excerpt": "mufg union bank acquisition on december 1, 2022, we completed our acquisition of mufg union bank and its core regiona…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 16,
+              "score": 0.043872,
+              "excerpt": "stakeholder engagement stakeholder engagement needs and topics current engagement methods communities/ nongovernmenta…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 8,
+              "score": 0.043728,
+              "excerpt": "about u.s. bancorp a trusted financial choice we take great pride in our longstanding financial stability and risk ma…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 72,
+              "score": 0.039537,
+              "excerpt": "employee data voluntary attrition1 by gender 60+40+d global 2022 3 61+39+d global 2021 3 62+38+d u.s. 2021 2 61+39+d …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 6,
+              "score": 0.035622,
+              "excerpt": "about u.s. bancorp1 1 mufg union bank is included in these numbers. u.s. bancorp, with approximately 77,000 employees…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 71,
+              "score": 0.030217,
+              "excerpt": "employee data all employees by gender new employee hires by gender 57+43+d global 2022 2 57+43+d global 2021 2 total …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 73,
+              "score": 0.025907,
+              "excerpt": "all employees by race1 new employees by race1 voluntary attrition2 by race1 u.s. 2021 u.s. 2022 total 14,948 100% 15,…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 74,
+              "score": 0.017707,
+              "excerpt": "2022 eeo-1 data1 american indian or alaska native asian black or african american hispanic or latino native hawaiian …[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      ],
+      "summary": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    }
+  ]
+}

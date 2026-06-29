@@ -1,0 +1,6 @@
+Language,Best Model,Macro F1,Weighted F1,n
+Chinese,o4-mini,0.5393,0.6958,189
+French,GPT-52-chat,0.5297,0.6132,174
+Japanese,o4-mini,0.6216,0.6468,122
+Korean,o4-mini,0.6942,0.727,143
+Thai,GPT-5-chat,0.5537,0.6661,121

@@ -1,0 +1,12 @@
+{
+  "run_id": "task1_vlm_toc_20260611T164037Z",
+  "split": "test",
+  "language": "english",
+  "documents": 9,
+  "metrics": 74,
+  "macro": {
+    "precision": 0.38626126126126126,
+    "recall": 0.4123873873873874,
+    "f1": 0.3794079794079794
+  }
+}

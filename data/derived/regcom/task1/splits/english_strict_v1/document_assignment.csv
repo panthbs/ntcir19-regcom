@@ -1,0 +1,10 @@
+split,doc_id,cid,pdf_path,subtask1_group_count,subtask2_record_count,positive_page_count,label_counts
+train,english::cannickel-esg-report2023-print,cannickel-esg-report2023-print,data/raw/regcom/ntcir19/task1/PDF/english/cannickel-esg-report2023-print.pdf,20,34,18,"{""no"": 16, ""yes"": 10, ""yes but not complete"": 8}"
+train,english::esg-2022,esg-2022,data/raw/regcom/ntcir19/task1/PDF/english/esg-2022.pdf,8,21,12,"{""no"": 9, ""yes"": 8, ""yes but not complete"": 4}"
+train,english::esg-report-2022-final-ada,esg-report-2022-final_ada,data/raw/regcom/ntcir19/task1/PDF/english/esg-report-2022-final_ada.pdf,10,37,24,"{""no"": 13, ""yes"": 19, ""yes but not complete"": 5}"
+train,english::esgreport2022,esgreport2022,data/raw/regcom/ntcir19/task1/PDF/english/esgreport2022.pdf,15,46,27,"{""no"": 19, ""yes"": 24, ""yes but not complete"": 3}"
+train,english::kering-sustainability-progress-report-2020-2023-7d06687606,kering_sustainability_progress_report_2020_2023_7d06687606,data/raw/regcom/ntcir19/task1/PDF/english/kering_sustainability_progress_report_2020_2023_7d06687606.pdf,10,25,14,"{""no"": 11, ""yes"": 10, ""yes but not complete"": 4}"
+test,english::06-21-gb-lvmh-rse2022,06-21_gb-_lvmh_rse2022,data/raw/regcom/ntcir19/task1/PDF/english/06-21_gb-_lvmh_rse2022.pdf,15,98,58,"{""no"": 40, ""yes"": 44, ""yes but not complete"": 14}"
+test,english::2022-baytex-esg-report-final,2022-baytex-esg-report-final,data/raw/regcom/ntcir19/task1/PDF/english/2022-baytex-esg-report-final.pdf,33,70,40,"{""no"": 30, ""yes"": 25, ""yes but not complete"": 15}"
+test,english::burberry-2020-21-esg,burberry_2020-21_esg,data/raw/regcom/ntcir19/task1/PDF/english/burberry_2020-21_esg.pdf,10,22,12,"{""no"": 10, ""yes"": 4, ""yes but not complete"": 8}"
+test,english::esg-report-2022,esg-report-2022,data/raw/regcom/ntcir19/task1/PDF/english/esg-report-2022.pdf,13,41,23,"{""no"": 18, ""yes"": 19, ""yes but not complete"": 4}"

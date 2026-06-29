@@ -1,0 +1,30 @@
+{
+  "generated_at": "2026-06-06T14:39:56.730033+00:00",
+  "run_id": "task1_toc_20260606T143926Z",
+  "method_metadata": {
+    "pipeline_family": "toc_first_retrieval",
+    "toc_locator_method": "lexicon",
+    "toc_extractor_method": "regex_block",
+    "toc_hierarchy_method": "numeric_prefix",
+    "section_reasoner_method": "heuristic_toc_title_match",
+    "candidate_expansion_method": "toc_section_window",
+    "fallback_method": "full_document_lexical_search",
+    "verifier_method": "azure_openai_vision",
+    "model": "gpt-5.4",
+    "method_label": "lexicon__heuristic_toc_title_match__azure_openai_vision"
+  },
+  "run_dir": "/home/panth/Projects/PhD/LSR/data/runs/regcom/task1/task1_toc_20260606T143926Z",
+  "source_files": {
+    "config": "/home/panth/Projects/PhD/LSR/data/runs/regcom/task1/task1_toc_20260606T143926Z/config.json",
+    "results": "/home/panth/Projects/PhD/LSR/data/runs/regcom/task1/task1_toc_20260606T143926Z/results.json",
+    "summary": "/home/panth/Projects/PhD/LSR/data/runs/regcom/task1/task1_toc_20260606T143926Z/summary.json"
+  },
+  "output_dir": "/home/panth/Projects/PhD/LSR/data/derived/regcom/task1/baseline/task1_toc_20260606T143926Z",
+  "outputs": {
+    "macro_summary": "/home/panth/Projects/PhD/LSR/data/derived/regcom/task1/baseline/task1_toc_20260606T143926Z/macro_summary.csv",
+    "document_summary": "/home/panth/Projects/PhD/LSR/data/derived/regcom/task1/baseline/task1_toc_20260606T143926Z/document_summary.csv",
+    "metric_details": "/home/panth/Projects/PhD/LSR/data/derived/regcom/task1/baseline/task1_toc_20260606T143926Z/metric_details.csv",
+    "locator_profile": "/home/panth/Projects/PhD/LSR/data/derived/regcom/task1/baseline/task1_toc_20260606T143926Z/locator_profile.csv",
+    "error_breakdown": "/home/panth/Projects/PhD/LSR/data/derived/regcom/task1/baseline/task1_toc_20260606T143926Z/error_breakdown.csv"
+  }
+}

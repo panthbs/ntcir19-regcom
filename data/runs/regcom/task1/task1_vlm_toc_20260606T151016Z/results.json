@@ -1,0 +1,621 @@
+{
+  "config": {
+    "run_id": "task1_vlm_toc_20260606T151016Z",
+    "created_at": "2026-06-06T15:10:16.638800+00:00",
+    "split": "train",
+    "language": "english",
+    "cids": [
+      "esg-2022"
+    ],
+    "limit_docs": 1,
+    "pipeline_family": "vlm_guided_toc_retrieval",
+    "method_label": "vlm_toc_grounding__vlm_section_reasoning__heuristic_verifier",
+    "locator_method": "vlm",
+    "extractor_method": "vlm",
+    "hierarchy_method": "numeric_prefix",
+    "toc_locator_method": "vlm",
+    "toc_extractor_method": "vlm",
+    "toc_hierarchy_method": "numeric_prefix",
+    "section_reasoner_method": "vlm_toc_section_reasoning",
+    "candidate_expansion_method": "toc_section_window",
+    "fallback_method": "full_document_lexical_search",
+    "max_sections": 1,
+    "max_pages_per_section": 2,
+    "max_verified_pages": 1,
+    "max_toc_search_pages": 20,
+    "document_loader_method": "fitz",
+    "section_reasoner": "vlm",
+    "verifier": "heuristic",
+    "verifier_method": "heuristic",
+    "requested_model": "",
+    "model": "gpt-5.4",
+    "page_dpi": 150,
+    "vlm_provider": "azure_openai",
+    "vlm_endpoint_alias": "GPT_54_ENDPOINT",
+    "vlm_api_key_alias": "GPT_54_KEY",
+    "vlm_deployment": "gpt-5.4",
+    "verifier_provider": "local",
+    "verifier_endpoint_alias": "",
+    "verifier_api_key_alias": "",
+    "verifier_deployment": "",
+    "resolved_vlm_env": {
+      "provider": "azure_openai",
+      "endpoint_source": "GPT_54_ENDPOINT",
+      "api_key_source": "GPT_54_KEY",
+      "deployment_source": "GPT_54_DEPLOYMENT",
+      "endpoint_required": true,
+      "vlm_ready": true
+    }
+  },
+  "summary": {
+    "run_id": "task1_vlm_toc_20260606T151016Z",
+    "split": "train",
+    "language": "english",
+    "documents": 1,
+    "metrics": 4,
+    "macro": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "documents": [
+    {
+      "doc_id": "english::esg-2022",
+      "cid": "esg-2022",
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/english/esg-2022.pdf",
+      "toc_entry_count": 28,
+      "toc_entries": [
+        {
+          "rank": 1,
+          "title": "Who we are",
+          "section_number": "4",
+          "page_label": "4",
+          "page_number": 4,
+          "pdf_page_start": 3,
+          "pdf_page_end": 3,
+          "level": 2
+        },
+        {
+          "rank": 2,
+          "title": "What we do",
+          "section_number": "5",
+          "page_label": "5",
+          "page_number": 5,
+          "pdf_page_start": 4,
+          "pdf_page_end": 4,
+          "level": 2
+        },
+        {
+          "rank": 3,
+          "title": "Chairman’s message",
+          "section_number": "6",
+          "page_label": "6",
+          "page_number": 6,
+          "pdf_page_start": 5,
+          "pdf_page_end": 5,
+          "level": 2
+        },
+        {
+          "rank": 4,
+          "title": "CEO’s message",
+          "section_number": "7",
+          "page_label": "7",
+          "page_number": 7,
+          "pdf_page_start": 6,
+          "pdf_page_end": 6,
+          "level": 2
+        },
+        {
+          "rank": 5,
+          "title": "Our ESG approach",
+          "section_number": "8",
+          "page_label": "8",
+          "page_number": 8,
+          "pdf_page_start": 7,
+          "pdf_page_end": 8,
+          "level": 2
+        },
+        {
+          "rank": 6,
+          "title": "Our ESG framework",
+          "section_number": "10",
+          "page_label": "10",
+          "page_number": 10,
+          "pdf_page_start": 9,
+          "pdf_page_end": 10,
+          "level": 2
+        },
+        {
+          "rank": 7,
+          "title": "Responsible business",
+          "section_number": "12",
+          "page_label": "12",
+          "page_number": 12,
+          "pdf_page_start": 11,
+          "pdf_page_end": 11,
+          "level": 1
+        },
+        {
+          "rank": 8,
+          "title": "Process safety",
+          "section_number": "13",
+          "page_label": "13",
+          "page_number": 13,
+          "pdf_page_start": 12,
+          "pdf_page_end": 13,
+          "level": 2
+        },
+        {
+          "rank": 9,
+          "title": "Ethical business conduct",
+          "section_number": "15",
+          "page_label": "15",
+          "page_number": 15,
+          "pdf_page_start": 14,
+          "pdf_page_end": 14,
+          "level": 2
+        },
+        {
+          "rank": 10,
+          "title": "Climate",
+          "section_number": "16",
+          "page_label": "16",
+          "page_number": 16,
+          "pdf_page_start": 15,
+          "pdf_page_end": 15,
+          "level": 1
+        },
+        {
+          "rank": 11,
+          "title": "Developing the pathway to net zero",
+          "section_number": "17",
+          "page_label": "17",
+          "page_number": 17,
+          "pdf_page_start": 16,
+          "pdf_page_end": 16,
+          "level": 2
+        },
+        {
+          "rank": 12,
+          "title": "Carbon emissions",
+          "section_number": "18",
+          "page_label": "18",
+          "page_number": 18,
+          "pdf_page_start": 17,
+          "pdf_page_end": 20,
+          "level": 2
+        },
+        {
+          "rank": 13,
+          "title": "TCFD",
+          "section_number": "22",
+          "page_label": "22",
+          "page_number": 22,
+          "pdf_page_start": 21,
+          "pdf_page_end": 29,
+          "level": 2
+        },
+        {
+          "rank": 14,
+          "title": "Circular",
+          "section_number": "31",
+          "page_label": "31",
+          "page_number": 31,
+          "pdf_page_start": 30,
+          "pdf_page_end": 30,
+          "level": 1
+        },
+        {
+          "rank": 15,
+          "title": "Creating advanced biofuels from waste",
+          "section_number": "32",
+          "page_label": "32",
+          "page_number": 32,
+          "pdf_page_start": 31,
+          "pdf_page_end": 32,
+          "level": 2
+        },
+        {
+          "rank": 16,
+          "title": "Biofuels sustainability",
+          "section_number": "34",
+          "page_label": "34",
+          "page_number": 34,
+          "pdf_page_start": 33,
+          "pdf_page_end": 33,
+          "level": 2
+        },
+        {
+          "rank": 17,
+          "title": "Reducing wastes",
+          "section_number": "35",
+          "page_label": "35",
+          "page_number": 35,
+          "pdf_page_start": 34,
+          "pdf_page_end": 34,
+          "level": 2
+        },
+        {
+          "rank": 18,
+          "title": "Towards circularity",
+          "section_number": "36",
+          "page_label": "36",
+          "page_number": 36,
+          "pdf_page_start": 35,
+          "pdf_page_end": 35,
+          "level": 2
+        },
+        {
+          "rank": 19,
+          "title": "Colleagues",
+          "section_number": "37",
+          "page_label": "37",
+          "page_number": 37,
+          "pdf_page_start": 36,
+          "pdf_page_end": 36,
+          "level": 1
+        },
+        {
+          "rank": 20,
+          "title": "Wellbeing",
+          "section_number": "38",
+          "page_label": "38",
+          "page_number": 38,
+          "pdf_page_start": 37,
+          "pdf_page_end": 37,
+          "level": 2
+        },
+        {
+          "rank": 21,
+          "title": "Diversity, Equity and Inclusion",
+          "section_number": "38",
+          "page_label": "38",
+          "page_number": 38,
+          "pdf_page_start": 37,
+          "pdf_page_end": 37,
+          "level": 2
+        },
+        {
+          "rank": 22,
+          "title": "Engagement",
+          "section_number": "39",
+          "page_label": "39",
+          "page_number": 39,
+          "pdf_page_start": 38,
+          "pdf_page_end": 38,
+          "level": 2
+        },
+        {
+          "rank": 23,
+          "title": "Learning and development",
+          "section_number": "40",
+          "page_label": "40",
+          "page_number": 40,
+          "pdf_page_start": 39,
+          "pdf_page_end": 39,
+          "level": 2
+        },
+        {
+          "rank": 24,
+          "title": "Collaboration",
+          "section_number": "41",
+          "page_label": "41",
+          "page_number": 41,
+          "pdf_page_start": 40,
+          "pdf_page_end": 40,
+          "level": 1
+        },
+        {
+          "rank": 25,
+          "title": "Community initiatives",
+          "section_number": "42",
+          "page_label": "42",
+          "page_number": 42,
+          "pdf_page_start": 41,
+          "pdf_page_end": 42,
+          "level": 2
+        },
+        {
+          "rank": 26,
+          "title": "Charity",
+          "section_number": "44",
+          "page_label": "44",
+          "page_number": 44,
+          "pdf_page_start": 43,
+          "pdf_page_end": 43,
+          "level": 2
+        },
+        {
+          "rank": 27,
+          "title": "ESG governance",
+          "section_number": "45",
+          "page_label": "45",
+          "page_number": 45,
+          "pdf_page_start": 44,
+          "pdf_page_end": 45,
+          "level": 1
+        },
+        {
+          "rank": 28,
+          "title": "Data and accreditations",
+          "section_number": "47",
+          "page_label": "47",
+          "page_number": 47,
+          "pdf_page_start": 46,
+          "pdf_page_end": 53,
+          "level": 1
+        }
+      ],
+      "toc_first_page": 2,
+      "toc_last_page": 2,
+      "metrics": [
+        {
+          "sid": "EM-MD-110a.1",
+          "topic": "Greenhouse Gas Emissions",
+          "metric": "Gross global Scope 1 emissions, percentage methane, percentage covered under emissions-limiting regulations",
+          "gold_pages": [
+            16,
+            16,
+            19,
+            20
+          ],
+          "candidate_sections": [
+            {
+              "rank": 13,
+              "title": "TCFD",
+              "section_number": "22",
+              "page_label": "22",
+              "page_number": 22,
+              "pdf_page_start": 21,
+              "pdf_page_end": 29,
+              "level": 2,
+              "score": 0.98,
+              "selection_reason": "Most likely section to disclose gross Scope 1 emissions and related breakdowns such as methane share and emissions covered by regulations; it is the most specific emissions-focused section in the climate chapter."
+            }
+          ],
+          "candidate_pages": [
+            21,
+            22
+          ],
+          "predicted_pages": [
+            22
+          ],
+          "locator_source": "toc",
+          "section_reasoner": "vlm",
+          "section_reasoner_method": "vlm_toc_section_reasoning",
+          "section_reasoner_details": {
+            "method": "vlm",
+            "selected_count": 1,
+            "selected_ranks": [
+              12
+            ],
+            "overall_reason": "For this metric, the narrowest and most relevant section is the dedicated 'Carbon emissions' section. It is more likely than broader sections like 'Climate' or 'TCFD' to contain exact quantitative GHG disclosures and breakdowns.",
+            "available_entry_count": 28,
+            "truncated_entry_count": 0
+          },
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 22,
+              "score": 0.051504,
+              "excerpt": "environment (e) greenergy > esg report 2022 > tcfd 22 tcfd framework the taskforce on climate-related financial discl…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 21,
+              "score": 0.047389,
+              "excerpt": "greenergy > esg report 2022 21 environment (e) case study reducing our own emissions across the year, we saw an annua…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "EM-MD-110a.2",
+          "topic": "Greenhouse Gas Emissions",
+          "metric": "Discussion of long- and short-term strategy or plan to manage Scope 1 emissions, emissions reduction targets, and an analysis of performance against those targets",
+          "gold_pages": [
+            16,
+            19
+          ],
+          "candidate_sections": [
+            {
+              "rank": 13,
+              "title": "TCFD",
+              "section_number": "22",
+              "page_label": "22",
+              "page_number": 22,
+              "pdf_page_start": 21,
+              "pdf_page_end": 29,
+              "level": 2,
+              "score": 0.96,
+              "selection_reason": "Most likely to contain the exact disclosure on Scope 1 emissions management, emissions reduction targets, and performance against those targets. 'Carbon emissions' is more directly tied to quantified emissions strategy and results than broader climate or net-zero pathway sections."
+            }
+          ],
+          "candidate_pages": [
+            21,
+            22
+          ],
+          "predicted_pages": [
+            22
+          ],
+          "locator_source": "toc",
+          "section_reasoner": "vlm",
+          "section_reasoner_method": "vlm_toc_section_reasoning",
+          "section_reasoner_details": {
+            "method": "vlm",
+            "selected_count": 1,
+            "selected_ranks": [
+              12
+            ],
+            "overall_reason": "Select the most specific section focused on emissions data, targets, and progress. 'Carbon emissions' is the strongest match for discussion of Scope 1 management strategy, reduction targets, and performance analysis.",
+            "available_entry_count": 28,
+            "truncated_entry_count": 0
+          },
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 22,
+              "score": 0.061646,
+              "excerpt": "environment (e) greenergy > esg report 2022 > tcfd 22 tcfd framework the taskforce on climate-related financial discl…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 21,
+              "score": 0.045433,
+              "excerpt": "greenergy > esg report 2022 21 environment (e) case study reducing our own emissions across the year, we saw an annua…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "EM-MD-540a.1",
+          "topic": "Operational Safety, Emergency Preparedness & Response",
+          "metric": "(1) Number of reportable pipeline\nincidents, (2) percentage significant",
+          "gold_pages": [
+            16
+          ],
+          "candidate_sections": [
+            {
+              "rank": 9,
+              "title": "Ethical business conduct",
+              "section_number": "15",
+              "page_label": "15",
+              "page_number": 15,
+              "pdf_page_start": 14,
+              "pdf_page_end": 14,
+              "level": 2,
+              "score": 0.97,
+              "selection_reason": "'Process safety' is the most likely section to disclose pipeline incident counts and whether incidents were significant, as these are operational safety metrics typically reported under process/pipeline safety performance."
+            }
+          ],
+          "candidate_pages": [
+            14
+          ],
+          "predicted_pages": [
+            14
+          ],
+          "locator_source": "toc",
+          "section_reasoner": "vlm",
+          "section_reasoner_method": "vlm_toc_section_reasoning",
+          "section_reasoner_details": {
+            "method": "vlm",
+            "selected_count": 1,
+            "selected_ranks": [
+              8
+            ],
+            "overall_reason": "The metric is specifically about reportable pipeline incidents and significance, which aligns directly with operational/process safety disclosures. 'Process safety' is the single most targeted section; broader sections like 'Responsible business' or 'Data and accreditations' are less likely to contain the exact metric.",
+            "available_entry_count": 28,
+            "truncated_entry_count": 0
+          },
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 14,
+              "score": 0.057882,
+              "excerpt": "ethical business conduct greenergy > esg report 2022 14 key definitions reportable event: an incident with a high pot…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "EM-MD-540a.4",
+          "topic": "Operational Safety, Emergency Preparedness & Response",
+          "metric": "Discussion of management systems used to integrate a culture of safety and emergency preparedness throughout the value chain and throughout project lifecycles",
+          "gold_pages": [
+            13
+          ],
+          "candidate_sections": [
+            {
+              "rank": 9,
+              "title": "Ethical business conduct",
+              "section_number": "15",
+              "page_label": "15",
+              "page_number": 15,
+              "pdf_page_start": 14,
+              "pdf_page_end": 14,
+              "level": 2,
+              "score": 0.97,
+              "selection_reason": "'Process safety' is the most directly relevant section for disclosures on safety management systems and emergency preparedness/response across operations and project lifecycles. It is far more likely than broad ESG framework sections to describe how safety culture is embedded and managed."
+            }
+          ],
+          "candidate_pages": [
+            14
+          ],
+          "predicted_pages": [
+            14
+          ],
+          "locator_source": "toc",
+          "section_reasoner": "vlm",
+          "section_reasoner_method": "vlm_toc_section_reasoning",
+          "section_reasoner_details": {
+            "method": "vlm",
+            "selected_count": 1,
+            "selected_ranks": [
+              8
+            ],
+            "overall_reason": "The metric asks for management systems integrating safety culture and emergency preparedness throughout the value chain and project lifecycles. Among the ToC entries, 'Process safety' is the single most targeted section likely to contain this exact disclosure.",
+            "available_entry_count": 28,
+            "truncated_entry_count": 0
+          },
+          "verifier": "heuristic",
+          "verifier_method": "heuristic",
+          "verifier_details": [
+            {
+              "page": 14,
+              "score": 0.07569,
+              "excerpt": "ethical business conduct greenergy > esg report 2022 14 key definitions reportable event: an incident with a high pot…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      ],
+      "summary": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    }
+  ]
+}

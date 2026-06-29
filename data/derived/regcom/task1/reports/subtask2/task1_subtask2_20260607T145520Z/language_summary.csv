@@ -1,0 +1,7 @@
+run_id,language,records,documents,macro_precision,macro_recall,macro_f1,weighted_f1,accuracy,missing_page_text_records,failed_predictions,page_text_sources,label_distribution,prediction_distribution,no_precision,no_recall,no_f1,no_support,yes_but_not_complete_precision,yes_but_not_complete_recall,yes_but_not_complete_f1,yes_but_not_complete_support,yes_precision,yes_recall,yes_f1,yes_support
+task1_subtask2_20260607T145520Z,english,1,1,0.0,0.0,0.0,0.0,0.0,0,0,"{""manifest_excerpt"": 1}","{""yes"": 1}","{""no"": 1}",0.0,0.0,0.0,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1
+task1_subtask2_20260607T145520Z,chinese,1,1,0.3333333333333333,0.3333333333333333,0.3333333333333333,1.0,1.0,0,0,"{""fitz"": 1}","{""yes"": 1}","{""yes"": 1}",0.0,0.0,0.0,0,0.0,0.0,0.0,0,1.0,1.0,1.0,1
+task1_subtask2_20260607T145520Z,french,1,1,0.3333333333333333,0.3333333333333333,0.3333333333333333,1.0,1.0,0,0,"{""manifest_excerpt"": 1}","{""yes"": 1}","{""yes"": 1}",0.0,0.0,0.0,0,0.0,0.0,0.0,0,1.0,1.0,1.0,1
+task1_subtask2_20260607T145520Z,japanese,1,1,0.0,0.0,0.0,0.0,0.0,0,0,"{""manifest_excerpt"": 1}","{""yes but not complete"": 1}","{""no"": 1}",0.0,0.0,0.0,0,0.0,0.0,0.0,1,0.0,0.0,0.0,0
+task1_subtask2_20260607T145520Z,korean,1,1,0.0,0.0,0.0,0.0,0.0,0,0,"{""fitz"": 1}","{""yes"": 1}","{""yes but not complete"": 1}",0.0,0.0,0.0,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1
+task1_subtask2_20260607T145520Z,thai,1,1,0.0,0.0,0.0,0.0,0.0,0,0,"{""fitz"": 1}","{""yes"": 1}","{""yes but not complete"": 1}",0.0,0.0,0.0,0,0.0,0.0,0.0,0,0.0,0.0,0.0,1

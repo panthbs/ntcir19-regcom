@@ -1,0 +1,798 @@
+{
+  "config": {
+    "run_id": "task1_subtask2_20260607T145520Z",
+    "created_at": "2026-06-07T14:55:20.658241+00:00",
+    "split": "test",
+    "language": "all",
+    "languages": [
+      "english",
+      "chinese",
+      "french",
+      "japanese",
+      "korean",
+      "thai"
+    ],
+    "cids": [],
+    "limit_records": 1,
+    "page_text_source": "auto",
+    "max_chars": 12000,
+    "max_completion_tokens": 220,
+    "classifier_method": "openai_text_page_classification",
+    "prompt_version": "v1_three_class_page_verification",
+    "requested_model": "",
+    "model": "gpt-5.4",
+    "classifier_provider": "azure_openai",
+    "classifier_endpoint_alias": "GPT_54_ENDPOINT",
+    "classifier_api_key_alias": "GPT_54_KEY",
+    "classifier_deployment": "gpt-5.4",
+    "vlm_env_propagated": true,
+    "di_ready": true,
+    "di_env_propagated": true
+  },
+  "summary": {
+    "run_id": "task1_subtask2_20260607T145520Z",
+    "split": "test",
+    "language": "all",
+    "languages": [
+      "english",
+      "chinese",
+      "french",
+      "japanese",
+      "korean",
+      "thai"
+    ],
+    "records": 6,
+    "documents": 6,
+    "macro": {
+      "precision": 0.3333333333333333,
+      "recall": 0.13333333333333333,
+      "f1": 0.19047619047619047
+    },
+    "weighted_f1": 0.4761904761904761,
+    "accuracy": 0.3333333333333333,
+    "page_text_sources": {
+      "manifest_excerpt": 3,
+      "fitz": 3
+    },
+    "missing_page_text_records": 0,
+    "failed_predictions": 0,
+    "per_language": {
+      "english": {
+        "records": 1,
+        "documents": 1,
+        "macro": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "weighted_f1": 0.0,
+        "accuracy": 0.0,
+        "per_label": {
+          "no": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "yes but not complete": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "yes": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 1
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "no",
+            "yes but not complete",
+            "yes"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ]
+        },
+        "label_distribution": {
+          "yes": 1
+        },
+        "prediction_distribution": {
+          "no": 1
+        },
+        "page_text_sources": {
+          "manifest_excerpt": 1
+        },
+        "missing_page_text_records": 0,
+        "failed_predictions": 0
+      },
+      "chinese": {
+        "records": 1,
+        "documents": 1,
+        "macro": {
+          "precision": 0.3333333333333333,
+          "recall": 0.3333333333333333,
+          "f1": 0.3333333333333333
+        },
+        "weighted_f1": 1.0,
+        "accuracy": 1.0,
+        "per_label": {
+          "no": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "yes but not complete": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "yes": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 1
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "no",
+            "yes but not complete",
+            "yes"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "label_distribution": {
+          "yes": 1
+        },
+        "prediction_distribution": {
+          "yes": 1
+        },
+        "page_text_sources": {
+          "fitz": 1
+        },
+        "missing_page_text_records": 0,
+        "failed_predictions": 0
+      },
+      "french": {
+        "records": 1,
+        "documents": 1,
+        "macro": {
+          "precision": 0.3333333333333333,
+          "recall": 0.3333333333333333,
+          "f1": 0.3333333333333333
+        },
+        "weighted_f1": 1.0,
+        "accuracy": 1.0,
+        "per_label": {
+          "no": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "yes but not complete": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "yes": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 1
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "no",
+            "yes but not complete",
+            "yes"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "label_distribution": {
+          "yes": 1
+        },
+        "prediction_distribution": {
+          "yes": 1
+        },
+        "page_text_sources": {
+          "manifest_excerpt": 1
+        },
+        "missing_page_text_records": 0,
+        "failed_predictions": 0
+      },
+      "japanese": {
+        "records": 1,
+        "documents": 1,
+        "macro": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "weighted_f1": 0.0,
+        "accuracy": 0.0,
+        "per_label": {
+          "no": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "yes but not complete": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 1
+          },
+          "yes": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "no",
+            "yes but not complete",
+            "yes"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "label_distribution": {
+          "yes but not complete": 1
+        },
+        "prediction_distribution": {
+          "no": 1
+        },
+        "page_text_sources": {
+          "manifest_excerpt": 1
+        },
+        "missing_page_text_records": 0,
+        "failed_predictions": 0
+      },
+      "korean": {
+        "records": 1,
+        "documents": 1,
+        "macro": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "weighted_f1": 0.0,
+        "accuracy": 0.0,
+        "per_label": {
+          "no": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "yes but not complete": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "yes": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 1
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "no",
+            "yes but not complete",
+            "yes"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ]
+        },
+        "label_distribution": {
+          "yes": 1
+        },
+        "prediction_distribution": {
+          "yes but not complete": 1
+        },
+        "page_text_sources": {
+          "fitz": 1
+        },
+        "missing_page_text_records": 0,
+        "failed_predictions": 0
+      },
+      "thai": {
+        "records": 1,
+        "documents": 1,
+        "macro": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "weighted_f1": 0.0,
+        "accuracy": 0.0,
+        "per_label": {
+          "no": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "yes but not complete": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 0
+          },
+          "yes": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 1
+          }
+        },
+        "confusion_matrix": {
+          "labels": [
+            "no",
+            "yes but not complete",
+            "yes"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ]
+        },
+        "label_distribution": {
+          "yes": 1
+        },
+        "prediction_distribution": {
+          "yes but not complete": 1
+        },
+        "page_text_sources": {
+          "fitz": 1
+        },
+        "missing_page_text_records": 0,
+        "failed_predictions": 0
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "no",
+        "yes but not complete",
+        "yes"
+      ],
+      "matrix": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2
+        ]
+      ]
+    }
+  },
+  "records": [
+    {
+      "id": "test_english_000158",
+      "split": "test",
+      "language": "english",
+      "doc_id": "english::06-21-gb-lvmh-rse2022",
+      "cid": "06-21_gb-_lvmh_rse2022",
+      "sid": "CG-AA-430b.3",
+      "code": "CG-AA-430b.3",
+      "page": 32,
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/english/06-21_gb-_lvmh_rse2022.pdf",
+      "topic": "Labour Conditions in the Supply Chain",
+      "metric": "Description of the greatest (1) labour and (2) environmental, health and safety risks in the supply chain",
+      "category": null,
+      "unit": "N/A",
+      "value": "N/A",
+      "label": "yes",
+      "predicted_label": "no",
+      "correct": false,
+      "page_text_source": "manifest_excerpt",
+      "page_text_chars": 353,
+      "page_text_excerpt": "Designed to provide a common ethical foundation for the Group and its Maisons, the LVMH Code of Conduct outlines the …[truncated]",
+      "classifier_status": "ok",
+      "reasoning": "The page only describes the LVMH Code of Conduct for employees and does not discuss labour or environmental, health and safety risks in the supply chain.",
+      "raw_response": "{\"label\":\"no\",\"reasoning\":\"The page only describes the LVMH Code of Conduct for employees and does not discuss labour or environmental, health and safety risks in the supply chain.\"}"
+    },
+    {
+      "id": "test_chinese_000165",
+      "split": "test",
+      "language": "chinese",
+      "doc_id": "chinese::alchip",
+      "cid": "alchip",
+      "sid": 4,
+      "code": "4",
+      "page": 31,
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/chinese/alchip.pdf",
+      "topic": "製造之能源管理",
+      "metric": "(1) 總能源消耗量",
+      "category": null,
+      "unit": "度",
+      "value": "446,540",
+      "label": "yes",
+      "predicted_label": "yes",
+      "correct": true,
+      "page_text_source": "fitz",
+      "page_text_chars": 1343,
+      "page_text_excerpt": "4.2 能資源管理 由於世芯電子係ASIC ( 特殊應用積體電路) 與電路設計元件資料庫和各 種矽智財(IP) 之領導廠商，主要提供客戶IC 委託設計服務，故公司內部無生 產製程導致之工業污染如廢氣、廢水、廢渣之問題。對能源之需求主要…[truncated]",
+      "classifier_status": "ok",
+      "reasoning": "頁面直接揭露2022年度總用電量／總能源消耗量為446,540度，符合該指標所需的量化單位。",
+      "raw_response": "{\"label\":\"yes\",\"reasoning\":\"頁面直接揭露2022年度總用電量／總能源消耗量為446,540度，符合該指標所需的量化單位。\"}"
+    },
+    {
+      "id": "test_french_000093",
+      "split": "test",
+      "language": "french",
+      "doc_id": "french::20230630-rapportesg2022-coveafinance-vf",
+      "cid": "20230630_rapportesg2022_coveafinance_vf",
+      "sid": "FN-AC-410a.2",
+      "code": "FN-AC-410a.2",
+      "page": 5,
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/french/20230630_rapportesg2022_coveafinance_vf.pdf",
+      "topic": "Incorporation of Environmental, Social, and Governance Factors in Investment Management & Advisory",
+      "metric": "Description of approach to incorporation\n of environmental, social and governance\n (ESG) factors in investment or wealth\n management processes and strategies",
+      "category": null,
+      "unit": "N/A",
+      "value": "N/A",
+      "label": "yes",
+      "predicted_label": "yes",
+      "correct": true,
+      "page_text_source": "manifest_excerpt",
+      "page_text_chars": 757,
+      "page_text_excerpt": "Les grands principes encadrant la déclinaison de l’ESG dans sa politique ESG sont déterminés par le comité de directi…[truncated]",
+      "classifier_status": "ok",
+      "reasoning": "La page décrit clairement l’approche d’intégration des facteurs ESG dans la politique et les processus de gestion de Covéa Finance, en précisant les principes directeurs, l’équilibre entre les piliers E, S et G, l’alignement des intérêts et la progressivité de l’intégration.",
+      "raw_response": "{\"label\":\"yes\",\"reasoning\":\"La page décrit clairement l’approche d’intégration des facteurs ESG dans la politique et les processus de gestion de Covéa Finance, en précisant les principes directeurs, l’équilibre entre les piliers E, S et G, l’alignement des intérêts et la progressivité de l’intégration.\"}"
+    },
+    {
+      "id": "test_japanese_000063",
+      "split": "test",
+      "language": "japanese",
+      "doc_id": "japanese::hokkaido-gas",
+      "cid": "hokkaido_gas",
+      "sid": "IF-GU-240a.4",
+      "code": "IF-GU-240a.4",
+      "page": 10,
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/japanese/hokkaido_gas.pdf",
+      "topic": "Energy Affordability",
+      "metric": "Discussion of the impact of external factors, including economic conditions in the service territory, on energy affordability",
+      "category": null,
+      "unit": "N/A",
+      "value": "N/A",
+      "label": "yes but not complete",
+      "predicted_label": "no",
+      "correct": false,
+      "page_text_source": "manifest_excerpt",
+      "page_text_chars": 92,
+      "page_text_excerpt": "まちで活躍する天然ガスコージェネレーション＞新さっぽろ駅周辺地区の低炭素コンパクトシティ＞新さっぽろエネルギーセンターの概要＞スマートな統合型インフラの構築による低炭素コンパクトシティ",
+      "classifier_status": "ok",
+      "reasoning": "このページは新さっぽろエネルギーセンターや低炭素コンパクトシティの概要のみを述べており、サービス地域の経済状況など外部要因がエネルギー affordability に与える影響についての議論はありません。",
+      "raw_response": "{\"label\":\"no\",\"reasoning\":\"このページは新さっぽろエネルギーセンターや低炭素コンパクトシティの概要のみを述べており、サービス地域の経済状況など外部要因がエネルギー affordability に与える影響についての議論はありません。\"}"
+    },
+    {
+      "id": "test_korean_000092",
+      "split": "test",
+      "language": "korean",
+      "doc_id": "korean::bh",
+      "cid": "bh",
+      "sid": "Description of approach to identifying and addressing data security risks in products",
+      "code": "Description of approach to identifying and addressing data security risks in products",
+      "page": 98,
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/korean/bh.pdf",
+      "topic": "Product Security",
+      "metric": "Description of approach to identifying and addressing data security risks in products",
+      "category": null,
+      "unit": null,
+      "value": null,
+      "label": "yes",
+      "predicted_label": "yes but not complete",
+      "correct": false,
+      "page_text_source": "fitz",
+      "page_text_chars": 1111,
+      "page_text_excerpt": "정보보안 정보보호 활동 -98- 정보보호 예방활동 정보보호 인식개선 교육 및 훈련 정보보호 공시 현황 비에이치는 정보보호 기준 및 체계를 회사의 모든 구성원이 충분히 인지하고 실천할 수 있도록 임직 원 및 협력…[truncated]",
+      "classifier_status": "ok",
+      "reasoning": "이 페이지는 ISO 27001, DLP·NAC 운영, 랜섬웨어 예방, 대응 매뉴얼 및 개인정보보호책임자 선임 등 정보보안 리스크 식별·대응 접근을 설명하지만, 제품(product) 자체의 데이터 보안 리스크에 특화된 접근이라고 명확히 밝히지는 않습니다.",
+      "raw_response": "{\"label\":\"yes but not complete\",\"reasoning\":\"이 페이지는 ISO 27001, DLP·NAC 운영, 랜섬웨어 예방, 대응 매뉴얼 및 개인정보보호책임자 선임 등 정보보안 리스크 식별·대응 접근을 설명하지만, 제품(product) 자체의 데이터 보안 리스크에 특화된 접근이라고 명확히 밝히지는 않습니다.\"}"
+    },
+    {
+      "id": "test_thai_000098",
+      "split": "test",
+      "language": "thai",
+      "doc_id": "thai::bafs",
+      "cid": "bafs",
+      "sid": "EM-RM-110a.1",
+      "code": "EM-RM-110a.1",
+      "page": 62,
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/thai/bafs.pdf",
+      "topic": "Greenhouse Gas Emissions",
+      "metric": "Gross global Scope 1 emissions,\npercentage covered under emissionslimiting regulations",
+      "category": "Quantitative",
+      "unit": "tonCo2e",
+      "value": 1753,
+      "label": "yes",
+      "predicted_label": "yes but not complete",
+      "correct": false,
+      "page_text_source": "fitz",
+      "page_text_chars": 1388,
+      "page_text_excerpt": "แผนกลยุทธ์ “ZERO” เพื่่ħอบรรลุุเป้าหมายความเป็นกลางทางคาร์บอนและการปล่่อยก๊๊าซ เรือนกระจกสุุทธิิเป็นศููนย์ในระดัับองค…[truncated]",
+      "classifier_status": "ok",
+      "reasoning": "The page discloses a quantitative greenhouse gas emissions figure of 6,326 tonCO2e for the company's operations and mentions Scope 1, 2, and 3 targets, but it does not provide gross global Scope 1 emissions specifically nor the percentage covered under emissions-limiting regulations.",
+      "raw_response": "{\"label\":\"yes but not complete\",\"reasoning\":\"The page discloses a quantitative greenhouse gas emissions figure of 6,326 tonCO2e for the company's operations and mentions Scope 1, 2, and 3 targets, but it does not provide gross global Scope 1 emissions specifically nor the percentage covered under emissions-limiting regulations.\"}"
+    }
+  ],
+  "records_by_language": {
+    "english": [
+      {
+        "id": "test_english_000158",
+        "split": "test",
+        "language": "english",
+        "doc_id": "english::06-21-gb-lvmh-rse2022",
+        "cid": "06-21_gb-_lvmh_rse2022",
+        "sid": "CG-AA-430b.3",
+        "code": "CG-AA-430b.3",
+        "page": 32,
+        "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/english/06-21_gb-_lvmh_rse2022.pdf",
+        "topic": "Labour Conditions in the Supply Chain",
+        "metric": "Description of the greatest (1) labour and (2) environmental, health and safety risks in the supply chain",
+        "category": null,
+        "unit": "N/A",
+        "value": "N/A",
+        "label": "yes",
+        "predicted_label": "no",
+        "correct": false,
+        "page_text_source": "manifest_excerpt",
+        "page_text_chars": 353,
+        "page_text_excerpt": "Designed to provide a common ethical foundation for the Group and its Maisons, the LVMH Code of Conduct outlines the …[truncated]",
+        "classifier_status": "ok",
+        "reasoning": "The page only describes the LVMH Code of Conduct for employees and does not discuss labour or environmental, health and safety risks in the supply chain.",
+        "raw_response": "{\"label\":\"no\",\"reasoning\":\"The page only describes the LVMH Code of Conduct for employees and does not discuss labour or environmental, health and safety risks in the supply chain.\"}"
+      }
+    ],
+    "chinese": [
+      {
+        "id": "test_chinese_000165",
+        "split": "test",
+        "language": "chinese",
+        "doc_id": "chinese::alchip",
+        "cid": "alchip",
+        "sid": 4,
+        "code": "4",
+        "page": 31,
+        "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/chinese/alchip.pdf",
+        "topic": "製造之能源管理",
+        "metric": "(1) 總能源消耗量",
+        "category": null,
+        "unit": "度",
+        "value": "446,540",
+        "label": "yes",
+        "predicted_label": "yes",
+        "correct": true,
+        "page_text_source": "fitz",
+        "page_text_chars": 1343,
+        "page_text_excerpt": "4.2 能資源管理 由於世芯電子係ASIC ( 特殊應用積體電路) 與電路設計元件資料庫和各 種矽智財(IP) 之領導廠商，主要提供客戶IC 委託設計服務，故公司內部無生 產製程導致之工業污染如廢氣、廢水、廢渣之問題。對能源之需求主要…[truncated]",
+        "classifier_status": "ok",
+        "reasoning": "頁面直接揭露2022年度總用電量／總能源消耗量為446,540度，符合該指標所需的量化單位。",
+        "raw_response": "{\"label\":\"yes\",\"reasoning\":\"頁面直接揭露2022年度總用電量／總能源消耗量為446,540度，符合該指標所需的量化單位。\"}"
+      }
+    ],
+    "french": [
+      {
+        "id": "test_french_000093",
+        "split": "test",
+        "language": "french",
+        "doc_id": "french::20230630-rapportesg2022-coveafinance-vf",
+        "cid": "20230630_rapportesg2022_coveafinance_vf",
+        "sid": "FN-AC-410a.2",
+        "code": "FN-AC-410a.2",
+        "page": 5,
+        "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/french/20230630_rapportesg2022_coveafinance_vf.pdf",
+        "topic": "Incorporation of Environmental, Social, and Governance Factors in Investment Management & Advisory",
+        "metric": "Description of approach to incorporation\n of environmental, social and governance\n (ESG) factors in investment or wealth\n management processes and strategies",
+        "category": null,
+        "unit": "N/A",
+        "value": "N/A",
+        "label": "yes",
+        "predicted_label": "yes",
+        "correct": true,
+        "page_text_source": "manifest_excerpt",
+        "page_text_chars": 757,
+        "page_text_excerpt": "Les grands principes encadrant la déclinaison de l’ESG dans sa politique ESG sont déterminés par le comité de directi…[truncated]",
+        "classifier_status": "ok",
+        "reasoning": "La page décrit clairement l’approche d’intégration des facteurs ESG dans la politique et les processus de gestion de Covéa Finance, en précisant les principes directeurs, l’équilibre entre les piliers E, S et G, l’alignement des intérêts et la progressivité de l’intégration.",
+        "raw_response": "{\"label\":\"yes\",\"reasoning\":\"La page décrit clairement l’approche d’intégration des facteurs ESG dans la politique et les processus de gestion de Covéa Finance, en précisant les principes directeurs, l’équilibre entre les piliers E, S et G, l’alignement des intérêts et la progressivité de l’intégration.\"}"
+      }
+    ],
+    "japanese": [
+      {
+        "id": "test_japanese_000063",
+        "split": "test",
+        "language": "japanese",
+        "doc_id": "japanese::hokkaido-gas",
+        "cid": "hokkaido_gas",
+        "sid": "IF-GU-240a.4",
+        "code": "IF-GU-240a.4",
+        "page": 10,
+        "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/japanese/hokkaido_gas.pdf",
+        "topic": "Energy Affordability",
+        "metric": "Discussion of the impact of external factors, including economic conditions in the service territory, on energy affordability",
+        "category": null,
+        "unit": "N/A",
+        "value": "N/A",
+        "label": "yes but not complete",
+        "predicted_label": "no",
+        "correct": false,
+        "page_text_source": "manifest_excerpt",
+        "page_text_chars": 92,
+        "page_text_excerpt": "まちで活躍する天然ガスコージェネレーション＞新さっぽろ駅周辺地区の低炭素コンパクトシティ＞新さっぽろエネルギーセンターの概要＞スマートな統合型インフラの構築による低炭素コンパクトシティ",
+        "classifier_status": "ok",
+        "reasoning": "このページは新さっぽろエネルギーセンターや低炭素コンパクトシティの概要のみを述べており、サービス地域の経済状況など外部要因がエネルギー affordability に与える影響についての議論はありません。",
+        "raw_response": "{\"label\":\"no\",\"reasoning\":\"このページは新さっぽろエネルギーセンターや低炭素コンパクトシティの概要のみを述べており、サービス地域の経済状況など外部要因がエネルギー affordability に与える影響についての議論はありません。\"}"
+      }
+    ],
+    "korean": [
+      {
+        "id": "test_korean_000092",
+        "split": "test",
+        "language": "korean",
+        "doc_id": "korean::bh",
+        "cid": "bh",
+        "sid": "Description of approach to identifying and addressing data security risks in products",
+        "code": "Description of approach to identifying and addressing data security risks in products",
+        "page": 98,
+        "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/korean/bh.pdf",
+        "topic": "Product Security",
+        "metric": "Description of approach to identifying and addressing data security risks in products",
+        "category": null,
+        "unit": null,
+        "value": null,
+        "label": "yes",
+        "predicted_label": "yes but not complete",
+        "correct": false,
+        "page_text_source": "fitz",
+        "page_text_chars": 1111,
+        "page_text_excerpt": "정보보안 정보보호 활동 -98- 정보보호 예방활동 정보보호 인식개선 교육 및 훈련 정보보호 공시 현황 비에이치는 정보보호 기준 및 체계를 회사의 모든 구성원이 충분히 인지하고 실천할 수 있도록 임직 원 및 협력…[truncated]",
+        "classifier_status": "ok",
+        "reasoning": "이 페이지는 ISO 27001, DLP·NAC 운영, 랜섬웨어 예방, 대응 매뉴얼 및 개인정보보호책임자 선임 등 정보보안 리스크 식별·대응 접근을 설명하지만, 제품(product) 자체의 데이터 보안 리스크에 특화된 접근이라고 명확히 밝히지는 않습니다.",
+        "raw_response": "{\"label\":\"yes but not complete\",\"reasoning\":\"이 페이지는 ISO 27001, DLP·NAC 운영, 랜섬웨어 예방, 대응 매뉴얼 및 개인정보보호책임자 선임 등 정보보안 리스크 식별·대응 접근을 설명하지만, 제품(product) 자체의 데이터 보안 리스크에 특화된 접근이라고 명확히 밝히지는 않습니다.\"}"
+      }
+    ],
+    "thai": [
+      {
+        "id": "test_thai_000098",
+        "split": "test",
+        "language": "thai",
+        "doc_id": "thai::bafs",
+        "cid": "bafs",
+        "sid": "EM-RM-110a.1",
+        "code": "EM-RM-110a.1",
+        "page": 62,
+        "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/thai/bafs.pdf",
+        "topic": "Greenhouse Gas Emissions",
+        "metric": "Gross global Scope 1 emissions,\npercentage covered under emissionslimiting regulations",
+        "category": "Quantitative",
+        "unit": "tonCo2e",
+        "value": 1753,
+        "label": "yes",
+        "predicted_label": "yes but not complete",
+        "correct": false,
+        "page_text_source": "fitz",
+        "page_text_chars": 1388,
+        "page_text_excerpt": "แผนกลยุทธ์ “ZERO” เพื่่ħอบรรลุุเป้าหมายความเป็นกลางทางคาร์บอนและการปล่่อยก๊๊าซ เรือนกระจกสุุทธิิเป็นศููนย์ในระดัับองค…[truncated]",
+        "classifier_status": "ok",
+        "reasoning": "The page discloses a quantitative greenhouse gas emissions figure of 6,326 tonCO2e for the company's operations and mentions Scope 1, 2, and 3 targets, but it does not provide gross global Scope 1 emissions specifically nor the percentage covered under emissions-limiting regulations.",
+        "raw_response": "{\"label\":\"yes but not complete\",\"reasoning\":\"The page discloses a quantitative greenhouse gas emissions figure of 6,326 tonCO2e for the company's operations and mentions Scope 1, 2, and 3 targets, but it does not provide gross global Scope 1 emissions specifically nor the percentage covered under emissions-limiting regulations.\"}"
+      }
+    ]
+  }
+}

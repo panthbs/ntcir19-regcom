@@ -1,0 +1,23 @@
+# NTCIR-19 RegCOM release — Python dependencies.
+#
+# The reporting and post-hoc analysis scripts (scripts/reporting/*) only need the
+# "Analysis & reporting" block. The "Pipeline" block is additionally required to
+# re-run the TOC localization / verification pipelines from the raw dataset
+# (scripts/run_task1_*_pipeline.py, scripts/pipeline/*), which also need the
+# official dataset and the credentials in .env.
+
+# --- Analysis & reporting (sufficient to reproduce the paper's tables/stats) ---
+numpy>=1.24.0
+scipy>=1.10.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+
+# --- Pipeline (re-running localization/verification from the raw dataset) ---
+openai>=1.0.0
+azure-ai-documentintelligence>=1.0.0
+PyMuPDF>=1.23.0          # imported as `fitz`
+Pillow>=10.0.0
+scikit-learn>=1.3.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+tqdm>=4.65.0

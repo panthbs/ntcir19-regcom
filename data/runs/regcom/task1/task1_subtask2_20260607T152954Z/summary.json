@@ -1,0 +1,118 @@
+{
+  "run_id": "task1_subtask2_20260607T152954Z",
+  "split": "test",
+  "language": "korean",
+  "languages": [
+    "korean"
+  ],
+  "records": 149,
+  "documents": 9,
+  "macro": {
+    "precision": 0.702181388351601,
+    "recall": 0.7034915720674234,
+    "f1": 0.7016608445179874
+  },
+  "weighted_f1": 0.72562810721967,
+  "accuracy": 0.7315436241610739,
+  "page_text_sources": {
+    "fitz": 149
+  },
+  "missing_page_text_records": 0,
+  "failed_predictions": 0,
+  "per_language": {
+    "korean": {
+      "records": 149,
+      "documents": 9,
+      "macro": {
+        "precision": 0.702181388351601,
+        "recall": 0.7034915720674234,
+        "f1": 0.7016608445179874
+      },
+      "weighted_f1": 0.72562810721967,
+      "accuracy": 0.7315436241610739,
+      "per_label": {
+        "no": {
+          "precision": 0.8636363636363636,
+          "recall": 0.95,
+          "f1": 0.9047619047619048,
+          "support": 60
+        },
+        "yes but not complete": {
+          "precision": 0.5833333333333334,
+          "recall": 0.5526315789473685,
+          "f1": 0.5675675675675675,
+          "support": 38
+        },
+        "yes": {
+          "precision": 0.6595744680851063,
+          "recall": 0.6078431372549019,
+          "f1": 0.6326530612244898,
+          "support": 51
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "no",
+          "yes but not complete",
+          "yes"
+        ],
+        "matrix": [
+          [
+            57,
+            1,
+            2
+          ],
+          [
+            3,
+            21,
+            14
+          ],
+          [
+            6,
+            14,
+            31
+          ]
+        ]
+      },
+      "label_distribution": {
+        "yes": 51,
+        "no": 60,
+        "yes but not complete": 38
+      },
+      "prediction_distribution": {
+        "yes but not complete": 36,
+        "no": 66,
+        "yes": 47
+      },
+      "page_text_sources": {
+        "fitz": 149
+      },
+      "missing_page_text_records": 0,
+      "failed_predictions": 0
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "no",
+      "yes but not complete",
+      "yes"
+    ],
+    "matrix": [
+      [
+        57,
+        1,
+        2
+      ],
+      [
+        3,
+        21,
+        14
+      ],
+      [
+        6,
+        14,
+        31
+      ]
+    ]
+  }
+}

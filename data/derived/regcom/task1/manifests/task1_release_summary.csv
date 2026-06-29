@@ -1,0 +1,19 @@
+resource_type,split,language,path,row_count,unique_cid_count,unique_file_stem_count,label_counts_json
+training_json,training,chinese,data/raw/regcom/ntcir19/task1/Training Set/chinese_knowledge_base.json,189,15,90,"{""no"": 84, ""yes"": 92, ""yes but not complete"": 13}"
+training_json,training,english,data/raw/regcom/ntcir19/task1/Training Set/english_knowledge_base.json,193,9,109,"{""no"": 84, ""yes"": 75, ""yes but not complete"": 34}"
+training_json,training,french,data/raw/regcom/ntcir19/task1/Training Set/french_knowledge_base.json,174,9,100,"{""no"": 60, ""yes"": 93, ""yes but not complete"": 21}"
+training_json,training,japanese,data/raw/regcom/ntcir19/task1/Training Set/japanese_knowledge_base.json,122,9,92,"{""no"": 54, ""yes"": 38, ""yes but not complete"": 30}"
+training_json,training,korean,data/raw/regcom/ntcir19/task1/Training Set/korean_knowledge_base.json,143,9,86,"{""no"": 67, ""yes"": 43, ""yes but not complete"": 33}"
+training_json,training,thai,data/raw/regcom/ntcir19/task1/Training Set/thai_knowledge_base.json,121,11,78,"{""no"": 66, ""yes"": 46, ""yes but not complete"": 9}"
+test_json,test,chinese,data/raw/regcom/ntcir19/task1/Test Set/chinese_test.json,189,15,82,"{""no"": 84, ""yes"": 89, ""yes but not complete"": 16}"
+test_json,test,english,data/raw/regcom/ntcir19/task1/Test Set/english_test.json,201,9,111,"{""no"": 82, ""yes"": 88, ""yes but not complete"": 31}"
+test_json,test,french,data/raw/regcom/ntcir19/task1/Test Set/french_test.json,192,9,106,"{""no"": 80, ""yes"": 89, ""yes but not complete"": 23}"
+test_json,test,japanese,data/raw/regcom/ntcir19/task1/Test Set/japanese_test.json,130,9,87,"{""no"": 61, ""yes"": 37, ""yes but not complete"": 32}"
+test_json,test,korean,data/raw/regcom/ntcir19/task1/Test Set/korean_test.json,149,9,90,"{""no"": 60, ""yes"": 51, ""yes but not complete"": 38}"
+test_json,test,thai,data/raw/regcom/ntcir19/task1/Test Set/thai_test.json,121,11,73,"{""no"": 57, ""yes"": 50, ""yes but not complete"": 14}"
+pdf_corpus,pdf,chinese,data/raw/regcom/ntcir19/task1/PDF/chinese,15,15,15,{}
+pdf_corpus,pdf,english,data/raw/regcom/ntcir19/task1/PDF/english,9,9,9,{}
+pdf_corpus,pdf,french,data/raw/regcom/ntcir19/task1/PDF/french,9,9,9,{}
+pdf_corpus,pdf,japanese,data/raw/regcom/ntcir19/task1/PDF/japanese,10,10,10,{}
+pdf_corpus,pdf,korean,data/raw/regcom/ntcir19/task1/PDF/korean,9,9,9,{}
+pdf_corpus,pdf,thai,data/raw/regcom/ntcir19/task1/PDF/thai,16,16,16,{}

@@ -1,0 +1,10 @@
+\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.20\linewidth}>{\raggedright\arraybackslash}p{0.21\linewidth}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Failure type & Metric & Observation \\
+\midrule
+Section rescue & EM-MD-540a.1 & The lexical run expanded emissions and appendix-like pages and missed gold page 14. The VLM run selected \textit{Process safety} and returned page 14 exactly. \\
+Exact-page drift & EM-MD-110a.1 & The VLM run selected the correct \textit{Carbon emissions} section, but the joint page verifier returned page 19 while the gold page is 18, showing sensitivity to adjacent evidence pages. \\
+Gold-empty ambiguity & EM-MD-540a.4 & The official gold set is empty, but the VLM run selected page 13 because it discusses safety management systems; this becomes a false positive under strict page retrieval scoring. \\
+\bottomrule
+\end{tabularx}

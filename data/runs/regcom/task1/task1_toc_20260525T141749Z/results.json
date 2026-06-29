@@ -1,0 +1,540 @@
+{
+  "config": {
+    "run_id": "task1_toc_20260525T141749Z",
+    "created_at": "2026-05-25T14:17:49.879005+00:00",
+    "split": "train",
+    "language": "english",
+    "cids": [
+      "esg-report-2022"
+    ],
+    "limit_docs": 1,
+    "max_sections": 3,
+    "max_pages_per_section": 12,
+    "max_verified_pages": 5,
+    "verifier": "heuristic",
+    "model": "gpt-4.1-mini",
+    "page_dpi": 150
+  },
+  "summary": {
+    "run_id": "task1_toc_20260525T141749Z",
+    "split": "train",
+    "language": "english",
+    "documents": 1,
+    "metrics": 7,
+    "macro": {
+      "precision": 0.028571428571428574,
+      "recall": 0.14285714285714285,
+      "f1": 0.04761904761904762
+    }
+  },
+  "documents": [
+    {
+      "doc_id": "english::esg-report-2022",
+      "cid": "esg-report-2022",
+      "pdf_path": "data/raw/regcom/ntcir19/task1/PDF/english/esg-report-2022.pdf",
+      "toc_entry_count": 0,
+      "toc_entries": [],
+      "metrics": [
+        {
+          "sid": "FN-CB-230a.2",
+          "topic": "Data Security",
+          "metric": "Description of approach to identifying and\naddressing data security risks",
+          "gold_pages": [
+            34
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            51,
+            6,
+            47,
+            9,
+            7
+          ],
+          "predicted_pages": [
+            6,
+            47,
+            51
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_details": [
+            {
+              "page": 51,
+              "score": 0.069444,
+              "excerpt": "\u001b \u001a\u0019\u001b\u0018 51 arab bank at a glance esg at arab bank governance environment social esg scorecard gri standard disclosure …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 6,
+              "score": 0.059429,
+              "excerpt": "esg at arab bank in this section - esg and sustainability approach - arab bank material issues - engaging stakeholder…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 47,
+              "score": 0.042837,
+              "excerpt": "\u001b \u001a\u0019\u001b\u0018 47 arab bank at a glance esg at arab bank governance environment social esg scorecard appendix d: material top…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 9,
+              "score": 0.033245,
+              "excerpt": "\u001b \u001a\u0019\u001b\u0018 9 arab bank at a glance esg at arab bank governance environment social esg scorecard during 2022, we conducted…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 7,
+              "score": 0.031019,
+              "excerpt": "\u001b \u001a\u0019\u001b\u0018 7 arab bank at a glance esg at arab bank governance environment social esg scorecard esg at arab bank the bank…[truncated]",
+              "decision": false,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 3,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-240a.1",
+          "topic": "Financial\nInclusion &\nCapacity\nBuilding",
+          "metric": "(1) Number and (2) amount of loans\noutstanding that qualify for programmes\ndesigned to promote small business and\ncommunity development 2",
+          "gold_pages": [
+            16,
+            20,
+            25,
+            35,
+            37
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            19,
+            47,
+            10,
+            33,
+            51
+          ],
+          "predicted_pages": [
+            10,
+            19,
+            33,
+            47,
+            51
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_details": [
+            {
+              "page": 19,
+              "score": 0.09152,
+              "excerpt": "social advancing social development in this section - our customers – banking solutions for impact - our employees – …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 47,
+              "score": 0.077692,
+              "excerpt": "\u001b \u001a\u0019\u001b\u0018 47 arab bank at a glance esg at arab bank governance environment social esg scorecard appendix d: material top…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 33,
+              "score": 0.063486,
+              "excerpt": "esg scorecard we monitor and evaluate our progress by utilizing key performance indicators (kpis) that hold strategic…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 51,
+              "score": 0.061819,
+              "excerpt": "\u001b \u001a\u0019\u001b\u0018 51 arab bank at a glance esg at arab bank governance environment social esg scorecard gri standard disclosure …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 10,
+              "score": 0.060361,
+              "excerpt": "\u001b \u001a\u0019\u001b\u0018 10 arab bank at a glance esg at arab bank governance environment social esg scorecard goal our contribution pa…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 5,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-410a.2",
+          "topic": "Incorporation\nof\nEnvironmental,\nSocial, and\nGovernance\nFactors in\nCredit Analysis",
+          "metric": "Description of approach to incorporation\nof environmental, social and governance\n(ESG) factors in credit analysis",
+          "gold_pages": [
+            7,
+            10,
+            16
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            11,
+            33,
+            15,
+            51,
+            19
+          ],
+          "predicted_pages": [
+            11,
+            15,
+            19,
+            33,
+            51
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_details": [
+            {
+              "page": 11,
+              "score": 0.118889,
+              "excerpt": "governance integrating esg in our governance model in this section - good governance - conduct and trust - governance…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 33,
+              "score": 0.117532,
+              "excerpt": "esg scorecard we monitor and evaluate our progress by utilizing key performance indicators (kpis) that hold strategic…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 15,
+              "score": 0.111475,
+              "excerpt": "environmental supporting the transition to a low-carbon economy in this section - environmental finance - reducing th…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 51,
+              "score": 0.091632,
+              "excerpt": "\u001b \u001a\u0019\u001b\u0018 51 arab bank at a glance esg at arab bank governance environment social esg scorecard gri standard disclosure …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 19,
+              "score": 0.081304,
+              "excerpt": "social advancing social development in this section - our customers – banking solutions for impact - our employees – …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 3,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-410b.4",
+          "topic": "Financed\nEmissions",
+          "metric": "Description of the methodology used to\ncalculate financed emissions",
+          "gold_pages": [
+            17
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            15,
+            45,
+            11,
+            2,
+            7
+          ],
+          "predicted_pages": [
+            2,
+            7,
+            11,
+            15,
+            45
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_details": [
+            {
+              "page": 15,
+              "score": 0.040169,
+              "excerpt": "environmental supporting the transition to a low-carbon economy in this section - environmental finance - reducing th…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 45,
+              "score": 0.030116,
+              "excerpt": "\u001b \u001a\u0019\u001b\u0018 45 arab bank at a glance esg at arab bank governance environment social esg scorecard appendices appendix a: r…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 11,
+              "score": 0.029104,
+              "excerpt": "governance integrating esg in our governance model in this section - good governance - conduct and trust - governance…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 2,
+              "score": 0.02849,
+              "excerpt": "\u001b \u001a\u0019\u001b\u0018 2 arab bank at a glance esg at arab bank governance environment social esg scorecard welcome to our 2022 esg r…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 7,
+              "score": 0.027891,
+              "excerpt": "\u001b \u001a\u0019\u001b\u0018 7 arab bank at a glance esg at arab bank governance environment social esg scorecard esg at arab bank the bank…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-510a.1",
+          "topic": "Business\nEthics",
+          "metric": "Total amount of monetary losses as a result of legal proceedings associated with fraud, insider trading, antitrust, anti-competitive behaviour, market manipulation, malpractice, or other related financial industry laws or regulations 4",
+          "gold_pages": [
+            34
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            47,
+            34,
+            9,
+            49,
+            32
+          ],
+          "predicted_pages": [
+            9,
+            32,
+            34,
+            47,
+            49
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_details": [
+            {
+              "page": 47,
+              "score": 0.089918,
+              "excerpt": "\u001b \u001a\u0019\u001b\u0018 47 arab bank at a glance esg at arab bank governance environment social esg scorecard appendix d: material top…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 34,
+              "score": 0.085216,
+              "excerpt": "\u001b \u001a\u0019\u001b\u0018 34 arab bank at a glance esg at arab bank governance environment social esg scorecard governance of esg govern…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 9,
+              "score": 0.070174,
+              "excerpt": "\u001b \u001a\u0019\u001b\u0018 9 arab bank at a glance esg at arab bank governance environment social esg scorecard during 2022, we conducted…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 32,
+              "score": 0.069312,
+              "excerpt": "\u001b \u001a\u0019\u001b\u0018 32 arab bank at a glance esg at arab bank governance environment social esg scorecard our suppliers’ social im…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 49,
+              "score": 0.068535,
+              "excerpt": "\u001b \u001a\u0019\u001b\u0018 49 arab bank at a glance esg at arab bank governance environment social esg scorecard gri standard disclosure …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 1,
+            "fp": 4,
+            "fn": 0,
+            "precision": 0.2,
+            "recall": 1.0,
+            "f1": 0.33333333333333337
+          }
+        },
+        {
+          "sid": "FN-CB-510a.2",
+          "topic": "Business\nEthics",
+          "metric": "Description of whistleblower policies and\nprocedures",
+          "gold_pages": [
+            13
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            15,
+            47,
+            11,
+            7,
+            48
+          ],
+          "predicted_pages": [
+            7,
+            11,
+            15,
+            47,
+            48
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_details": [
+            {
+              "page": 15,
+              "score": 0.04382,
+              "excerpt": "environmental supporting the transition to a low-carbon economy in this section - environmental finance - reducing th…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 47,
+              "score": 0.037425,
+              "excerpt": "\u001b \u001a\u0019\u001b\u0018 47 arab bank at a glance esg at arab bank governance environment social esg scorecard appendix d: material top…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 11,
+              "score": 0.028889,
+              "excerpt": "governance integrating esg in our governance model in this section - good governance - conduct and trust - governance…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 7,
+              "score": 0.028565,
+              "excerpt": "\u001b \u001a\u0019\u001b\u0018 7 arab bank at a glance esg at arab bank governance environment social esg scorecard esg at arab bank the bank…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 48,
+              "score": 0.024932,
+              "excerpt": "\u001b \u001a\u0019\u001b\u0018 48 arab bank at a glance esg at arab bank governance environment social esg scorecard appendix d: gri content …[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        {
+          "sid": "FN-CB-550a.2",
+          "topic": "Systemic Risk\nManagement",
+          "metric": "Description of approach to integrate results of mandatory and voluntary stress tests into capital adequacy planning, long-term corporate strategy, and other business activities",
+          "gold_pages": [
+            13
+          ],
+          "candidate_sections": [],
+          "candidate_pages": [
+            47,
+            33,
+            7,
+            4,
+            12
+          ],
+          "predicted_pages": [
+            4,
+            7,
+            12,
+            33,
+            47
+          ],
+          "locator_source": "full_document_fallback",
+          "verifier": "heuristic",
+          "verifier_details": [
+            {
+              "page": 47,
+              "score": 0.077064,
+              "excerpt": "\u001b \u001a\u0019\u001b\u0018 47 arab bank at a glance esg at arab bank governance environment social esg scorecard appendix d: material top…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 33,
+              "score": 0.074597,
+              "excerpt": "esg scorecard we monitor and evaluate our progress by utilizing key performance indicators (kpis) that hold strategic…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 7,
+              "score": 0.072188,
+              "excerpt": "\u001b \u001a\u0019\u001b\u0018 7 arab bank at a glance esg at arab bank governance environment social esg scorecard esg at arab bank the bank…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 4,
+              "score": 0.067464,
+              "excerpt": "\u001b \u001a\u0019\u001b\u0018 4 arab bank at a glance esg at arab bank governance environment social esg scorecard arab bank at a glance con…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            },
+            {
+              "page": 12,
+              "score": 0.066889,
+              "excerpt": "\u001b \u001a\u0019\u001b\u0018 12 arab bank at a glance esg at arab bank governance environment social esg scorecard good governance good gov…[truncated]",
+              "decision": true,
+              "reason": "heuristic lexical overlap"
+            }
+          ],
+          "scores": {
+            "tp": 0,
+            "fp": 5,
+            "fn": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      ],
+      "summary": {
+        "precision": 0.028571428571428574,
+        "recall": 0.14285714285714285,
+        "f1": 0.04761904761904762
+      }
+    }
+  ]
+}
