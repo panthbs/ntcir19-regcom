@@ -11,6 +11,13 @@ significance tests.
 > this repo. To re-run the pipelines end to end you must obtain the dataset
 > separately and place it under `data/raw/regcom/ntcir19/task1/`.
 
+## Pre-registrations
+
+The analysis plans for the table-of-contents retrieval ladder and for the few-shot
+verifier experiment were committed before those runs and are published verbatim under
+[`preregistrations/`](preregistrations/), including a pilot gate that **failed** and the
+reasoning for continuing anyway. The paper cites them from footnotes 3 and 4.
+
 ## Layout
 
 ```text
@@ -32,6 +39,7 @@ data/
   derived/regcom/task1/     # manifests (task records), gold, splits, baselines, diagnostics
   processed/task1/          # model output predictions (both subtasks)
 paper/tables/               # exported LaTeX tables + paper_metrics.json + stats supplement
+preregistrations/           # analysis plans committed before the runs they govern
 ```
 
 ## Quick start (reproduce the reported statistics)
