@@ -1,9 +1,11 @@
-\begin{tabular}{llrrrrrr}
+\begin{tabular}{lrrrr}
 \toprule
-Verifier input & Evidence source & Records & $P$ & $R$ & Macro-$\mathrm{F}_1$ & Acc. & Missing \\
+Input & $P$ & $R$ & Macro-$\mathrm{F}_1$ & Acc. \\
 \midrule
-Text-only & PyMuPDF text, Azure DI fallback & 982 & 57.1 & 56.1 & 55.4 & 62.4 & txt 2 \\
-Image-only & Rendered full page & 982 & 60.4 & 60.2 & 60.0 & 66.9 & txt 0 \\
-Text + image & Page text and rendered full page & 982 & 61.9 & 62.5 & 61.8 & 67.4 & txt 2 \\
+Text-only & 57.5 & 56.6 & 55.9 & 62.9 \\
+Image-only & 60.8 & 60.7 & 60.5 & 67.4 \\
+Text + image (T+I) & 62.4 & 63.1 & 62.4 & 67.9 \\
+\quad + few-shot (text) & \textbf{63.9} & \textbf{64.5} & \textbf{63.9} & 69.4 \\
+\quad + few-shot (text + image) & 63.7 & 64.5 & 63.8 & \textbf{69.5} \\
 \bottomrule
 \end{tabular}

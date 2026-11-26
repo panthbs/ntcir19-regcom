@@ -1,7 +1,9 @@
 {
-  "generated_at": "2026-06-29T18:12:30.820354+00:00",
+  "generated_at": "2026-06-23T16:24:17.829324+00:00",
   "exclusion_policy": {
-    "excluded_doc_ids": [],
+    "excluded_doc_ids": [
+      "thai::tisco"
+    ],
     "reason": "Verified source-alignment anomaly excluded from anomaly-filtered paper evaluation."
   },
   "data_diagnostics": {
@@ -100,7 +102,9 @@
     }
   },
   "dataset_audit": {
-    "excluded_doc_ids": [],
+    "excluded_doc_ids": [
+      "thai::tisco"
+    ],
     "per_language": {
       "english": {
         "test_docs": 9,
@@ -143,21 +147,21 @@
         "subtask2_no": 60
       },
       "thai": {
-        "test_docs": 11,
-        "subtask1_metrics": 67,
-        "subtask2_records": 121,
-        "subtask2_yes": 50,
-        "subtask2_partial": 14,
-        "subtask2_no": 57
+        "test_docs": 10,
+        "subtask1_metrics": 60,
+        "subtask2_records": 106,
+        "subtask2_yes": 44,
+        "subtask2_partial": 11,
+        "subtask2_no": 51
       }
     },
     "overall": {
-      "test_docs": 62,
-      "subtask1_metrics": 445,
-      "subtask2_records": 982,
-      "subtask2_yes": 404,
-      "subtask2_partial": 154,
-      "subtask2_no": 424
+      "test_docs": 61,
+      "subtask1_metrics": 438,
+      "subtask2_records": 967,
+      "subtask2_yes": 398,
+      "subtask2_partial": 151,
+      "subtask2_no": 418
     }
   },
   "subtask1": {
@@ -259,11 +263,11 @@
       },
       "thai": {
         "run_id": "task1_toc_20260607T151433Z",
-        "documents": 11,
-        "metrics": 67,
-        "precision": 0.13432835820895522,
-        "recall": 0.13432835820895522,
-        "f1": 0.13432835820895522,
+        "documents": 10,
+        "metrics": 60,
+        "precision": 0.13333333333333333,
+        "recall": 0.13333333333333333,
+        "f1": 0.13333333333333333,
         "toc_failed_documents": 0,
         "manifest_path": null,
         "max_sections": 3,
@@ -356,17 +360,53 @@
       }
     },
     "vlm_subset": {
-      "reference": null,
-      "vlm_guided": null
+      "reference": {
+        "run_id": "task1_toc_20260607T151202Z",
+        "documents": 9,
+        "metrics": 74,
+        "precision": 0.04256756756756756,
+        "recall": 0.09234234234234234,
+        "f1": 0.05404332904332904,
+        "toc_failed_documents": 0,
+        "manifest_path": null,
+        "max_sections": 3,
+        "max_pages_per_section": 12,
+        "method_label": null,
+        "run_profile": null,
+        "locator_method": null,
+        "section_reasoner": null,
+        "verifier": "heuristic",
+        "limit_docs": 0,
+        "cids": []
+      },
+      "vlm_guided": {
+        "run_id": "task1_vlm_toc_20260611T164037Z",
+        "documents": 9,
+        "metrics": 74,
+        "precision": 0.38626126126126126,
+        "recall": 0.4123873873873874,
+        "f1": 0.3794079794079794,
+        "toc_failed_documents": 0,
+        "manifest_path": "/home/panth/Projects/PhD/LSR/data/derived/regcom/task1/manifests/by_language/english/subtask1_test.jsonl",
+        "max_sections": 1,
+        "max_pages_per_section": 12,
+        "method_label": "paper_intended_v1",
+        "run_profile": "intended_v1",
+        "locator_method": "lexicon_vlm_hybrid",
+        "section_reasoner": "vlm",
+        "verifier": "openai_vision",
+        "limit_docs": 0,
+        "cids": []
+      }
     },
     "vlm_diagnostics": {
-      "paired_metrics": 0,
-      "non_empty_gold_metrics": 0,
-      "empty_gold_metrics": 0,
-      "improved_metrics": 0,
-      "tied_metrics": 0,
-      "worse_metrics": 0,
-      "mean_f1_delta": null
+      "paired_metrics": 74,
+      "non_empty_gold_metrics": 61,
+      "empty_gold_metrics": 13,
+      "improved_metrics": 34,
+      "tied_metrics": 36,
+      "worse_metrics": 4,
+      "mean_f1_delta": 0.32536465036465034
     },
     "vlm_near_miss": {
       "definition": {
@@ -377,35 +417,874 @@
         "section_hit_rate": "any predicted page and any gold page fall in the same derived ToC span; coverage reports gold-page ToC-span availability"
       },
       "reference": {
-        "metrics": 0,
-        "metrics_with_predictions": 0,
+        "metrics": 61,
+        "metrics_with_predictions": 61,
         "no_prediction_metrics": 0,
-        "exact_f1": null,
-        "exact_hit_rate": null,
-        "near_at_1": null,
-        "near_at_3": null,
-        "median_distance": null,
-        "mean_distance": null,
-        "graded_score": null,
-        "section_hit_rate": null,
-        "section_gold_coverage": null
+        "exact_f1": 0.0655607598230549,
+        "exact_hit_rate": 0.14754098360655737,
+        "near_at_1": 0.19672131147540983,
+        "near_at_3": 0.4426229508196721,
+        "median_distance": 5.0,
+        "mean_distance": 11.163934426229508,
+        "graded_score": 0.3073770491803279,
+        "section_hit_rate": 0.4262295081967213,
+        "section_gold_coverage": 0.7377049180327869
       },
       "vlm_guided": {
-        "metrics": 0,
-        "metrics_with_predictions": 0,
-        "no_prediction_metrics": 0,
-        "exact_f1": null,
-        "exact_hit_rate": null,
-        "near_at_1": null,
-        "near_at_3": null,
-        "median_distance": null,
-        "mean_distance": null,
-        "graded_score": null,
-        "section_hit_rate": null,
-        "section_gold_coverage": null
+        "metrics": 61,
+        "metrics_with_predictions": 53,
+        "no_prediction_metrics": 8,
+        "exact_f1": 0.41108508977361435,
+        "exact_hit_rate": 0.5245901639344263,
+        "near_at_1": 0.6065573770491803,
+        "near_at_3": 0.639344262295082,
+        "median_distance": 0.0,
+        "mean_distance": 3.5660377358490565,
+        "graded_score": 0.6024590163934426,
+        "section_hit_rate": 0.6065573770491803,
+        "section_gold_coverage": 0.9180327868852459
       }
     },
-    "vlm_multilingual": null
+    "vlm_multilingual": {
+      "per_language": {
+        "english": {
+          "reference": {
+            "run_id": "task1_toc_20260607T151202Z",
+            "documents": 9,
+            "metrics": 74,
+            "precision": 0.04256756756756756,
+            "recall": 0.09234234234234234,
+            "f1": 0.05404332904332904,
+            "toc_failed_documents": 0,
+            "manifest_path": null,
+            "max_sections": 3,
+            "max_pages_per_section": 12,
+            "method_label": null,
+            "run_profile": null,
+            "locator_method": null,
+            "section_reasoner": null,
+            "verifier": "heuristic",
+            "limit_docs": 0,
+            "cids": []
+          },
+          "vlm_guided": {
+            "run_id": "task1_vlm_toc_20260611T164037Z",
+            "documents": 9,
+            "metrics": 74,
+            "precision": 0.38626126126126126,
+            "recall": 0.4123873873873874,
+            "f1": 0.3794079794079794,
+            "toc_failed_documents": 0,
+            "manifest_path": "/home/panth/Projects/PhD/LSR/data/derived/regcom/task1/manifests/by_language/english/subtask1_test.jsonl",
+            "max_sections": 1,
+            "max_pages_per_section": 12,
+            "method_label": "paper_intended_v1",
+            "run_profile": "intended_v1",
+            "locator_method": "lexicon_vlm_hybrid",
+            "section_reasoner": "vlm",
+            "verifier": "openai_vision",
+            "limit_docs": 0,
+            "cids": []
+          },
+          "paired_metrics": 74,
+          "diagnostics": {
+            "paired_metrics": 74,
+            "non_empty_gold_metrics": 61,
+            "empty_gold_metrics": 13,
+            "improved_metrics": 34,
+            "tied_metrics": 36,
+            "worse_metrics": 4,
+            "mean_f1_delta": 0.32536465036465034
+          },
+          "source_alignment_anomalies": {
+            "registry_path": "data/derived/regcom/task1/diagnostics/source_alignment_anomalies.json",
+            "count": 0,
+            "affected_languages": [],
+            "affected_cids": [],
+            "affected_paired_metrics": 0,
+            "items": []
+          },
+          "near_miss": {
+            "definition": {
+              "scope": "paired non-empty-gold Subtask 1 metrics",
+              "near_at_1": "nearest predicted page is within 1 page of any gold page",
+              "near_at_3": "nearest predicted page is within 3 pages of any gold page",
+              "graded_score": "exact=1.0, within_1=0.75, within_3=0.5, otherwise_or_no_prediction=0.0",
+              "section_hit_rate": "any predicted page and any gold page fall in the same derived ToC span; coverage reports gold-page ToC-span availability"
+            },
+            "reference": {
+              "metrics": 61,
+              "metrics_with_predictions": 61,
+              "no_prediction_metrics": 0,
+              "exact_f1": 0.0655607598230549,
+              "exact_hit_rate": 0.14754098360655737,
+              "near_at_1": 0.19672131147540983,
+              "near_at_3": 0.4426229508196721,
+              "median_distance": 5.0,
+              "mean_distance": 11.163934426229508,
+              "graded_score": 0.3073770491803279,
+              "section_hit_rate": 0.4262295081967213,
+              "section_gold_coverage": 0.7377049180327869
+            },
+            "vlm_guided": {
+              "metrics": 61,
+              "metrics_with_predictions": 53,
+              "no_prediction_metrics": 8,
+              "exact_f1": 0.41108508977361435,
+              "exact_hit_rate": 0.5245901639344263,
+              "near_at_1": 0.6065573770491803,
+              "near_at_3": 0.639344262295082,
+              "median_distance": 0.0,
+              "mean_distance": 3.5660377358490565,
+              "graded_score": 0.6024590163934426,
+              "section_hit_rate": 0.6065573770491803,
+              "section_gold_coverage": 0.9180327868852459
+            }
+          }
+        },
+        "chinese": {
+          "reference": {
+            "run_id": "task1_toc_20260607T151533Z",
+            "documents": 15,
+            "metrics": 127,
+            "precision": 0.28346456692913385,
+            "recall": 0.28346456692913385,
+            "f1": 0.28346456692913385,
+            "toc_failed_documents": 1,
+            "manifest_path": null,
+            "max_sections": 3,
+            "max_pages_per_section": 12,
+            "method_label": null,
+            "run_profile": null,
+            "locator_method": null,
+            "section_reasoner": null,
+            "verifier": "heuristic",
+            "limit_docs": 0,
+            "cids": []
+          },
+          "vlm_guided": {
+            "run_id": "task1_vlm_toc_20260611T205850Z",
+            "documents": 15,
+            "metrics": 127,
+            "precision": 0.3057742782152231,
+            "recall": 0.36482939632545935,
+            "f1": 0.3220472440944882,
+            "toc_failed_documents": 0,
+            "manifest_path": "/home/panth/Projects/PhD/LSR/data/derived/regcom/task1/manifests/by_language/chinese/subtask1_test.jsonl",
+            "max_sections": 1,
+            "max_pages_per_section": 12,
+            "method_label": "paper_intended_v1",
+            "run_profile": "intended_v1",
+            "locator_method": "lexicon_vlm_hybrid",
+            "section_reasoner": "vlm",
+            "verifier": "openai_vision",
+            "limit_docs": 0,
+            "cids": []
+          },
+          "paired_metrics": 127,
+          "diagnostics": {
+            "paired_metrics": 127,
+            "non_empty_gold_metrics": 85,
+            "empty_gold_metrics": 42,
+            "improved_metrics": 40,
+            "tied_metrics": 58,
+            "worse_metrics": 29,
+            "mean_f1_delta": 0.03858267716535432
+          },
+          "source_alignment_anomalies": {
+            "registry_path": "data/derived/regcom/task1/diagnostics/source_alignment_anomalies.json",
+            "count": 1,
+            "affected_languages": [
+              "chinese"
+            ],
+            "affected_cids": [
+              "spt"
+            ],
+            "affected_paired_metrics": 3,
+            "items": [
+              {
+                "id": "chinese_spt_pdf_integrity_20260612",
+                "issue_type": "data/pdf-integrity anomaly",
+                "severity": "runtime_repair",
+                "language": "chinese",
+                "doc_id": "chinese::spt",
+                "cid": "spt",
+                "canonical_pdf_path": "data/raw/regcom/ntcir19/task1/PDF/chinese/spt.pdf",
+                "current_pdf_md5": "7908c5c6169b43bde0610ab3dd4aa479",
+                "repaired_from_backup_path": "data/raw/regcom/ntcir19/task1/PDF/chinese/spt.pdf.pymupdf-broken-20260612.bak",
+                "repaired_from_backup_md5": "27279216f094778c2bf3b1c6904594d7",
+                "repair_method": "Ghostscript pdfwrite rewrite from the canonical NTCIR19 release PDF; visual content and page count are preserved for parser compatibility.",
+                "affected_split": "train_and_test",
+                "affected_manifest_paths": [
+                  "data/derived/regcom/task1/manifests/by_language/chinese/subtask1_train.jsonl",
+                  "data/derived/regcom/task1/manifests/by_language/chinese/subtask1_test.jsonl",
+                  "data/derived/regcom/task1/manifests/by_language/chinese/subtask2_train.jsonl",
+                  "data/derived/regcom/task1/manifests/by_language/chinese/subtask2_test.jsonl"
+                ],
+                "diagnosis": "The canonical Chinese SPT PDF reports 100 pages to pdfinfo, but PyMuPDF text extraction could read only page 1 and then raised IndexError: page 1 not in document during the intended_v1 Chinese VLM run. A Ghostscript pdfwrite rewrite preserved the 100-page document and restored PyMuPDF access to the gold evidence pages, including pages 65 and 68.",
+                "evidence": {
+                  "failed_run_id": "task1_vlm_toc_20260611T201001Z",
+                  "failed_at_doc": "chinese::spt",
+                  "failed_after_completed_docs": 11,
+                  "original_pdfinfo_pages": 100,
+                  "original_pymupdf_accessible_pages_observed": 1,
+                  "repaired_pymupdf_pages": 100,
+                  "validated_gold_pages": [
+                    65,
+                    68,
+                    94
+                  ]
+                },
+                "paper_interpretation": "Treat this as a parser/PDF-integrity repair of the canonical Chinese SPT source, not as a source-alignment limitation. The repaired PDF should be used for Chinese full-run results."
+              }
+            ]
+          },
+          "near_miss": {
+            "definition": {
+              "scope": "paired non-empty-gold Subtask 1 metrics",
+              "near_at_1": "nearest predicted page is within 1 page of any gold page",
+              "near_at_3": "nearest predicted page is within 3 pages of any gold page",
+              "graded_score": "exact=1.0, within_1=0.75, within_3=0.5, otherwise_or_no_prediction=0.0",
+              "section_hit_rate": "any predicted page and any gold page fall in the same derived ToC span; coverage reports gold-page ToC-span availability"
+            },
+            "reference": {
+              "metrics": 85,
+              "metrics_with_predictions": 8,
+              "no_prediction_metrics": 77,
+              "exact_f1": 0.0,
+              "exact_hit_rate": 0.0,
+              "near_at_1": 0.0,
+              "near_at_3": 0.023529411764705882,
+              "median_distance": 11.0,
+              "mean_distance": 26.875,
+              "graded_score": 0.011764705882352941,
+              "section_hit_rate": 0.023529411764705882,
+              "section_gold_coverage": 0.07058823529411765
+            },
+            "vlm_guided": {
+              "metrics": 85,
+              "metrics_with_predictions": 64,
+              "no_prediction_metrics": 21,
+              "exact_f1": 0.3517647058823529,
+              "exact_hit_rate": 0.4235294117647059,
+              "near_at_1": 0.47058823529411764,
+              "near_at_3": 0.4823529411764706,
+              "median_distance": 0.0,
+              "mean_distance": 17.046875,
+              "graded_score": 0.4647058823529412,
+              "section_hit_rate": 0.5058823529411764,
+              "section_gold_coverage": 0.9647058823529412
+            }
+          }
+        },
+        "french": {
+          "reference": {
+            "run_id": "task1_toc_20260607T151247Z",
+            "documents": 9,
+            "metrics": 61,
+            "precision": 0.04672131147540984,
+            "recall": 0.1133879781420765,
+            "f1": 0.06023939630497008,
+            "toc_failed_documents": 0,
+            "manifest_path": null,
+            "max_sections": 3,
+            "max_pages_per_section": 12,
+            "method_label": null,
+            "run_profile": null,
+            "locator_method": null,
+            "section_reasoner": null,
+            "verifier": "heuristic",
+            "limit_docs": 0,
+            "cids": []
+          },
+          "vlm_guided": {
+            "run_id": "task1_vlm_toc_20260611T173337Z",
+            "documents": 9,
+            "metrics": 61,
+            "precision": 0.16256830601092895,
+            "recall": 0.1501561280249805,
+            "f1": 0.13649610862725617,
+            "toc_failed_documents": 0,
+            "manifest_path": "/home/panth/Projects/PhD/LSR/data/derived/regcom/task1/manifests/by_language/french/subtask1_test.jsonl",
+            "max_sections": 1,
+            "max_pages_per_section": 12,
+            "method_label": "paper_intended_v1",
+            "run_profile": "intended_v1",
+            "locator_method": "lexicon_vlm_hybrid",
+            "section_reasoner": "vlm",
+            "verifier": "openai_vision",
+            "limit_docs": 0,
+            "cids": []
+          },
+          "paired_metrics": 61,
+          "diagnostics": {
+            "paired_metrics": 61,
+            "non_empty_gold_metrics": 50,
+            "empty_gold_metrics": 11,
+            "improved_metrics": 15,
+            "tied_metrics": 41,
+            "worse_metrics": 5,
+            "mean_f1_delta": 0.07625671232228609
+          },
+          "source_alignment_anomalies": {
+            "registry_path": "data/derived/regcom/task1/diagnostics/source_alignment_anomalies.json",
+            "count": 0,
+            "affected_languages": [],
+            "affected_cids": [],
+            "affected_paired_metrics": 0,
+            "items": []
+          },
+          "near_miss": {
+            "definition": {
+              "scope": "paired non-empty-gold Subtask 1 metrics",
+              "near_at_1": "nearest predicted page is within 1 page of any gold page",
+              "near_at_3": "nearest predicted page is within 3 pages of any gold page",
+              "graded_score": "exact=1.0, within_1=0.75, within_3=0.5, otherwise_or_no_prediction=0.0",
+              "section_hit_rate": "any predicted page and any gold page fall in the same derived ToC span; coverage reports gold-page ToC-span availability"
+            },
+            "reference": {
+              "metrics": 50,
+              "metrics_with_predictions": 49,
+              "no_prediction_metrics": 1,
+              "exact_f1": 0.0734920634920635,
+              "exact_hit_rate": 0.2,
+              "near_at_1": 0.32,
+              "near_at_3": 0.56,
+              "median_distance": 3.0,
+              "mean_distance": 5.489795918367347,
+              "graded_score": 0.41,
+              "section_hit_rate": 0.18,
+              "section_gold_coverage": 0.24
+            },
+            "vlm_guided": {
+              "metrics": 50,
+              "metrics_with_predictions": 37,
+              "no_prediction_metrics": 13,
+              "exact_f1": 0.16652525252525252,
+              "exact_hit_rate": 0.32,
+              "near_at_1": 0.44,
+              "near_at_3": 0.5,
+              "median_distance": 1.0,
+              "mean_distance": 7.513513513513513,
+              "graded_score": 0.44,
+              "section_hit_rate": 0.42,
+              "section_gold_coverage": 0.8
+            }
+          }
+        },
+        "japanese": {
+          "reference": {
+            "run_id": "task1_toc_20260607T151300Z",
+            "documents": 9,
+            "metrics": 57,
+            "precision": 0.143859649122807,
+            "recall": 0.143859649122807,
+            "f1": 0.143859649122807,
+            "toc_failed_documents": 0,
+            "manifest_path": null,
+            "max_sections": 3,
+            "max_pages_per_section": 12,
+            "method_label": null,
+            "run_profile": null,
+            "locator_method": null,
+            "section_reasoner": null,
+            "verifier": "heuristic",
+            "limit_docs": 0,
+            "cids": []
+          },
+          "vlm_guided": {
+            "run_id": "task1_vlm_toc_20260611T180012Z",
+            "documents": 9,
+            "metrics": 57,
+            "precision": 0.3362573099415205,
+            "recall": 0.3690058479532164,
+            "f1": 0.335421888053467,
+            "toc_failed_documents": 0,
+            "manifest_path": "/home/panth/Projects/PhD/LSR/data/derived/regcom/task1/manifests/by_language/japanese/subtask1_test.jsonl",
+            "max_sections": 1,
+            "max_pages_per_section": 12,
+            "method_label": "paper_intended_v1",
+            "run_profile": "intended_v1",
+            "locator_method": "lexicon_vlm_hybrid",
+            "section_reasoner": "vlm",
+            "verifier": "openai_vision",
+            "limit_docs": 0,
+            "cids": []
+          },
+          "paired_metrics": 57,
+          "diagnostics": {
+            "paired_metrics": 57,
+            "non_empty_gold_metrics": 44,
+            "empty_gold_metrics": 13,
+            "improved_metrics": 21,
+            "tied_metrics": 30,
+            "worse_metrics": 6,
+            "mean_f1_delta": 0.19156223893066
+          },
+          "source_alignment_anomalies": {
+            "registry_path": "data/derived/regcom/task1/diagnostics/source_alignment_anomalies.json",
+            "count": 0,
+            "affected_languages": [],
+            "affected_cids": [],
+            "affected_paired_metrics": 0,
+            "items": []
+          },
+          "near_miss": {
+            "definition": {
+              "scope": "paired non-empty-gold Subtask 1 metrics",
+              "near_at_1": "nearest predicted page is within 1 page of any gold page",
+              "near_at_3": "nearest predicted page is within 3 pages of any gold page",
+              "graded_score": "exact=1.0, within_1=0.75, within_3=0.5, otherwise_or_no_prediction=0.0",
+              "section_hit_rate": "any predicted page and any gold page fall in the same derived ToC span; coverage reports gold-page ToC-span availability"
+            },
+            "reference": {
+              "metrics": 44,
+              "metrics_with_predictions": 21,
+              "no_prediction_metrics": 23,
+              "exact_f1": 0.02727272727272727,
+              "exact_hit_rate": 0.045454545454545456,
+              "near_at_1": 0.045454545454545456,
+              "near_at_3": 0.06818181818181818,
+              "median_distance": 29.0,
+              "mean_distance": 36.333333333333336,
+              "graded_score": 0.056818181818181816,
+              "section_hit_rate": 0.3409090909090909,
+              "section_gold_coverage": 0.7272727272727273
+            },
+            "vlm_guided": {
+              "metrics": 44,
+              "metrics_with_predictions": 32,
+              "no_prediction_metrics": 12,
+              "exact_f1": 0.36634199134199136,
+              "exact_hit_rate": 0.45454545454545453,
+              "near_at_1": 0.45454545454545453,
+              "near_at_3": 0.4772727272727273,
+              "median_distance": 0.0,
+              "mean_distance": 18.0625,
+              "graded_score": 0.4659090909090909,
+              "section_hit_rate": 0.45454545454545453,
+              "section_gold_coverage": 1.0
+            }
+          }
+        },
+        "korean": {
+          "reference": {
+            "run_id": "task1_toc_20260607T151424Z",
+            "documents": 9,
+            "metrics": 59,
+            "precision": 0.08305084745762713,
+            "recall": 0.08615819209039548,
+            "f1": 0.08145009416195857,
+            "toc_failed_documents": 0,
+            "manifest_path": null,
+            "max_sections": 3,
+            "max_pages_per_section": 12,
+            "method_label": null,
+            "run_profile": null,
+            "locator_method": null,
+            "section_reasoner": null,
+            "verifier": "heuristic",
+            "limit_docs": 0,
+            "cids": []
+          },
+          "vlm_guided": {
+            "run_id": "task1_vlm_toc_20260611T183116Z",
+            "documents": 9,
+            "metrics": 59,
+            "precision": 0.3446327683615819,
+            "recall": 0.2768361581920904,
+            "f1": 0.29152542372881357,
+            "toc_failed_documents": 0,
+            "manifest_path": "/home/panth/Projects/PhD/LSR/data/derived/regcom/task1/manifests/by_language/korean/subtask1_test.jsonl",
+            "max_sections": 1,
+            "max_pages_per_section": 12,
+            "method_label": "paper_intended_v1",
+            "run_profile": "intended_v1",
+            "locator_method": "lexicon_vlm_hybrid",
+            "section_reasoner": "vlm",
+            "verifier": "openai_vision",
+            "limit_docs": 0,
+            "cids": []
+          },
+          "paired_metrics": 59,
+          "diagnostics": {
+            "paired_metrics": 59,
+            "non_empty_gold_metrics": 51,
+            "empty_gold_metrics": 8,
+            "improved_metrics": 20,
+            "tied_metrics": 35,
+            "worse_metrics": 4,
+            "mean_f1_delta": 0.21007532956685498
+          },
+          "source_alignment_anomalies": {
+            "registry_path": "data/derived/regcom/task1/diagnostics/source_alignment_anomalies.json",
+            "count": 0,
+            "affected_languages": [],
+            "affected_cids": [],
+            "affected_paired_metrics": 0,
+            "items": []
+          },
+          "near_miss": {
+            "definition": {
+              "scope": "paired non-empty-gold Subtask 1 metrics",
+              "near_at_1": "nearest predicted page is within 1 page of any gold page",
+              "near_at_3": "nearest predicted page is within 3 pages of any gold page",
+              "graded_score": "exact=1.0, within_1=0.75, within_3=0.5, otherwise_or_no_prediction=0.0",
+              "section_hit_rate": "any predicted page and any gold page fall in the same derived ToC span; coverage reports gold-page ToC-span availability"
+            },
+            "reference": {
+              "metrics": 51,
+              "metrics_with_predictions": 39,
+              "no_prediction_metrics": 12,
+              "exact_f1": 0.035403050108932466,
+              "exact_hit_rate": 0.0784313725490196,
+              "near_at_1": 0.0784313725490196,
+              "near_at_3": 0.1568627450980392,
+              "median_distance": 16.0,
+              "mean_distance": 25.205128205128204,
+              "graded_score": 0.11764705882352941,
+              "section_hit_rate": 0.4117647058823529,
+              "section_gold_coverage": 0.7450980392156863
+            },
+            "vlm_guided": {
+              "metrics": 51,
+              "metrics_with_predictions": 38,
+              "no_prediction_metrics": 13,
+              "exact_f1": 0.2392156862745098,
+              "exact_hit_rate": 0.35294117647058826,
+              "near_at_1": 0.35294117647058826,
+              "near_at_3": 0.39215686274509803,
+              "median_distance": 2.5,
+              "mean_distance": 14.210526315789474,
+              "graded_score": 0.37254901960784315,
+              "section_hit_rate": 0.45098039215686275,
+              "section_gold_coverage": 0.803921568627451
+            }
+          }
+        },
+        "thai": {
+          "reference": {
+            "run_id": "task1_toc_20260607T151433Z",
+            "documents": 10,
+            "metrics": 60,
+            "precision": 0.13333333333333333,
+            "recall": 0.13333333333333333,
+            "f1": 0.13333333333333333,
+            "toc_failed_documents": 0,
+            "manifest_path": null,
+            "max_sections": 3,
+            "max_pages_per_section": 12,
+            "method_label": null,
+            "run_profile": null,
+            "locator_method": null,
+            "section_reasoner": null,
+            "verifier": "heuristic",
+            "limit_docs": 0,
+            "cids": []
+          },
+          "vlm_guided": {
+            "run_id": "task1_vlm_toc_20260611T185800Z",
+            "documents": 10,
+            "metrics": 60,
+            "precision": 0.35,
+            "recall": 0.4166666666666667,
+            "f1": 0.36944444444444446,
+            "toc_failed_documents": 0,
+            "manifest_path": "/home/panth/Projects/PhD/LSR/data/derived/regcom/task1/manifests/by_language/thai/subtask1_test.jsonl",
+            "max_sections": 1,
+            "max_pages_per_section": 12,
+            "method_label": "paper_intended_v1",
+            "run_profile": "intended_v1",
+            "locator_method": "lexicon_vlm_hybrid",
+            "section_reasoner": "vlm",
+            "verifier": "openai_vision",
+            "limit_docs": 0,
+            "cids": []
+          },
+          "paired_metrics": 60,
+          "diagnostics": {
+            "paired_metrics": 60,
+            "non_empty_gold_metrics": 37,
+            "empty_gold_metrics": 23,
+            "improved_metrics": 22,
+            "tied_metrics": 33,
+            "worse_metrics": 5,
+            "mean_f1_delta": 0.2361111111111111
+          },
+          "source_alignment_anomalies": {
+            "registry_path": "data/derived/regcom/task1/diagnostics/source_alignment_anomalies.json",
+            "count": 1,
+            "affected_languages": [
+              "thai"
+            ],
+            "affected_cids": [
+              "tisco"
+            ],
+            "affected_paired_metrics": 0,
+            "items": [
+              {
+                "id": "thai_tisco_source_alignment_20260612",
+                "issue_type": "data/source-alignment anomaly",
+                "severity": "paper_limitation",
+                "language": "thai",
+                "doc_id": "thai::tisco",
+                "cid": "tisco",
+                "canonical_pdf_path": "data/raw/regcom/ntcir19/task1/PDF/thai/tisco.pdf",
+                "current_pdf_md5": "c5c67016a79850b7603894a3a0c7f191",
+                "repaired_from_backup_path": "data/raw/regcom/ntcir19/task1/PDF/thai/tisco.pdf.kbank-duplicate-20260612.bak",
+                "repaired_from_backup_md5": "b0d893fbcbb6cf850174b85b7813b7ac",
+                "source_pdf_path": "data/raw/pdfs/FINCIAL/BANK/TISCO/TISCO_report_2567/ONEREPORTTISCOT.PDF",
+                "source_pdf_md5": "c5c67016a79850b7603894a3a0c7f191",
+                "affected_split": "test",
+                "affected_manifest_paths": [
+                  "data/derived/regcom/task1/manifests/by_language/thai/subtask1_test.jsonl",
+                  "data/derived/regcom/task1/manifests/by_language/thai/subtask2_test.jsonl"
+                ],
+                "affected_run_ids": [
+                  "task1_vlm_toc_20260611T185800Z",
+                  "task1_vlm_toc_20260611T194441Z",
+                  "task1_vlm_toc_20260611T195007Z"
+                ],
+                "diagnosis": "The canonical Thai TISCO PDF was originally a KBank duplicate. After replacement with the available local TISCO 2567 One Report and clearing TISCO VLM caches, exact Subtask 1 F1 stayed at 0.0. The wider local-expansion rerun improved candidate hits only from 1/6 to 2/6 and still produced 0/6 prediction hits. Several Subtask 2 values and gold pages remain inconsistent with the repaired PDF text, indicating that the replacement is still source-misaligned with the annotations rather than only a retrieval-profile issue.",
+                "evidence": {
+                  "fixed_intended_v1": {
+                    "run_id": "task1_vlm_toc_20260611T194441Z",
+                    "macro_f1": 0.0,
+                    "positive_metrics": 6,
+                    "candidate_hits": 1,
+                    "prediction_hits": 0,
+                    "empty_gold_metrics": 1,
+                    "empty_gold_false_positives": 1
+                  },
+                  "wider_local_expansion": {
+                    "run_id": "task1_vlm_toc_20260611T195007Z",
+                    "macro_f1": 0.0,
+                    "positive_metrics": 6,
+                    "candidate_hits": 2,
+                    "prediction_hits": 0,
+                    "empty_gold_metrics": 1,
+                    "empty_gold_false_positives": 1
+                  },
+                  "observed_alignment_checks": [
+                    "FN-CB-510a.2 gold page is 45, but whistleblower-policy terms are found around pages 152-153 in the repaired TISCO 2567 PDF text.",
+                    "Subtask 2 values such as 596842, 596,842, 1,381, and the exact breach sentence were not found in the repaired TISCO 2567 PDF text extraction.",
+                    "The original KBank duplicate backup contains PCAF-related content, explaining why pre-repair cache and candidate pages could be document-family wrong."
+                  ]
+                },
+                "paper_interpretation": "Exclude Thai TISCO from the reported anomaly-filtered paper evaluation. Treat the failures as a data/source-alignment limitation, and do not present the zero-F1 TISCO slice as evidence that the intended VLM profile alone failed after candidate widening."
+              }
+            ]
+          },
+          "near_miss": {
+            "definition": {
+              "scope": "paired non-empty-gold Subtask 1 metrics",
+              "near_at_1": "nearest predicted page is within 1 page of any gold page",
+              "near_at_3": "nearest predicted page is within 3 pages of any gold page",
+              "graded_score": "exact=1.0, within_1=0.75, within_3=0.5, otherwise_or_no_prediction=0.0",
+              "section_hit_rate": "any predicted page and any gold page fall in the same derived ToC span; coverage reports gold-page ToC-span availability"
+            },
+            "reference": {
+              "metrics": 37,
+              "metrics_with_predictions": 27,
+              "no_prediction_metrics": 10,
+              "exact_f1": 0.0,
+              "exact_hit_rate": 0.0,
+              "near_at_1": 0.0,
+              "near_at_3": 0.0,
+              "median_distance": 85.0,
+              "mean_distance": 96.44444444444444,
+              "graded_score": 0.0,
+              "section_hit_rate": 0.1891891891891892,
+              "section_gold_coverage": 0.35135135135135137
+            },
+            "vlm_guided": {
+              "metrics": 37,
+              "metrics_with_predictions": 29,
+              "no_prediction_metrics": 8,
+              "exact_f1": 0.3288288288288288,
+              "exact_hit_rate": 0.40540540540540543,
+              "near_at_1": 0.43243243243243246,
+              "near_at_3": 0.4594594594594595,
+              "median_distance": 0.0,
+              "mean_distance": 35.93103448275862,
+              "graded_score": 0.4391891891891892,
+              "section_hit_rate": 0.4864864864864865,
+              "section_gold_coverage": 0.9459459459459459
+            }
+          }
+        }
+      },
+      "overall": {
+        "languages": 6,
+        "language_order": [
+          "english",
+          "chinese",
+          "french",
+          "japanese",
+          "korean",
+          "thai"
+        ],
+        "documents": 61,
+        "paired_metrics": 438,
+        "reference_macro": {
+          "precision": 0.14406392694063927,
+          "recall": 0.1621765601217656,
+          "f1": 0.14766978328622166
+        },
+        "vlm_guided_macro": {
+          "precision": 0.3146879756468798,
+          "recall": 0.33875842574472714,
+          "f1": 0.31001864700494836
+        },
+        "diagnostics": {
+          "paired_metrics": 438,
+          "non_empty_gold_metrics": 328,
+          "empty_gold_metrics": 110,
+          "improved_metrics": 152,
+          "tied_metrics": 233,
+          "worse_metrics": 53,
+          "mean_f1_delta": 0.16234886371872673
+        },
+        "source_alignment_anomalies": {
+          "registry_path": "data/derived/regcom/task1/diagnostics/source_alignment_anomalies.json",
+          "count": 2,
+          "affected_languages": [
+            "chinese",
+            "thai"
+          ],
+          "affected_cids": [
+            "spt",
+            "tisco"
+          ],
+          "affected_paired_metrics": 3,
+          "items": [
+            {
+              "id": "thai_tisco_source_alignment_20260612",
+              "issue_type": "data/source-alignment anomaly",
+              "severity": "paper_limitation",
+              "language": "thai",
+              "doc_id": "thai::tisco",
+              "cid": "tisco",
+              "canonical_pdf_path": "data/raw/regcom/ntcir19/task1/PDF/thai/tisco.pdf",
+              "current_pdf_md5": "c5c67016a79850b7603894a3a0c7f191",
+              "repaired_from_backup_path": "data/raw/regcom/ntcir19/task1/PDF/thai/tisco.pdf.kbank-duplicate-20260612.bak",
+              "repaired_from_backup_md5": "b0d893fbcbb6cf850174b85b7813b7ac",
+              "source_pdf_path": "data/raw/pdfs/FINCIAL/BANK/TISCO/TISCO_report_2567/ONEREPORTTISCOT.PDF",
+              "source_pdf_md5": "c5c67016a79850b7603894a3a0c7f191",
+              "affected_split": "test",
+              "affected_manifest_paths": [
+                "data/derived/regcom/task1/manifests/by_language/thai/subtask1_test.jsonl",
+                "data/derived/regcom/task1/manifests/by_language/thai/subtask2_test.jsonl"
+              ],
+              "affected_run_ids": [
+                "task1_vlm_toc_20260611T185800Z",
+                "task1_vlm_toc_20260611T194441Z",
+                "task1_vlm_toc_20260611T195007Z"
+              ],
+              "diagnosis": "The canonical Thai TISCO PDF was originally a KBank duplicate. After replacement with the available local TISCO 2567 One Report and clearing TISCO VLM caches, exact Subtask 1 F1 stayed at 0.0. The wider local-expansion rerun improved candidate hits only from 1/6 to 2/6 and still produced 0/6 prediction hits. Several Subtask 2 values and gold pages remain inconsistent with the repaired PDF text, indicating that the replacement is still source-misaligned with the annotations rather than only a retrieval-profile issue.",
+              "evidence": {
+                "fixed_intended_v1": {
+                  "run_id": "task1_vlm_toc_20260611T194441Z",
+                  "macro_f1": 0.0,
+                  "positive_metrics": 6,
+                  "candidate_hits": 1,
+                  "prediction_hits": 0,
+                  "empty_gold_metrics": 1,
+                  "empty_gold_false_positives": 1
+                },
+                "wider_local_expansion": {
+                  "run_id": "task1_vlm_toc_20260611T195007Z",
+                  "macro_f1": 0.0,
+                  "positive_metrics": 6,
+                  "candidate_hits": 2,
+                  "prediction_hits": 0,
+                  "empty_gold_metrics": 1,
+                  "empty_gold_false_positives": 1
+                },
+                "observed_alignment_checks": [
+                  "FN-CB-510a.2 gold page is 45, but whistleblower-policy terms are found around pages 152-153 in the repaired TISCO 2567 PDF text.",
+                  "Subtask 2 values such as 596842, 596,842, 1,381, and the exact breach sentence were not found in the repaired TISCO 2567 PDF text extraction.",
+                  "The original KBank duplicate backup contains PCAF-related content, explaining why pre-repair cache and candidate pages could be document-family wrong."
+                ]
+              },
+              "paper_interpretation": "Exclude Thai TISCO from the reported anomaly-filtered paper evaluation. Treat the failures as a data/source-alignment limitation, and do not present the zero-F1 TISCO slice as evidence that the intended VLM profile alone failed after candidate widening."
+            },
+            {
+              "id": "chinese_spt_pdf_integrity_20260612",
+              "issue_type": "data/pdf-integrity anomaly",
+              "severity": "runtime_repair",
+              "language": "chinese",
+              "doc_id": "chinese::spt",
+              "cid": "spt",
+              "canonical_pdf_path": "data/raw/regcom/ntcir19/task1/PDF/chinese/spt.pdf",
+              "current_pdf_md5": "7908c5c6169b43bde0610ab3dd4aa479",
+              "repaired_from_backup_path": "data/raw/regcom/ntcir19/task1/PDF/chinese/spt.pdf.pymupdf-broken-20260612.bak",
+              "repaired_from_backup_md5": "27279216f094778c2bf3b1c6904594d7",
+              "repair_method": "Ghostscript pdfwrite rewrite from the canonical NTCIR19 release PDF; visual content and page count are preserved for parser compatibility.",
+              "affected_split": "train_and_test",
+              "affected_manifest_paths": [
+                "data/derived/regcom/task1/manifests/by_language/chinese/subtask1_train.jsonl",
+                "data/derived/regcom/task1/manifests/by_language/chinese/subtask1_test.jsonl",
+                "data/derived/regcom/task1/manifests/by_language/chinese/subtask2_train.jsonl",
+                "data/derived/regcom/task1/manifests/by_language/chinese/subtask2_test.jsonl"
+              ],
+              "diagnosis": "The canonical Chinese SPT PDF reports 100 pages to pdfinfo, but PyMuPDF text extraction could read only page 1 and then raised IndexError: page 1 not in document during the intended_v1 Chinese VLM run. A Ghostscript pdfwrite rewrite preserved the 100-page document and restored PyMuPDF access to the gold evidence pages, including pages 65 and 68.",
+              "evidence": {
+                "failed_run_id": "task1_vlm_toc_20260611T201001Z",
+                "failed_at_doc": "chinese::spt",
+                "failed_after_completed_docs": 11,
+                "original_pdfinfo_pages": 100,
+                "original_pymupdf_accessible_pages_observed": 1,
+                "repaired_pymupdf_pages": 100,
+                "validated_gold_pages": [
+                  65,
+                  68,
+                  94
+                ]
+              },
+              "paper_interpretation": "Treat this as a parser/PDF-integrity repair of the canonical Chinese SPT source, not as a source-alignment limitation. The repaired PDF should be used for Chinese full-run results."
+            }
+          ]
+        },
+        "near_miss": {
+          "definition": {
+            "scope": "paired non-empty-gold Subtask 1 metrics",
+            "near_at_1": "nearest predicted page is within 1 page of any gold page",
+            "near_at_3": "nearest predicted page is within 3 pages of any gold page",
+            "graded_score": "exact=1.0, within_1=0.75, within_3=0.5, otherwise_or_no_prediction=0.0",
+            "section_hit_rate": "any predicted page and any gold page fall in the same derived ToC span; coverage reports gold-page ToC-span availability"
+          },
+          "reference": {
+            "metrics": 328,
+            "metrics_with_predictions": 205,
+            "no_prediction_metrics": 123,
+            "exact_f1": 0.03255903987611305,
+            "exact_hit_rate": 0.07621951219512195,
+            "near_at_1": 0.10365853658536585,
+            "near_at_3": 0.2073170731707317,
+            "median_distance": 12.0,
+            "mean_distance": 26.902439024390244,
+            "graded_score": 0.1486280487804878,
+            "section_hit_rate": 0.24390243902439024,
+            "section_gold_coverage": 0.4451219512195122
+          },
+          "vlm_guided": {
+            "metrics": 328,
+            "metrics_with_predictions": 253,
+            "no_prediction_metrics": 75,
+            "exact_f1": 0.3164273395980713,
+            "exact_hit_rate": 0.4176829268292683,
+            "near_at_1": 0.46646341463414637,
+            "near_at_3": 0.4969512195121951,
+            "median_distance": 0.0,
+            "mean_distance": 14.695652173913043,
+            "graded_score": 0.4695121951219512,
+            "section_hit_rate": 0.49390243902439024,
+            "section_gold_coverage": 0.9085365853658537
+          }
+        }
+      }
+    }
   },
   "subtask2": {
     "official_per_language": {
@@ -787,17 +1666,17 @@
       },
       "thai": {
         "run_id": "task1_subtask2_20260621T171747Z",
-        "records": 121,
-        "documents": 11,
-        "precision": 0.5582010582010583,
-        "recall": 0.5592147034252297,
-        "f1": 0.5555622528471099,
-        "accuracy": 0.6528925619834711,
+        "records": 106,
+        "documents": 10,
+        "precision": 0.6073495048403249,
+        "recall": 0.6109625668449198,
+        "f1": 0.6003331184182248,
+        "accuracy": 0.6981132075471698,
         "page_text_sources": {
-          "fitz": 121
+          "fitz": 106
         },
         "verifier_input_modes": {
-          "text_only": 121
+          "text_only": 106
         },
         "page_text_source": "fitz_then_azure_di",
         "verifier_input_mode": "text_only",
@@ -807,22 +1686,22 @@
         "missing_page_image_records": 0,
         "per_label": {
           "no": {
-            "precision": 0.7857142857142857,
-            "recall": 0.7719298245614035,
-            "f1": 0.7787610619469025,
-            "support": 57
+            "precision": 0.9069767441860465,
+            "recall": 0.7647058823529411,
+            "f1": 0.8297872340425532,
+            "support": 51
           },
           "yes but not complete": {
-            "precision": 0.2,
-            "recall": 0.2857142857142857,
-            "f1": 0.23529411764705882,
-            "support": 14
+            "precision": 0.21052631578947367,
+            "recall": 0.36363636363636365,
+            "f1": 0.26666666666666666,
+            "support": 11
           },
           "yes": {
-            "precision": 0.6888888888888889,
-            "recall": 0.62,
-            "f1": 0.6526315789473685,
-            "support": 50
+            "precision": 0.7045454545454546,
+            "recall": 0.7045454545454546,
+            "f1": 0.7045454545454546,
+            "support": 44
           }
         },
         "confusion_matrix": {
@@ -833,48 +1712,48 @@
           ],
           "matrix": [
             [
-              44,
+              39,
               5,
-              8
+              7
             ],
             [
-              4,
+              1,
               4,
               6
             ],
             [
-              8,
-              11,
+              3,
+              10,
               31
             ]
           ]
         },
         "label_distribution": {
-          "yes": 50,
-          "yes but not complete": 14,
-          "no": 57
+          "yes": 44,
+          "yes but not complete": 11,
+          "no": 51
         },
         "prediction_distribution": {
-          "yes but not complete": 20,
-          "yes": 45,
-          "no": 56
+          "yes but not complete": 19,
+          "yes": 44,
+          "no": 43
         }
       }
     },
     "official_overall": {
       "run_id": "task1_subtask2_20260621T171747Z",
-      "records": 982,
-      "documents": 62,
-      "precision": 0.5711899220705948,
-      "recall": 0.561297807678342,
-      "f1": 0.5544690421481041,
-      "accuracy": 0.6242362525458248,
+      "records": 967,
+      "documents": 61,
+      "precision": 0.5749838487165676,
+      "recall": 0.5661058760855409,
+      "f1": 0.5594015281110017,
+      "accuracy": 0.6287487073422957,
       "page_text_sources": {
-        "fitz": 980,
+        "fitz": 965,
         "azure_di_empty": 2
       },
       "verifier_input_modes": {
-        "text_only": 982
+        "text_only": 967
       },
       "page_text_source": "fitz_then_azure_di",
       "verifier_input_mode": "text_only",
@@ -884,22 +1763,22 @@
       "missing_page_image_records": 0,
       "per_label": {
         "no": {
-          "precision": 0.657608695652174,
-          "recall": 0.8561320754716981,
-          "f1": 0.7438524590163934,
-          "support": 424
+          "precision": 0.6641929499072357,
+          "recall": 0.8564593301435407,
+          "f1": 0.7481713688610241,
+          "support": 418
         },
         "yes but not complete": {
-          "precision": 0.3333333333333333,
-          "recall": 0.33766233766233766,
-          "f1": 0.3354838709677419,
-          "support": 154
+          "precision": 0.33548387096774196,
+          "recall": 0.3443708609271523,
+          "f1": 0.33986928104575165,
+          "support": 151
         },
         "yes": {
-          "precision": 0.7226277372262774,
-          "recall": 0.4900990099009901,
-          "f1": 0.5840707964601769,
-          "support": 404
+          "precision": 0.7252747252747253,
+          "recall": 0.49748743718592964,
+          "f1": 0.5901639344262295,
+          "support": 398
         }
       },
       "confusion_matrix": {
@@ -910,49 +1789,49 @@
         ],
         "matrix": [
           [
-            363,
+            358,
             36,
-            25
+            24
           ],
           [
-            51,
+            48,
             52,
             51
           ],
           [
-            138,
-            68,
+            133,
+            67,
             198
           ]
         ]
       },
       "label_distribution": {
-        "yes": 404,
-        "yes but not complete": 154,
-        "no": 424
+        "yes": 398,
+        "yes but not complete": 151,
+        "no": 418
       },
       "prediction_distribution": {
-        "yes but not complete": 156,
-        "no": 552,
-        "yes": 274
+        "yes but not complete": 155,
+        "no": 539,
+        "yes": 273
       }
     },
     "strict_split": null,
     "ablations": {
       "text_only": {
         "run_id": "task1_subtask2_20260621T171747Z",
-        "records": 982,
-        "documents": 62,
-        "precision": 0.5711899220705948,
-        "recall": 0.561297807678342,
-        "f1": 0.5544690421481041,
-        "accuracy": 0.6242362525458248,
+        "records": 967,
+        "documents": 61,
+        "precision": 0.5749838487165676,
+        "recall": 0.5661058760855409,
+        "f1": 0.5594015281110017,
+        "accuracy": 0.6287487073422957,
         "page_text_sources": {
-          "fitz": 980,
+          "fitz": 965,
           "azure_di_empty": 2
         },
         "verifier_input_modes": {
-          "text_only": 982
+          "text_only": 967
         },
         "page_text_source": "fitz_then_azure_di",
         "verifier_input_mode": "text_only",
@@ -962,22 +1841,22 @@
         "missing_page_image_records": 0,
         "per_label": {
           "no": {
-            "precision": 0.657608695652174,
-            "recall": 0.8561320754716981,
-            "f1": 0.7438524590163934,
-            "support": 424
+            "precision": 0.6641929499072357,
+            "recall": 0.8564593301435407,
+            "f1": 0.7481713688610241,
+            "support": 418
           },
           "yes but not complete": {
-            "precision": 0.3333333333333333,
-            "recall": 0.33766233766233766,
-            "f1": 0.3354838709677419,
-            "support": 154
+            "precision": 0.33548387096774196,
+            "recall": 0.3443708609271523,
+            "f1": 0.33986928104575165,
+            "support": 151
           },
           "yes": {
-            "precision": 0.7226277372262774,
-            "recall": 0.4900990099009901,
-            "f1": 0.5840707964601769,
-            "support": 404
+            "precision": 0.7252747252747253,
+            "recall": 0.49748743718592964,
+            "f1": 0.5901639344262295,
+            "support": 398
           }
         },
         "confusion_matrix": {
@@ -988,46 +1867,46 @@
           ],
           "matrix": [
             [
-              363,
+              358,
               36,
-              25
+              24
             ],
             [
-              51,
+              48,
               52,
               51
             ],
             [
-              138,
-              68,
+              133,
+              67,
               198
             ]
           ]
         },
         "label_distribution": {
-          "yes": 404,
-          "yes but not complete": 154,
-          "no": 424
+          "yes": 398,
+          "yes but not complete": 151,
+          "no": 418
         },
         "prediction_distribution": {
-          "yes but not complete": 156,
-          "no": 552,
-          "yes": 274
+          "yes but not complete": 155,
+          "no": 539,
+          "yes": 273
         }
       },
       "image_only": {
         "run_id": "task1_subtask2_20260621T182658Z",
-        "records": 982,
-        "documents": 62,
-        "precision": 0.6038811819815627,
-        "recall": 0.6018532109275617,
-        "f1": 0.599764517642598,
-        "accuracy": 0.6690427698574338,
+        "records": 967,
+        "documents": 61,
+        "precision": 0.6082132229771829,
+        "recall": 0.6073071877337192,
+        "f1": 0.6051297839888434,
+        "accuracy": 0.6742502585315409,
         "page_text_sources": {
-          "not_used_image_only": 982
+          "not_used_image_only": 967
         },
         "verifier_input_modes": {
-          "image_only": 982
+          "image_only": 967
         },
         "page_text_source": "fitz_then_azure_di",
         "verifier_input_mode": "image_only",
@@ -1037,22 +1916,22 @@
         "missing_page_image_records": 0,
         "per_label": {
           "no": {
-            "precision": 0.7270875763747454,
-            "recall": 0.8419811320754716,
-            "f1": 0.780327868852459,
-            "support": 424
+            "precision": 0.7379454926624738,
+            "recall": 0.8421052631578947,
+            "f1": 0.7865921787709497,
+            "support": 418
           },
           "yes but not complete": {
             "precision": 0.3618421052631579,
-            "recall": 0.35714285714285715,
-            "f1": 0.3594771241830066,
-            "support": 154
+            "recall": 0.36423841059602646,
+            "f1": 0.3630363036303631,
+            "support": 151
           },
           "yes": {
-            "precision": 0.7227138643067846,
-            "recall": 0.6064356435643564,
-            "f1": 0.6594885598923284,
-            "support": 404
+            "precision": 0.7248520710059172,
+            "recall": 0.6155778894472361,
+            "f1": 0.6657608695652174,
+            "support": 398
           }
         },
         "confusion_matrix": {
@@ -1063,47 +1942,47 @@
           ],
           "matrix": [
             [
-              357,
+              352,
               33,
-              34
+              33
             ],
             [
-              39,
+              36,
               55,
               60
             ],
             [
-              95,
+              89,
               64,
               245
             ]
           ]
         },
         "label_distribution": {
-          "yes": 404,
-          "yes but not complete": 154,
-          "no": 424
+          "yes": 398,
+          "yes but not complete": 151,
+          "no": 418
         },
         "prediction_distribution": {
-          "no": 491,
+          "no": 477,
           "yes but not complete": 152,
-          "yes": 339
+          "yes": 338
         }
       },
       "text_plus_image": {
         "run_id": "task1_subtask2_20260621T195958Z",
-        "records": 982,
-        "documents": 62,
-        "precision": 0.619102021455238,
-        "recall": 0.6251975264911936,
-        "f1": 0.6180114698111993,
-        "accuracy": 0.6741344195519349,
+        "records": 967,
+        "documents": 61,
+        "precision": 0.624205610556197,
+        "recall": 0.631155449820052,
+        "f1": 0.6236106941385415,
+        "accuracy": 0.6794208893485005,
         "page_text_sources": {
-          "fitz": 980,
+          "fitz": 965,
           "azure_di_empty": 2
         },
         "verifier_input_modes": {
-          "text_plus_image": 982
+          "text_plus_image": 967
         },
         "page_text_source": "fitz_then_azure_di",
         "verifier_input_mode": "text_plus_image",
@@ -1113,22 +1992,22 @@
         "missing_page_image_records": 0,
         "per_label": {
           "no": {
-            "precision": 0.7649667405764967,
-            "recall": 0.8136792452830188,
-            "f1": 0.7885714285714286,
-            "support": 424
+            "precision": 0.776255707762557,
+            "recall": 0.8133971291866029,
+            "f1": 0.794392523364486,
+            "support": 418
           },
           "yes but not complete": {
-            "precision": 0.3520408163265306,
-            "recall": 0.44805194805194803,
-            "f1": 0.3942857142857143,
-            "support": 154
+            "precision": 0.35384615384615387,
+            "recall": 0.45695364238410596,
+            "f1": 0.3988439306358382,
+            "support": 151
           },
           "yes": {
-            "precision": 0.7402985074626866,
-            "recall": 0.6138613861386139,
-            "f1": 0.6711772665764547,
-            "support": 404
+            "precision": 0.7425149700598802,
+            "recall": 0.6231155778894473,
+            "f1": 0.6775956284153005,
+            "support": 398
           }
         },
         "confusion_matrix": {
@@ -1139,31 +2018,31 @@
           ],
           "matrix": [
             [
-              345,
+              340,
               44,
-              35
+              34
             ],
             [
-              33,
+              30,
               69,
               52
             ],
             [
-              73,
-              83,
+              68,
+              82,
               248
             ]
           ]
         },
         "label_distribution": {
-          "yes": 404,
-          "yes but not complete": 154,
-          "no": 424
+          "yes": 398,
+          "yes but not complete": 151,
+          "no": 418
         },
         "prediction_distribution": {
-          "yes but not complete": 196,
-          "no": 451,
-          "yes": 335
+          "yes but not complete": 195,
+          "no": 438,
+          "yes": 334
         }
       },
       "excerpt_diagnostic": null
@@ -1171,18 +2050,18 @@
     "verifier_comparison": {
       "text_only": {
         "run_id": "task1_subtask2_20260621T171747Z",
-        "records": 982,
-        "documents": 62,
-        "precision": 0.5711899220705948,
-        "recall": 0.561297807678342,
-        "f1": 0.5544690421481041,
-        "accuracy": 0.6242362525458248,
+        "records": 967,
+        "documents": 61,
+        "precision": 0.5749838487165676,
+        "recall": 0.5661058760855409,
+        "f1": 0.5594015281110017,
+        "accuracy": 0.6287487073422957,
         "page_text_sources": {
-          "fitz": 980,
+          "fitz": 965,
           "azure_di_empty": 2
         },
         "verifier_input_modes": {
-          "text_only": 982
+          "text_only": 967
         },
         "page_text_source": "fitz_then_azure_di",
         "verifier_input_mode": "text_only",
@@ -1192,22 +2071,22 @@
         "missing_page_image_records": 0,
         "per_label": {
           "no": {
-            "precision": 0.657608695652174,
-            "recall": 0.8561320754716981,
-            "f1": 0.7438524590163934,
-            "support": 424
+            "precision": 0.6641929499072357,
+            "recall": 0.8564593301435407,
+            "f1": 0.7481713688610241,
+            "support": 418
           },
           "yes but not complete": {
-            "precision": 0.3333333333333333,
-            "recall": 0.33766233766233766,
-            "f1": 0.3354838709677419,
-            "support": 154
+            "precision": 0.33548387096774196,
+            "recall": 0.3443708609271523,
+            "f1": 0.33986928104575165,
+            "support": 151
           },
           "yes": {
-            "precision": 0.7226277372262774,
-            "recall": 0.4900990099009901,
-            "f1": 0.5840707964601769,
-            "support": 404
+            "precision": 0.7252747252747253,
+            "recall": 0.49748743718592964,
+            "f1": 0.5901639344262295,
+            "support": 398
           }
         },
         "confusion_matrix": {
@@ -1218,46 +2097,46 @@
           ],
           "matrix": [
             [
-              363,
+              358,
               36,
-              25
+              24
             ],
             [
-              51,
+              48,
               52,
               51
             ],
             [
-              138,
-              68,
+              133,
+              67,
               198
             ]
           ]
         },
         "label_distribution": {
-          "yes": 404,
-          "yes but not complete": 154,
-          "no": 424
+          "yes": 398,
+          "yes but not complete": 151,
+          "no": 418
         },
         "prediction_distribution": {
-          "yes but not complete": 156,
-          "no": 552,
-          "yes": 274
+          "yes but not complete": 155,
+          "no": 539,
+          "yes": 273
         }
       },
       "image_only": {
         "run_id": "task1_subtask2_20260621T182658Z",
-        "records": 982,
-        "documents": 62,
-        "precision": 0.6038811819815627,
-        "recall": 0.6018532109275617,
-        "f1": 0.599764517642598,
-        "accuracy": 0.6690427698574338,
+        "records": 967,
+        "documents": 61,
+        "precision": 0.6082132229771829,
+        "recall": 0.6073071877337192,
+        "f1": 0.6051297839888434,
+        "accuracy": 0.6742502585315409,
         "page_text_sources": {
-          "not_used_image_only": 982
+          "not_used_image_only": 967
         },
         "verifier_input_modes": {
-          "image_only": 982
+          "image_only": 967
         },
         "page_text_source": "fitz_then_azure_di",
         "verifier_input_mode": "image_only",
@@ -1267,22 +2146,22 @@
         "missing_page_image_records": 0,
         "per_label": {
           "no": {
-            "precision": 0.7270875763747454,
-            "recall": 0.8419811320754716,
-            "f1": 0.780327868852459,
-            "support": 424
+            "precision": 0.7379454926624738,
+            "recall": 0.8421052631578947,
+            "f1": 0.7865921787709497,
+            "support": 418
           },
           "yes but not complete": {
             "precision": 0.3618421052631579,
-            "recall": 0.35714285714285715,
-            "f1": 0.3594771241830066,
-            "support": 154
+            "recall": 0.36423841059602646,
+            "f1": 0.3630363036303631,
+            "support": 151
           },
           "yes": {
-            "precision": 0.7227138643067846,
-            "recall": 0.6064356435643564,
-            "f1": 0.6594885598923284,
-            "support": 404
+            "precision": 0.7248520710059172,
+            "recall": 0.6155778894472361,
+            "f1": 0.6657608695652174,
+            "support": 398
           }
         },
         "confusion_matrix": {
@@ -1293,47 +2172,47 @@
           ],
           "matrix": [
             [
-              357,
+              352,
               33,
-              34
+              33
             ],
             [
-              39,
+              36,
               55,
               60
             ],
             [
-              95,
+              89,
               64,
               245
             ]
           ]
         },
         "label_distribution": {
-          "yes": 404,
-          "yes but not complete": 154,
-          "no": 424
+          "yes": 398,
+          "yes but not complete": 151,
+          "no": 418
         },
         "prediction_distribution": {
-          "no": 491,
+          "no": 477,
           "yes but not complete": 152,
-          "yes": 339
+          "yes": 338
         }
       },
       "text_plus_image": {
         "run_id": "task1_subtask2_20260621T195958Z",
-        "records": 982,
-        "documents": 62,
-        "precision": 0.619102021455238,
-        "recall": 0.6251975264911936,
-        "f1": 0.6180114698111993,
-        "accuracy": 0.6741344195519349,
+        "records": 967,
+        "documents": 61,
+        "precision": 0.624205610556197,
+        "recall": 0.631155449820052,
+        "f1": 0.6236106941385415,
+        "accuracy": 0.6794208893485005,
         "page_text_sources": {
-          "fitz": 980,
+          "fitz": 965,
           "azure_di_empty": 2
         },
         "verifier_input_modes": {
-          "text_plus_image": 982
+          "text_plus_image": 967
         },
         "page_text_source": "fitz_then_azure_di",
         "verifier_input_mode": "text_plus_image",
@@ -1343,22 +2222,22 @@
         "missing_page_image_records": 0,
         "per_label": {
           "no": {
-            "precision": 0.7649667405764967,
-            "recall": 0.8136792452830188,
-            "f1": 0.7885714285714286,
-            "support": 424
+            "precision": 0.776255707762557,
+            "recall": 0.8133971291866029,
+            "f1": 0.794392523364486,
+            "support": 418
           },
           "yes but not complete": {
-            "precision": 0.3520408163265306,
-            "recall": 0.44805194805194803,
-            "f1": 0.3942857142857143,
-            "support": 154
+            "precision": 0.35384615384615387,
+            "recall": 0.45695364238410596,
+            "f1": 0.3988439306358382,
+            "support": 151
           },
           "yes": {
-            "precision": 0.7402985074626866,
-            "recall": 0.6138613861386139,
-            "f1": 0.6711772665764547,
-            "support": 404
+            "precision": 0.7425149700598802,
+            "recall": 0.6231155778894473,
+            "f1": 0.6775956284153005,
+            "support": 398
           }
         },
         "confusion_matrix": {
@@ -1369,31 +2248,31 @@
           ],
           "matrix": [
             [
-              345,
+              340,
               44,
-              35
+              34
             ],
             [
-              33,
+              30,
               69,
               52
             ],
             [
-              73,
-              83,
+              68,
+              82,
               248
             ]
           ]
         },
         "label_distribution": {
-          "yes": 404,
-          "yes but not complete": 154,
-          "no": 424
+          "yes": 398,
+          "yes but not complete": 151,
+          "no": 418
         },
         "prediction_distribution": {
-          "yes but not complete": 196,
-          "no": 451,
-          "yes": 335
+          "yes but not complete": 195,
+          "no": 438,
+          "yes": 334
         }
       }
     },

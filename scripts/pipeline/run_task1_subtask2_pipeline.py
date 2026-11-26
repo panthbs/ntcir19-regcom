@@ -19,6 +19,7 @@ import base64
 import hashlib
 import json
 import os
+import random
 import re
 import sys
 import time
@@ -54,7 +55,12 @@ except ImportError:
 try:
     from _vlm_env import build_vlm_client
 except ImportError:
-    from research.regcom.scripts._vlm_env import build_vlm_client
+    from scripts._vlm_env import build_vlm_client
+
+try:
+    from exemplar_retrieval import build_index, render_exemplars
+except ImportError:
+    from scripts.pipeline.exemplar_retrieval import build_index, render_exemplars
 
 
 LANGUAGES = ("english", "chinese", "french", "japanese", "korean", "thai")
@@ -63,6 +69,8 @@ LABEL_ORDER = ("no", "yes but not complete", "yes")
 TEXT_SOURCE_CHOICES = ("fitz_then_azure_di", "auto", "manifest_excerpt", "fitz", "azure_di")
 VERIFIER_INPUT_CHOICES = ("text_only", "image_only", "text_plus_image")
 PROMPT_VERSION = "v2_three_class_page_verification_no_excerpt_multimodal"
+FEWSHOT_PROMPT_VERSION = "v3_three_class_page_verification_fewshot_tfidf_top3"
+EXEMPLAR_CHOICES = ("none", "tfidf_top3")
 DI_MODEL_ID = "prebuilt-layout"
 MAX_RETRIES = 6
 RETRY_BASE_DELAY_SECONDS = 2.0
@@ -129,6 +137,33 @@ def parse_args() -> argparse.Namespace:
         type=int,
         default=220,
         help="Maximum completion tokens for the classifier response.",
+    )
+    parser.add_argument(
+        "--sample-records",
+        type=int,
+        default=0,
+        help="Seeded random sample of this many records per language (pilot runs). 0 disables sampling.",
+    )
+    parser.add_argument(
+        "--sample-seed",
+        type=int,
+        default=20260824,
+        help="Seed for --sample-records, so a pilot sample is reproducible.",
+    )
+    parser.add_argument(
+        "--exemplars",
+        choices=EXEMPLAR_CHOICES,
+        default="none",
+        help=(
+            "Few-shot exemplar conditioning for the verifier. 'none' reproduces the reported "
+            "zero-shot system byte-for-byte, including its prompt version and response cache."
+        ),
+    )
+    parser.add_argument(
+        "--exemplar-k",
+        type=int,
+        default=3,
+        help="Number of labelled training cases to include when --exemplars is not 'none'.",
     )
     parser.add_argument(
         "--output-root",
@@ -236,13 +271,27 @@ def _load_manifest_records(split: str, language: str, manifest_path: Path | None
     return _load_jsonl(manifest_path)
 
 
-def _filter_records(records: list[dict[str, Any]], requested_cids: list[str], limit_records: int) -> list[dict[str, Any]]:
+def _filter_records(
+    records: list[dict[str, Any]],
+    requested_cids: list[str],
+    limit_records: int,
+    sample_records: int = 0,
+    sample_seed: int = 0,
+) -> list[dict[str, Any]]:
     requested = {_normalize_text(cid) for cid in requested_cids if _normalize_text(cid)}
     filtered = [
         record
         for record in sorted(records, key=lambda item: (str(item.get("cid") or ""), str(item.get("id") or "")))
         if not requested or _normalize_text(record.get("cid")) in requested
     ]
+    if sample_records > 0:
+        # Seeded sample for pilots. --limit-records takes the head of a (cid, id)
+        # sort, which would draw the whole pilot from the alphabetically first
+        # documents of each language.
+        sampler = random.Random(sample_seed)
+        if sample_records < len(filtered):
+            filtered = sampler.sample(filtered, sample_records)
+        filtered = sorted(filtered, key=lambda item: str(item.get("id") or ""))
     if limit_records > 0:
         filtered = filtered[:limit_records]
     return filtered
@@ -282,7 +331,13 @@ def _build_system_prompt(language: str, verifier_input_mode: str) -> str:
     )
 
 
-def _build_user_prompt(record: dict[str, Any], page_text: str, max_chars: int, verifier_input_mode: str) -> str:
+def _build_user_prompt(
+    record: dict[str, Any],
+    page_text: str,
+    max_chars: int,
+    verifier_input_mode: str,
+    exemplar_block: str = "",
+) -> str:
     topic = _normalize_text(record.get("topic"))
     metric = _normalize_text(record.get("metric"))
     category = _normalize_text(record.get("category")) or "N/A"
@@ -302,6 +357,8 @@ def _build_user_prompt(record: dict[str, Any], page_text: str, max_chars: int, v
         prompt += "\n\nUse the attached full-page image as the only page evidence."
     elif verifier_input_mode == "text_plus_image":
         prompt += "\n\nUse both the extracted text and the attached full-page image as page evidence."
+    if exemplar_block:
+        prompt += f"\n\n{exemplar_block}"
     return prompt
 
 
@@ -434,7 +491,7 @@ def _resolve_page_text(
     document_cache: dict[str, fitz.Document],
     fitz_page_cache: dict[tuple[str, int], str],
     di_client: Any | None,
-    di_cache_dir: Path,
+    di_cache_dir: Path | None,
 ) -> tuple[str, str]:
     excerpt_text = _normalize_text(record.get("heading_or_fragment"))
     pdf_path = _resolve_path(record.get("pdf_path"))
@@ -491,18 +548,25 @@ def _classify_record(
     max_chars: int,
     max_completion_tokens: int,
     llm_cache_dir: Path,
-) -> tuple[str | None, str, str]:
+    exemplar_block: str = "",
+    exemplar_digest: str = "",
+    prompt_version: str = PROMPT_VERSION,
+) -> tuple[str | None, str, str, dict[str, Any]]:
     pdf_path = _resolve_path(record.get("pdf_path"))
     page_number = int(record.get("page") or 0)
     language_cache_dir = llm_cache_dir / str(record.get("language") or "unknown-language")
     shared_cache_components = [
         _sanitize_cache_component(model),
-        _sanitize_cache_component(PROMPT_VERSION),
+        _sanitize_cache_component(prompt_version),
         _sanitize_cache_component(verifier_input_mode),
         _sanitize_cache_component(page_text_source),
         f"dpi{page_dpi}",
         _sanitize_cache_component(str(record.get("id") or "missing-id")),
     ]
+    if exemplar_digest:
+        # Keeps responses cached under one exemplar configuration from being
+        # served for another (different k, strategy, or train pool).
+        shared_cache_components.insert(2, f"ex{_sanitize_cache_component(exemplar_digest)}")
     page_component = f"p{page_number:04d}"
     cache_file = language_cache_dir / (
         "__".join(shared_cache_components + [f"pdf{_pdf_identity_digest(pdf_path)}", page_component]) + ".json"
@@ -520,10 +584,16 @@ def _classify_record(
             cache_file.parent.mkdir(parents=True, exist_ok=True)
             cache_file.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         raw_content = str(payload.get("raw_response") or "")
-        return payload.get("label"), raw_content, _normalize_text(payload.get("reasoning") or "")
+        usage = payload.get("usage") if isinstance(payload.get("usage"), dict) else {}
+        return (
+            payload.get("label"),
+            raw_content,
+            _normalize_text(payload.get("reasoning") or ""),
+            {**usage, "cache": "hit"},
+        )
 
     system_prompt = _build_system_prompt(str(record.get("language") or ""), verifier_input_mode)
-    user_prompt = _build_user_prompt(record, page_text, max_chars, verifier_input_mode)
+    user_prompt = _build_user_prompt(record, page_text, max_chars, verifier_input_mode, exemplar_block)
     user_content: str | list[dict[str, Any]]
     if verifier_input_mode in {"image_only", "text_plus_image"}:
         if not page_image_base64:
@@ -554,11 +624,18 @@ def _classify_record(
             raw_content = str(response.choices[0].message.content or "")
             label = _parse_label(raw_content)
             reasoning = _extract_reasoning(raw_content)
+            raw_usage = getattr(response, "usage", None)
+            usage = {
+                "prompt_tokens": getattr(raw_usage, "prompt_tokens", None),
+                "completion_tokens": getattr(raw_usage, "completion_tokens", None),
+                "total_tokens": getattr(raw_usage, "total_tokens", None),
+            }
             payload = {
                 "id": record.get("id"),
                 "language": record.get("language"),
                 "model": model,
-                "prompt_version": PROMPT_VERSION,
+                "prompt_version": prompt_version,
+                "exemplar_digest": exemplar_digest or None,
                 "verifier_input_mode": verifier_input_mode,
                 "page_text_source": page_text_source,
                 "page_dpi": page_dpi,
@@ -567,10 +644,11 @@ def _classify_record(
                 "label": label,
                 "reasoning": reasoning,
                 "raw_response": raw_content,
+                "usage": usage,
             }
             cache_file.parent.mkdir(parents=True, exist_ok=True)
             cache_file.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-            return label, raw_content, reasoning
+            return label, raw_content, reasoning, {**usage, "cache": "miss"}
         except (RateLimitError, APIError, APITimeoutError) as exc:
             last_error = exc
             if attempt == MAX_RETRIES - 1:
@@ -668,6 +746,39 @@ def main() -> int:
         di_client = _build_di_client(di_runtime) if bool(di_runtime.get("di_ready")) else None
 
     languages = LANGUAGES if args.language == "all" else (args.language,)
+
+    document_cache: dict[str, fitz.Document] = {}
+    fitz_page_cache: dict[tuple[str, int], str] = {}
+
+    exemplar_index = None
+    exemplar_digest = ""
+    effective_prompt_version = PROMPT_VERSION
+    if args.exemplars != "none":
+        effective_prompt_version = FEWSHOT_PROMPT_VERSION
+
+        def _train_page_text(record: dict[str, Any]) -> str:
+            # PyMuPDF only: the Azure DI fallback is billed per page and must not
+            # be reached while preparing the (free) retrieval memory.
+            text, _ = _resolve_page_text(
+                record=record,
+                page_text_source="fitz",
+                document_cache=document_cache,
+                fitz_page_cache=fitz_page_cache,
+                di_client=None,
+                di_cache_dir=None,
+            )
+            return text
+
+        train_pool: list[dict[str, Any]] = []
+        for language in languages:
+            train_pool.extend(_load_manifest_records("train", language))
+        exemplar_index = build_index(train_pool, _train_page_text, k=args.exemplar_k)
+        exemplar_digest = exemplar_index.config_digest()
+        print(
+            f"exemplar_index pool={len(exemplar_index.train_records)} k={args.exemplar_k} digest={exemplar_digest}",
+            flush=True,
+        )
+
     run_id = datetime.now(timezone.utc).strftime("task1_subtask2_%Y%m%dT%H%M%SZ")
     run_dir = args.output_root.resolve() / run_id
     run_dir.mkdir(parents=True, exist_ok=True)
@@ -681,6 +792,8 @@ def main() -> int:
         "manifest_path": str(args.manifest_path.resolve()) if args.manifest_path else None,
         "cids": args.cid,
         "limit_records": args.limit_records,
+        "sample_records": args.sample_records,
+        "sample_seed": args.sample_seed if args.sample_records else None,
         "page_text_source": args.page_text_source,
         "evidence_source_policy": "manifest_excerpt_only" if args.page_text_source == "manifest_excerpt" else "no_manifest_excerpt",
         "verifier_input_mode": args.verifier_input_mode,
@@ -688,7 +801,10 @@ def main() -> int:
         "page_dpi": args.page_dpi,
         "max_completion_tokens": args.max_completion_tokens,
         "classifier_method": f"azure_openai_gpt54_page_classification_{args.verifier_input_mode}",
-        "prompt_version": PROMPT_VERSION,
+        "prompt_version": effective_prompt_version,
+        "exemplars": args.exemplars,
+        "exemplar_k": args.exemplar_k if args.exemplars != "none" else 0,
+        "exemplar_digest": exemplar_digest or None,
         "requested_model": model_runtime["requested_model"],
         "model": model_runtime["effective_model"],
         "classifier_provider": model_runtime["provider"],
@@ -701,8 +817,6 @@ def main() -> int:
     }
     (run_dir / "config.json").write_text(json.dumps(config_payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    document_cache: dict[str, fitz.Document] = {}
-    fitz_page_cache: dict[tuple[str, int], str] = {}
     llm_cache_dir = settings.regcom_task1_llm_cache_dir / "subtask2"
     di_cache_dir = settings.regcom_task1_azure_di_cache_dir / "subtask2"
 
@@ -713,7 +827,9 @@ def main() -> int:
 
         for language in languages:
             manifest_rows = _load_manifest_records(args.split, language, manifest_path=args.manifest_path)
-            selected_rows = _filter_records(manifest_rows, args.cid, args.limit_records)
+            selected_rows = _filter_records(
+                manifest_rows, args.cid, args.limit_records, args.sample_records, args.sample_seed
+            )
             print(
                 f"language={language} selected_records={len(selected_rows)} verifier_input_mode={args.verifier_input_mode}",
                 flush=True,
@@ -748,16 +864,23 @@ def main() -> int:
                     except Exception as exc:
                         image_render_status = f"error:{type(exc).__name__}"
 
+                exemplar_block = ""
+                exemplars: list[Any] = []
+                if exemplar_index is not None:
+                    exemplars = exemplar_index.select(record, page_text)
+                    exemplar_block = render_exemplars(exemplars)
+
                 classifier_status = "ok"
                 raw_response = ""
                 reasoning = ""
+                call_usage: dict[str, Any] = {}
                 predicted_label: str | None = None
                 evidence_available = bool(page_text) if args.verifier_input_mode == "text_only" else bool(page_image_base64)
                 if args.verifier_input_mode == "text_plus_image":
                     evidence_available = bool(page_image_base64)
                 if evidence_available:
                     try:
-                        predicted_label, raw_response, reasoning = _classify_record(
+                        predicted_label, raw_response, reasoning, call_usage = _classify_record(
                             client=client,
                             model=str(model_runtime["effective_model"]),
                             record=record,
@@ -770,6 +893,9 @@ def main() -> int:
                             max_chars=args.max_chars,
                             max_completion_tokens=args.max_completion_tokens,
                             llm_cache_dir=llm_cache_dir,
+                            exemplar_block=exemplar_block,
+                            exemplar_digest=exemplar_digest,
+                            prompt_version=effective_prompt_version,
                         )
                     except Exception as exc:
                         classifier_status = f"error:{type(exc).__name__}"
@@ -809,7 +935,16 @@ def main() -> int:
                     "classifier_status": classifier_status,
                     "reasoning": reasoning,
                     "raw_response": raw_response,
+                    "prompt_tokens": call_usage.get("prompt_tokens"),
+                    "completion_tokens": call_usage.get("completion_tokens"),
+                    "response_cache": call_usage.get("cache"),
                 }
+                if exemplar_index is not None:
+                    row["exemplars"] = [exemplar.to_payload() for exemplar in exemplars]
+                    # The official split reuses document identities, so an exemplar
+                    # can come from the same report as the record being judged.
+                    row["exemplar_same_document"] = any(exemplar.same_document for exemplar in exemplars)
+                    row["exemplar_scopes"] = [exemplar.scope for exemplar in exemplars]
                 language_rows.append(row)
                 all_rows.append(row)
                 if record_index == 1 or record_index % 25 == 0 or record_index == len(selected_rows):

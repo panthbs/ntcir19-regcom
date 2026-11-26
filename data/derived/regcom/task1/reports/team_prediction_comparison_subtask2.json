@@ -1,0 +1,384 @@
+{
+ "provenance": {
+  "script": "scripts/reporting/compare_team_predictions_subtask2.py",
+  "our_runs": {
+   "cscu_text_only": "task1_subtask2_20260621T171747Z",
+   "cscu_text_plus_image": "task1_subtask2_20260621T195958Z"
+  },
+  "imntpu_package": "caller-supplied (--imntpu-dir); not redistributed",
+  "cierpa_package": "caller-supplied (--cierpa-results-dir); not redistributed",
+  "join_key": "(language, pdf stem, metric code, normalized page); non-unique keys dropped",
+  "tisco_excluded": true,
+  "gold_source": "our run traces; cross-checked against Cierpa label field",
+  "gold_mismatches_vs_cierpa": 0,
+  "dropped_nonunique": {
+   "ours_nonunique_keys": 59,
+   "cierpa_nonunique_keys": 59
+  },
+  "release_note": "Released copy (2026-11-26) of the report the paper's tables were built from. Only two changes: the 15 all_wrong_examples (per-record labels of other teams) are removed, and the two package paths are replaced; every statistic is unchanged."
+ },
+ "pairwise": [
+  {
+   "system_a": "cscu_text_plus_image",
+   "system_b": "cierpa_subtask2",
+   "n_joined": 841,
+   "agreement_rate": 0.7503,
+   "cohens_kappa": 0.5987,
+   "accuracy_a": 0.679,
+   "accuracy_b": 0.7182,
+   "contingency_vs_gold": {
+    "both_wrong": 166,
+    "both_correct": 500,
+    "a_only_correct": 71,
+    "b_only_correct": 104
+   },
+   "both_wrong_same_prediction": 131,
+   "mcnemar_exact_p": 0.015324237381979801,
+   "per_language": {
+    "chinese": {
+     "n": 183,
+     "agreement": 0.7104,
+     "acc_a": 0.7705,
+     "acc_b": 0.7377
+    },
+    "english": {
+     "n": 174,
+     "agreement": 0.7184,
+     "acc_a": 0.5575,
+     "acc_b": 0.5977
+    },
+    "french": {
+     "n": 180,
+     "agreement": 0.7333,
+     "acc_a": 0.6778,
+     "acc_b": 0.7111
+    },
+    "japanese": {
+     "n": 97,
+     "agreement": 0.8351,
+     "acc_a": 0.6907,
+     "acc_b": 0.7526
+    },
+    "korean": {
+     "n": 149,
+     "agreement": 0.7919,
+     "acc_a": 0.7114,
+     "acc_b": 0.8456
+    },
+    "thai": {
+     "n": 58,
+     "agreement": 0.7759,
+     "acc_a": 0.6552,
+     "acc_b": 0.6552
+    }
+   }
+  },
+  {
+   "system_a": "cscu_text_plus_image",
+   "system_b": "imntpu_gemini25pro_rag",
+   "n_joined": 658,
+   "agreement_rate": 0.772,
+   "cohens_kappa": 0.6309,
+   "accuracy_a": 0.6535,
+   "accuracy_b": 0.6611,
+   "contingency_vs_gold": {
+    "both_wrong": 170,
+    "both_correct": 377,
+    "b_only_correct": 58,
+    "a_only_correct": 53
+   },
+   "both_wrong_same_prediction": 131,
+   "mcnemar_exact_p": 0.7043793154248914,
+   "per_language": {
+    "english": {
+     "n": 174,
+     "agreement": 0.7644,
+     "acc_a": 0.5575,
+     "acc_b": 0.569
+    },
+    "french": {
+     "n": 180,
+     "agreement": 0.7222,
+     "acc_a": 0.6778,
+     "acc_b": 0.6944
+    },
+    "japanese": {
+     "n": 97,
+     "agreement": 0.7835,
+     "acc_a": 0.6907,
+     "acc_b": 0.6804
+    },
+    "korean": {
+     "n": 149,
+     "agreement": 0.8456,
+     "acc_a": 0.7114,
+     "acc_b": 0.7718
+    },
+    "thai": {
+     "n": 58,
+     "agreement": 0.7414,
+     "acc_a": 0.6552,
+     "acc_b": 0.5172
+    }
+   }
+  },
+  {
+   "system_a": "cscu_text_only",
+   "system_b": "imntpu_gemini25pro_rag",
+   "n_joined": 658,
+   "agreement_rate": 0.6945,
+   "cohens_kappa": 0.4773,
+   "accuracy_a": 0.5942,
+   "accuracy_b": 0.6611,
+   "contingency_vs_gold": {
+    "both_wrong": 162,
+    "both_correct": 330,
+    "b_only_correct": 105,
+    "a_only_correct": 61
+   },
+   "both_wrong_same_prediction": 127,
+   "mcnemar_exact_p": 0.0007940632804698404,
+   "per_language": {
+    "english": {
+     "n": 174,
+     "agreement": 0.7586,
+     "acc_a": 0.546,
+     "acc_b": 0.569
+    },
+    "french": {
+     "n": 180,
+     "agreement": 0.4556,
+     "acc_a": 0.4778,
+     "acc_b": 0.6944
+    },
+    "japanese": {
+     "n": 97,
+     "agreement": 0.8144,
+     "acc_a": 0.6701,
+     "acc_b": 0.6804
+    },
+    "korean": {
+     "n": 149,
+     "agreement": 0.8255,
+     "acc_a": 0.7248,
+     "acc_b": 0.7718
+    },
+    "thai": {
+     "n": 58,
+     "agreement": 0.7069,
+     "acc_a": 0.6379,
+     "acc_b": 0.5172
+    }
+   }
+  },
+  {
+   "system_a": "cierpa_subtask2",
+   "system_b": "imntpu_gemini25pro_rag",
+   "n_joined": 658,
+   "agreement_rate": 0.7736,
+   "cohens_kappa": 0.6254,
+   "accuracy_a": 0.7128,
+   "accuracy_b": 0.6611,
+   "contingency_vs_gold": {
+    "both_wrong": 145,
+    "both_correct": 391,
+    "a_only_correct": 78,
+    "b_only_correct": 44
+   },
+   "both_wrong_same_prediction": 118,
+   "mcnemar_exact_p": 0.0026620174501073867,
+   "per_language": {
+    "english": {
+     "n": 174,
+     "agreement": 0.7644,
+     "acc_a": 0.5977,
+     "acc_b": 0.569
+    },
+    "french": {
+     "n": 180,
+     "agreement": 0.7333,
+     "acc_a": 0.7111,
+     "acc_b": 0.6944
+    },
+    "japanese": {
+     "n": 97,
+     "agreement": 0.7732,
+     "acc_a": 0.7526,
+     "acc_b": 0.6804
+    },
+    "korean": {
+     "n": 149,
+     "agreement": 0.8792,
+     "acc_a": 0.8456,
+     "acc_b": 0.7718
+    },
+    "thai": {
+     "n": 58,
+     "agreement": 0.6552,
+     "acc_a": 0.6552,
+     "acc_b": 0.5172
+    }
+   }
+  },
+  {
+   "system_a": "cscu_text_plus_image",
+   "system_b": "imntpu_glm52_rag",
+   "n_joined": 658,
+   "agreement_rate": 0.8161,
+   "cohens_kappa": 0.7069,
+   "accuracy_a": 0.6535,
+   "accuracy_b": 0.6307,
+   "contingency_vs_gold": {
+    "both_wrong": 192,
+    "both_correct": 379,
+    "b_only_correct": 36,
+    "a_only_correct": 51
+   },
+   "both_wrong_same_prediction": 158,
+   "mcnemar_exact_p": 0.1329018851954619,
+   "per_language": {
+    "english": {
+     "n": 174,
+     "agreement": 0.8218,
+     "acc_a": 0.5575,
+     "acc_b": 0.546
+    },
+    "french": {
+     "n": 180,
+     "agreement": 0.8056,
+     "acc_a": 0.6778,
+     "acc_b": 0.6444
+    },
+    "japanese": {
+     "n": 97,
+     "agreement": 0.7526,
+     "acc_a": 0.6907,
+     "acc_b": 0.6082
+    },
+    "korean": {
+     "n": 149,
+     "agreement": 0.8725,
+     "acc_a": 0.7114,
+     "acc_b": 0.7584
+    },
+    "thai": {
+     "n": 58,
+     "agreement": 0.7931,
+     "acc_a": 0.6552,
+     "acc_b": 0.5517
+    }
+   }
+  },
+  {
+   "system_a": "cscu_text_plus_image",
+   "system_b": "imntpu_minilm_logreg",
+   "n_joined": 658,
+   "agreement_rate": 0.4331,
+   "cohens_kappa": 0.1409,
+   "accuracy_a": 0.6535,
+   "accuracy_b": 0.4635,
+   "contingency_vs_gold": {
+    "b_only_correct": 92,
+    "a_only_correct": 217,
+    "both_correct": 213,
+    "both_wrong": 136
+   },
+   "both_wrong_same_prediction": 72,
+   "mcnemar_exact_p": 8.50545201938808e-13,
+   "per_language": {
+    "english": {
+     "n": 174,
+     "agreement": 0.408,
+     "acc_a": 0.5575,
+     "acc_b": 0.4713
+    },
+    "french": {
+     "n": 180,
+     "agreement": 0.5,
+     "acc_a": 0.6778,
+     "acc_b": 0.5167
+    },
+    "japanese": {
+     "n": 97,
+     "agreement": 0.3402,
+     "acc_a": 0.6907,
+     "acc_b": 0.4124
+    },
+    "korean": {
+     "n": 149,
+     "agreement": 0.4631,
+     "acc_a": 0.7114,
+     "acc_b": 0.443
+    },
+    "thai": {
+     "n": 58,
+     "agreement": 0.3793,
+     "acc_a": 0.6552,
+     "acc_b": 0.4138
+    }
+   }
+  }
+ ],
+ "combination": [
+  {
+   "system": "cscu_text_plus_image",
+   "kind": "single",
+   "n": 658,
+   "macro_f1": 59.56462189738347,
+   "accuracy": 65.34954407294833
+  },
+  {
+   "system": "cierpa_subtask2",
+   "kind": "single",
+   "n": 658,
+   "macro_f1": 66.3981124997633,
+   "accuracy": 71.27659574468085
+  },
+  {
+   "system": "imntpu_gemini25pro_rag",
+   "kind": "single",
+   "n": 658,
+   "macro_f1": 61.33945961129741,
+   "accuracy": 66.10942249240122
+  },
+  {
+   "system": "majority_vote_of_three",
+   "kind": "combination",
+   "n": 658,
+   "macro_f1": 62.79787531164744,
+   "accuracy": 68.2370820668693,
+   "ties_broken_by_fallback": 30,
+   "fallback_system": "cscu_text_plus_image"
+  },
+  {
+   "system": "oracle_any_correct",
+   "kind": "upper_bound",
+   "n": 658,
+   "macro_f1": null,
+   "accuracy": 81.45896656534954
+  }
+ ],
+ "three_way_common_subset": {
+  "systems": [
+   "cscu_text_plus_image",
+   "cierpa_subtask2",
+   "imntpu_gemini25pro_rag"
+  ],
+  "n_common": 658,
+  "all_three_correct": 357,
+  "all_three_wrong": 122,
+  "all_wrong_by_gold_label": {
+   "yes but not complete": 24,
+   "yes": 63,
+   "no": 35
+  },
+  "all_wrong_by_language": {
+   "korean": 19,
+   "japanese": 16,
+   "thai": 14,
+   "french": 24,
+   "english": 49
+  },
+  "all_wrong_examples": []
+ }
+}

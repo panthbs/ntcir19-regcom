@@ -1,0 +1,194 @@
+{
+ "provenance": {
+  "script": "scripts/reporting/analyze_fewshot_run.py",
+  "zero_shot_run": "task1_subtask2_20260621T195958Z",
+  "few_shot_run": "task1_subtask2_20260823T235405Z",
+  "verifier_input_mode": "text_plus_image",
+  "exemplars": "tfidf_top3",
+  "exemplar_k": 3,
+  "exemplar_digest": "4a376fcdbcf0",
+  "prompt_version": "v3_three_class_page_verification_fewshot_tfidf_top3",
+  "model": "gpt-5.4",
+  "tisco_excluded": true,
+  "pre_registration": "preregistrations/fewshot_verifier_v1.md"
+ },
+ "overall": {
+  "zero_shot": {
+   "records": 967,
+   "macro_precision": 62.42056105561971,
+   "macro_recall": 63.1155449820052,
+   "macro_f1": 62.36106941385415,
+   "accuracy": 67.94208893485005
+  },
+  "few_shot": {
+   "records": 967,
+   "macro_precision": 63.73603964674189,
+   "macro_recall": 64.48478118382188,
+   "macro_f1": 63.84797386393819,
+   "accuracy": 69.49327817993795
+  },
+  "delta_macro_f1": 1.4869044500840403,
+  "delta_accuracy": 1.5511892450878975
+ },
+ "per_language": {
+  "chinese": {
+   "zero_shot": {
+    "records": 189,
+    "macro_precision": 60.8870670150157,
+    "macro_recall": 61.137863385054395,
+    "macro_f1": 60.75562133844343,
+    "accuracy": 74.60317460317461
+   },
+   "few_shot": {
+    "records": 189,
+    "macro_precision": 62.741997607897986,
+    "macro_recall": 63.07740324594257,
+    "macro_f1": 62.762762762762755,
+    "accuracy": 77.24867724867725
+   },
+   "delta_macro_f1": 2.0071414243193217,
+   "delta_accuracy": 2.6455026455026456
+  },
+  "english": {
+   "zero_shot": {
+    "records": 201,
+    "macro_precision": 56.01570683993034,
+    "macro_recall": 55.508070476599194,
+    "macro_f1": 50.688293812691114,
+    "accuracy": 55.72139303482587
+   },
+   "few_shot": {
+    "records": 201,
+    "macro_precision": 52.406462585034014,
+    "macro_recall": 54.02629759435425,
+    "macro_f1": 49.75300687285223,
+    "accuracy": 54.72636815920398
+   },
+   "delta_macro_f1": -0.9352869398388819,
+   "delta_accuracy": -0.995024875621894
+  },
+  "french": {
+   "zero_shot": {
+    "records": 192,
+    "macro_precision": 62.35475595647289,
+    "macro_recall": 65.72056668295066,
+    "macro_f1": 62.35287346398457,
+    "accuracy": 67.1875
+   },
+   "few_shot": {
+    "records": 192,
+    "macro_precision": 59.59299262381453,
+    "macro_recall": 60.05658687510177,
+    "macro_f1": 59.01286688033148,
+    "accuracy": 66.66666666666667
+   },
+   "delta_macro_f1": -3.3400065836530928,
+   "delta_accuracy": -0.5208333333333286
+  },
+  "japanese": {
+   "zero_shot": {
+    "records": 130,
+    "macro_precision": 65.74386345640634,
+    "macro_recall": 65.52115640230393,
+    "macro_f1": 65.34058790276994,
+    "accuracy": 70.0
+   },
+   "few_shot": {
+    "records": 130,
+    "macro_precision": 66.81096681096682,
+    "macro_recall": 65.57238591050066,
+    "macro_f1": 65.49288582246488,
+    "accuracy": 70.76923076923077
+   },
+   "delta_macro_f1": 0.152297919694945,
+   "delta_accuracy": 0.7692307692307736
+  },
+  "korean": {
+   "zero_shot": {
+    "records": 149,
+    "macro_precision": 67.4442538593482,
+    "macro_recall": 67.36842105263158,
+    "macro_f1": 67.11077593430535,
+    "accuracy": 71.14093959731544
+   },
+   "few_shot": {
+    "records": 149,
+    "macro_precision": 77.48655913978494,
+    "macro_recall": 77.54557963536291,
+    "macro_f1": 77.4812922353906,
+    "accuracy": 79.19463087248322
+   },
+   "delta_macro_f1": 10.370516301085246,
+   "delta_accuracy": 8.053691275167779
+  },
+  "thai": {
+   "zero_shot": {
+    "records": 106,
+    "macro_precision": 64.76206372167205,
+    "macro_recall": 66.39928698752227,
+    "macro_f1": 64.52826133677196,
+    "accuracy": 73.58490566037736
+   },
+   "few_shot": {
+    "records": 106,
+    "macro_precision": 61.96013289036545,
+    "macro_recall": 61.74985145573381,
+    "macro_f1": 61.458400061008156,
+    "accuracy": 73.58490566037736
+   },
+   "delta_macro_f1": -3.069861275763806,
+   "delta_accuracy": 0.0
+  }
+ },
+ "leakage_subgroup": {
+  "records_with_same_document_exemplar": 792,
+  "records_without": 175,
+  "share_with": 81.90279214064115,
+  "with_same_document_exemplar": {
+   "zero_shot": {
+    "records": 792,
+    "macro_precision": 61.331092650820146,
+    "macro_recall": 62.06176602568073,
+    "macro_f1": 61.178160207286425,
+    "accuracy": 67.17171717171718
+   },
+   "few_shot": {
+    "records": 792,
+    "macro_precision": 62.479851333994965,
+    "macro_recall": 63.33820773405245,
+    "macro_f1": 62.48179894522542,
+    "accuracy": 68.56060606060606
+   },
+   "delta_macro_f1": 1.3036387379389964,
+   "delta_accuracy": 1.3888888888888857
+  },
+  "without_same_document_exemplar": {
+   "zero_shot": {
+    "records": 175,
+    "macro_precision": 66.70940170940172,
+    "macro_recall": 67.46286393345217,
+    "macro_f1": 66.88143728231131,
+    "accuracy": 71.42857142857143
+   },
+   "few_shot": {
+    "records": 175,
+    "macro_precision": 69.36325187969925,
+    "macro_recall": 69.9946836788942,
+    "macro_f1": 69.49586877510615,
+    "accuracy": 73.71428571428571
+   },
+   "delta_macro_f1": 2.6144314927948358,
+   "delta_accuracy": 2.2857142857142776
+  }
+ },
+ "usage": {
+  "records_with_usage": 967,
+  "mean_prompt_tokens": 3882.495346432265,
+  "mean_completion_tokens": 63.46845915201654,
+  "total_prompt_tokens": 3754373
+ },
+ "classifier_status": {
+  "ok": 967,
+  "not_ok": 0
+ }
+}

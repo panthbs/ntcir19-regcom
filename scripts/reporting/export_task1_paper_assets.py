@@ -314,7 +314,15 @@ def _find_subtask2_run(
     manifest_needle: str | None,
     run_id: str | None,
     allow_missing: bool,
+    exemplars: str = "none",
 ) -> RunBundle | None:
+    """Resolve one Subtask 2 run.
+
+    ``exemplars`` defaults to ``"none"`` so that few-shot runs can never be picked
+    up as the reported zero-shot system: they share every other config field, and
+    being newer they would otherwise win the "latest matching run" search and
+    silently restate the numbers already published in the draft.
+    """
     if run_id:
         return _find_run_by_id(run_id, allow_missing=allow_missing)
     return _find_latest_run(
@@ -323,16 +331,19 @@ def _find_subtask2_run(
             str(bundle.config.get("split")) == "test"
             and str(bundle.config.get("language")) == language
             and int(bundle.config.get("limit_records") or 0) == 0
+            and int(bundle.config.get("sample_records") or 0) == 0
             and not bundle.config.get("cids")
             and str(bundle.config.get("page_text_source")) == page_text_source
             and (verifier_input_mode is None or str(bundle.config.get("verifier_input_mode") or "text_only") == verifier_input_mode)
             and (evidence_source_policy is None or str(bundle.config.get("evidence_source_policy") or "") == evidence_source_policy)
+            and str(bundle.config.get("exemplars") or "none") == exemplars
             and _manifest_contains(bundle.config, manifest_needle)
         ),
         description=(
             "Subtask 2 run "
             f"(language={language}, page_text_source={page_text_source}, "
-            f"verifier_input_mode={verifier_input_mode}, manifest={manifest_needle})"
+            f"verifier_input_mode={verifier_input_mode}, exemplars={exemplars}, "
+            f"manifest={manifest_needle})"
         ),
         allow_missing=allow_missing,
     )
@@ -706,12 +717,14 @@ def _resolve_subtask2_variant_overall(
     verifier_input_mode: str,
     allow_missing: bool,
     excluded_doc_ids: set[str] | None = None,
+    exemplars: str = "none",
 ) -> dict[str, Any] | None:
     bundle = _find_subtask2_run(
         language="all",
         page_text_source="fitz_then_azure_di",
         verifier_input_mode=verifier_input_mode,
         evidence_source_policy="no_manifest_excerpt",
+        exemplars=exemplars,
         manifest_needle=None,
         run_id=run_id,
         allow_missing=allow_missing,
@@ -1454,9 +1467,11 @@ def _value_with_delta(value: float | None, delta: float | None) -> str:
 
 def _render_vlm_multilingual_summary_table(payload: dict[str, Any]) -> str:
     lines = [
-        r"\begin{tabular}{lrrrrrr}",
+        r"\begin{tabular}{lrrrrrrrr}",
         r"\toprule",
-        r"Language & Docs & Metrics & Lex. $\mathrm{F}_1$ & VLM $\mathrm{F}_1$ & Non-empty $\mathrm{F}_1$ & Near@1 \\",
+        r" & & & \multicolumn{2}{c}{$\mathrm{F}_1$} & \multicolumn{2}{c}{Non-empty $\mathrm{F}_1$} & \multicolumn{2}{c}{Near@1} \\",
+        r"\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}",
+        r"Language & Docs & Metrics & Lex. & VLM & Lex. & VLM & Lex. & VLM \\",
         r"\midrule",
     ]
     for language in LANGUAGES:
@@ -1474,8 +1489,10 @@ def _render_vlm_multilingual_summary_table(payload: dict[str, Any]) -> str:
             f"{language_payload.get('paired_metrics') or '--'} & "
             f"{_pct(reference_f1)} & "
             f"{_pct(guided_f1)} & "
-            f"{_value_with_delta(guided_near.get('exact_f1'), _value_delta(reference_near.get('exact_f1'), guided_near.get('exact_f1')))} & "
-            f"{_value_with_delta(guided_near.get('near_at_1'), _value_delta(reference_near.get('near_at_1'), guided_near.get('near_at_1')))} \\\\"
+            f"{_pct(reference_near.get('exact_f1'))} & "
+            f"{_pct(guided_near.get('exact_f1'))} & "
+            f"{_pct(reference_near.get('near_at_1'))} & "
+            f"{_pct(guided_near.get('near_at_1'))} \\\\"
         )
 
     overall = payload.get("overall") or {}
@@ -1490,8 +1507,10 @@ def _render_vlm_multilingual_summary_table(payload: dict[str, Any]) -> str:
         f"{overall.get('paired_metrics') or '--'} & "
         f"{_pct(reference_macro.get('f1'))} & "
         f"{_pct(guided_macro.get('f1'))} & "
-        f"{_value_with_delta(guided_near.get('exact_f1'), _value_delta(reference_near.get('exact_f1'), guided_near.get('exact_f1')))} & "
-        f"{_value_with_delta(guided_near.get('near_at_1'), _value_delta(reference_near.get('near_at_1'), guided_near.get('near_at_1')))} \\\\"
+        f"{_pct(reference_near.get('exact_f1'))} & "
+        f"{_pct(guided_near.get('exact_f1'))} & "
+        f"{_pct(reference_near.get('near_at_1'))} & "
+        f"{_pct(guided_near.get('near_at_1'))} \\\\"
     )
     lines.extend([r"\bottomrule", r"\end{tabular}"])
     return "\n".join(lines) + "\n"
@@ -1801,8 +1820,12 @@ def main() -> int:
             subtask2_verifier_comparison,
         ),
     )
+    # The paper's Table 4 is emitted by scripts/reporting/export_subtask2_verifier_table.py,
+    # which assembles the modality rows, the pre-registered few-shot rows, and the trivial
+    # baselines on one record set. This variant keeps the per-run diagnostics (record counts,
+    # missing text/image) that the paper table has no room for.
     _write_text(
-        tables_dir / "tab_subtask2_verifier_comparison.tex",
+        tables_dir / "tab_subtask2_verifier_variants.tex",
         _render_subtask2_verifier_comparison_table(subtask2_verifier_comparison),
     )
     _write_text(
